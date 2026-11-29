@@ -12,13 +12,21 @@ describe("Textbooks Data Pipeline (Genki I & II)", () => {
   it("loads the textbook catalog correctly", async () => {
     const catalog = await getBooksCatalog();
     expect(catalog).toBeDefined();
-    expect(catalog.length).toBe(5);
+    expect(catalog.length).toBe(7);
 
     const genki1 = catalog.find((b) => b.id === "genki-1");
     const genki2 = catalog.find((b) => b.id === "genki-2");
     const mnn1 = catalog.find((b) => b.id === "mnn-1");
     const mnn2 = catalog.find((b) => b.id === "mnn-2");
     const mnn3 = catalog.find((b) => b.id === "mnn-3");
+    const mnn4 = catalog.find((b) => b.id === "mnn-4");
+    const tryN1 = catalog.find((b) => b.id === "try-n1");
+
+    expect(tryN1).toBeDefined();
+    expect(tryN1?.level).toBe("N1");
+    expect(tryN1?.totalLessons).toBe(16);
+    expect(tryN1?.lessonRange).toEqual([1, 16]);
+    expect(tryN1?.coverImage).toBe("/images/books/try-n1.webp");
 
     expect(mnn1).toBeDefined();
     expect(mnn1?.level).toBe("N5");
@@ -38,6 +46,12 @@ describe("Textbooks Data Pipeline (Genki I & II)", () => {
     expect(mnn3?.totalLessons).toBe(12);
     expect(mnn3?.lessonRange).toEqual([1, 12]);
     expect(mnn3?.coverImage).toBe("/images/books/mnn-3.webp");
+
+    expect(mnn4).toBeDefined();
+    expect(mnn4?.level).toBe("N2");
+    expect(mnn4?.totalLessons).toBe(12);
+    expect(mnn4?.lessonRange).toEqual([13, 24]);
+    expect(mnn4?.coverImage).toBe("/images/books/mnn-4.webp");
 
     expect(genki1).toBeDefined();
     expect(genki1?.level).toBe("N5");
@@ -237,5 +251,47 @@ describe("Textbooks Data Pipeline (Genki I & II)", () => {
     expect(l9?.reading?.title).toBe("カラオケ");
     const l12 = await getBookLesson("mnn-3", 12);
     expect(l12?.reading?.title).toBe("［座談会］日本で暮らす");
+  });
+
+  it("loads Minna no Nihongo IV (mnn-4) all 12 lessons (13-24) with Reading (読む・書く) sections", async () => {
+    const book = await getBookById("mnn-4");
+    expect(book).toBeDefined();
+    expect(book?.lessons.length).toBe(12);
+    expect(book?.stats.vocabularyCount).toBeGreaterThan(400);
+    expect(book?.stats.grammarCount).toBeGreaterThanOrEqual(100);
+
+    for (const lesson of book!.lessons) {
+      expect(lesson.vocabulary.length).toBeGreaterThan(20);
+      expect(lesson.grammar.length).toBeGreaterThanOrEqual(8);
+      expect(lesson.dialogues?.length).toBeGreaterThanOrEqual(1);
+      expect(lesson.practice?.length).toBeGreaterThanOrEqual(2);
+      expect(lesson.reading).toBeDefined();
+      expect(lesson.reading!.paragraphs.length).toBeGreaterThanOrEqual(4);
+      expect(lesson.reading!.comprehensionQuestions.length).toBeGreaterThanOrEqual(3);
+    }
+
+    const l13 = await getBookLesson("mnn-4", 13);
+    expect(l13?.reading?.title).toBe("ゲッキョク株式会社");
+    const l24 = await getBookLesson("mnn-4", 24);
+    expect(l24?.reading?.title).toBe("型にはまる");
+  });
+
+  it("loads TRY! JLPT N1 (try-n1) all 16 sub-units with 123 grammar points and N1 practice sections", async () => {
+    const book = await getBookById("try-n1");
+    expect(book).toBeDefined();
+    expect(book?.lessons.length).toBe(16);
+    expect(book?.stats.grammarCount).toBe(123);
+    expect(book?.stats.practiceCount).toBeGreaterThanOrEqual(200);
+
+    const u1 = await getBookLesson("try-n1", 1);
+    expect(u1?.reading?.title).toContain("オクトーバーフェスト");
+    expect(u1?.grammar.length).toBe(6);
+    expect(u1?.practice?.some((s) => s.type === "star_scramble")).toBe(true);
+    expect(u1?.practice?.some((s) => s.type === "paragraph_cloze")).toBe(true);
+    expect(u1?.practice?.some((s) => s.type === "listening")).toBe(true);
+
+    const u16 = await getBookLesson("try-n1", 16);
+    expect(u16?.reading?.title).toContain("前衛書道");
+    expect(u16?.grammar.length).toBe(13);
   });
 });

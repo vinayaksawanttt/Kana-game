@@ -98,5 +98,45 @@
       "grammarCount": 68,
       "practiceCount": 313
     }
+  },
+  {
+    "id": "mnn-4",
+    "title": "Minna no Nihongo IV: Intermediate II Main Textbook",
+    "japaneseTitle": "みんなの日本語 中級 II",
+    "level": "N2",
+    "series": "Minna no Nihongo",
+    "description": "Upper-intermediate Japanese textbook (Chūkyū II) covering JLPT N2 grammar, authentic reading/writing passages (読む・書く), speaking/listening strategies (話す・聞く), and review problems across Lessons 13–24.",
+    "coverImage": "/images/books/mnn-4.webp",
+    "totalLessons": 12,
+    "lessonRange": [
+      13,
+      24
+    ],
+    "stats": {
+      "vocabularyCount": 524,
+      "kanjiCount": 144,
+      "grammarCount": 118,
+      "practiceCount": 202
+    }
+  },
+  {
+    "id": "try-n1",
+    "title": "TRY! JLPT N1: Grammar from Context",
+    "japaneseTitle": "TRY! 日本語能力試験 N1",
+    "level": "N1",
+    "series": "TRY! JLPT",
+    "description": "Advanced JLPT N1 textbook organized into 16 genre-based sub-units (news, speeches, folktales, business, drama, novel, lecture, essay) covering 123 N1 grammar points, Check cloze drills, Star-Scramble (問題2), Paragraph Cloze (問題3), and Listening (問題4).",
+    "coverImage": "/images/books/try-n1.webp",
+    "totalLessons": 16,
+    "lessonRange": [
+      1,
+      16
+    ],
+    "stats": {
+      "vocabularyCount": 0,
+      "kanjiCount": 0,
+      "grammarCount": 123,
+      "practiceCount": 235
+    }
   }
 ]

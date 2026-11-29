@@ -16,6 +16,13 @@ import type {
   BookReadingVocabCheckItem,
   BookVocabItem,
 } from "../src/data/books";
+import {
+  TRY_N1_LESSON_METAS,
+  parseTryN1Dialogues,
+  parseTryN1Grammar,
+  parseTryN1Practice,
+  parseTryN1Reading,
+} from "./lib/parse-try-n1";
 
 // --- File Paths ---
 const ROOT_DIR = process.cwd();
@@ -1108,8 +1115,8 @@ async function main() {
   const mnn2Dialogues = parseDialoguesFile(path.join(BOOKS_MDX_DIR, "mnn2-dialogues.mdx"));
   const mnn2Practice = parsePracticeFile(path.join(BOOKS_MDX_DIR, "mnn2-charts-practice.mdx"));
 
-  // Minna no Nihongo III (Lessons 1–12)
-  function parseReadingFile(filePath: string): Map<number, BookReadingSection> {
+  // Minna no Nihongo III & IV (Lessons 1–12 & 13–24)
+  function parseReadingFile(filePath: string, prefix = "mnn3"): Map<number, BookReadingSection> {
     const map = new Map<number, BookReadingSection>();
     if (!fs.existsSync(filePath)) return map;
     const content = fs.readFileSync(filePath, "utf8");
@@ -1147,7 +1154,7 @@ async function main() {
       let vm: RegExpExecArray | null;
       while ((vm = vocabRegex.exec(vocabSec)) !== null) {
         vocabChecks.push({
-          id: `mnn3-l${lessonNum}-rvocab-${vm[1]}`,
+          id: `${prefix}-l${lessonNum}-rvocab-${vm[1]}`,
           prompt: vm[2].trim(),
           answer: vm[3].trim(),
         });
@@ -1173,7 +1180,7 @@ async function main() {
       let cm: RegExpExecArray | null;
       while ((cm = compRegex.exec(compSec)) !== null) {
         comprehensionQuestions.push({
-          id: `mnn3-l${lessonNum}-rq-${cm[2]}`,
+          id: `${prefix}-l${lessonNum}-rq-${cm[2]}`,
           type: cm[1] as BookReadingQuestion["type"],
           prompt: cm[3].trim(),
           answer: cm[4].trim(),
@@ -1200,7 +1207,19 @@ async function main() {
   const mnn3Grammar = parseGrammarFile(path.join(BOOKS_MDX_DIR, "mnn3-grammar.mdx"));
   const mnn3Dialogues = parseDialoguesFile(path.join(BOOKS_MDX_DIR, "mnn3-dialogues.mdx"));
   const mnn3Practice = parsePracticeFile(path.join(BOOKS_MDX_DIR, "mnn3-charts-practice.mdx"));
-  const mnn3Reading = parseReadingFile(path.join(BOOKS_MDX_DIR, "mnn3-reading.mdx"));
+  const mnn3Reading = parseReadingFile(path.join(BOOKS_MDX_DIR, "mnn3-reading.mdx"), "mnn3");
+
+  const mnn4Vocab = parseVocabFile(path.join(BOOKS_MDX_DIR, "mnn4-vocabulary.mdx"));
+  const mnn4Grammar = parseGrammarFile(path.join(BOOKS_MDX_DIR, "mnn4-grammar.mdx"));
+  const mnn4Dialogues = parseDialoguesFile(path.join(BOOKS_MDX_DIR, "mnn4-dialogues.mdx"));
+  const mnn4Practice = parsePracticeFile(path.join(BOOKS_MDX_DIR, "mnn4-charts-practice.mdx"));
+  const mnn4Reading = parseReadingFile(path.join(BOOKS_MDX_DIR, "mnn4-reading.mdx"), "mnn4");
+
+  const tryN1Vocab = new Map<number, BookVocabItem[]>();
+  const tryN1Grammar = parseTryN1Grammar(path.join(BOOKS_MDX_DIR, "try-n1-grammar.mdx"));
+  const tryN1Dialogues = parseTryN1Dialogues(path.join(BOOKS_MDX_DIR, "try-n1-dialogues.mdx"));
+  const tryN1Practice = parseTryN1Practice(path.join(BOOKS_MDX_DIR, "try-n1-practice.mdx"));
+  const tryN1Reading = parseTryN1Reading(path.join(BOOKS_MDX_DIR, "try-n1-reading.mdx"));
 
   // Parse authentic 文型・例文 file and prepend as Core Patterns & Examples card per lesson
   function attachBunkeiFile(
@@ -1382,6 +1401,40 @@ async function main() {
     }
   }
 
+  const mnn4KanjiMap = new Map<number, BookKanjiItem[]>();
+  const seenMnn4Kanji = new Set<string>();
+  for (let l = 13; l <= 24; l++) {
+    const lessonVocab = mnn4Vocab.get(l) || [];
+    const lessonKanji: BookKanjiItem[] = [];
+    for (const v of lessonVocab) {
+      const chars = v.word.match(/[\u4E00-\u9FAF]/g) || [];
+      for (const ch of chars) {
+        if (seenMnn4Kanji.has(ch)) continue;
+        const baseK = knownKanjiByChar.get(ch);
+        const dictEntry = dictKanji[ch];
+        if (!baseK && !dictEntry) continue;
+        seenMnn4Kanji.add(ch);
+        lessonKanji.push({
+          id: `k-mnn4-${String(mnnKanjiCounter).padStart(3, "0")}`,
+          number: mnnKanjiCounter++,
+          kanji: ch,
+          onyomi: baseK?.onyomi || [],
+          kunyomi: baseK?.kunyomi || [],
+          meaning: baseK?.meaning || dictEntry?.label || v.meaning,
+          strokes: baseK?.strokes || dictEntry?.strokes,
+          jlpt: baseK?.jlpt || dictEntry?.jlpt || 2,
+          label: baseK?.label || dictEntry?.label || v.meaning,
+          linkedKanjiId: ch,
+        });
+        if (lessonKanji.length >= 12) break;
+      }
+      if (lessonKanji.length >= 12) break;
+    }
+    if (lessonKanji.length > 0) {
+      mnn4KanjiMap.set(l, lessonKanji);
+    }
+  }
+
   const MNN_LESSON_METAS: Record<number, { title: string; japaneseTitle: string; subtitle: string }> = {
     1: { title: "Nice to Meet You (Self-Introductions)", japaneseTitle: "第1課 初めまして", subtitle: "N1はN2です · N1はN2じゃありません · N1はN2ですか · N1もN2です" },
     2: { title: "Thank You in Advance (Things & Ownership)", japaneseTitle: "第2課 これから お世話に なります", subtitle: "これは辞書です · それはわたしの傘です · この本はわたしのです" },
@@ -1451,12 +1504,27 @@ async function main() {
     12: { title: "Sorry for the Trouble (Apologies, Explanations & Gratitude/Blame)", japaneseTitle: "第12課 ご迷惑をかけてすみませんでした", subtitle: "…もの／もんだから · 〜（ら）れる · 〜たり〜たり · 〜っぱなし · …おかげで／…せいで" },
   };
 
+  const MNN4_LESSON_METAS: Record<number, { title: string; japaneseTitle: string; subtitle: string }> = {
+    13: { title: "Gekkyoku Co. & Everyday Misunderstandings", japaneseTitle: "第13課 ゲッキョク株式会社・勘違いしてることってよくありますよね", subtitle: "〜たて · たとえ〜ても · 〜たりしない · 〜ほど · …んだって？ · 〜ながら · つまり、〜ということだ · 〜よね" },
+    14: { title: "Why Japanese Anime Is Popular Overseas & Space Travel", japaneseTitle: "第14課 海外で日本のテレビアニメが受けるわけ・謎の美女と宇宙の旅に出るっていう話", subtitle: "〜際 · 〜といった · 〜にわたって · 〜うちに · 〜にとって · 〜とは〜ことだ · 〜において · 〜わけだ · 〜のではないだろうか" },
+    15: { title: "The Non-Working Worker Ants & Second to None", japaneseTitle: "第15課 働かない「働きアリ」・イルワンさんの右に出る人はいないということです", subtitle: "〜という · 〜たびに · 〜に関する／に関して · 〜わけではない · 〜のではないか · 〜のだ · 〜ほどのものではない · 〜だけじゃなく · 〜といえば" },
+    16: { title: "Personal Data Leak & A Blessing in Disguise", japaneseTitle: "第16課 個人情報流出・不幸中の幸いだよ", subtitle: "〜に応じて · 〜によって · 〜とみられる · 〜としている · 〜にもかかわらず · 〜とともに · 〜たところ · 〜ところだった · 〜に限って" },
+    17: { title: "The Calendar & Already a Big Brother", japaneseTitle: "第17課 暦・もうお兄ちゃんだね", subtitle: "〜からなっている · 〜としては · 〜上 · 〜ことにより · 〜ことから · 〜ざるを得ない · 〜てはじめて · 〜ったら · 〜にしては · 〜からには" },
+    18: { title: "The Pencil Sharpener & Look Who's Talking!", japaneseTitle: "第18課 鉛筆削り・あなたこそ、あの本の山はいったい何なの！", subtitle: "〜に違いない · 〜に比べて · 〜ものだ／ものではない · だって〜んだもの · 〜たところで · 〜だって · 〜こそ" },
+    19: { title: "Robocon: Making Things Is Making People & A Bit of a Brag", japaneseTitle: "第19課 ロボットコンテスト・ちょっと自慢話になりますが", subtitle: "〜を対象に · 〜ばかりでなく · 〜にほかならない · 〜を通して · 〜から〜にかけて · 〜はともかく · 〜ためには · 決して〜ない" },
+    20: { title: "Understanding Japan via Shakuhachi & Sumo Interview", japaneseTitle: "第20課 尺八で日本文化を理解・なぜ、日本で相撲を取ろうと思われたのですか", subtitle: "〜のもとで · 〜ように · 〜と同時に · 〜しかない · 〜の末 · 〜て以来 · 〜くらいだ · 〜をこめて · 〜ば〜だけ · 〜たとたん · 〜からといって〜わけではない" },
+    21: { title: "Protect Japan's Water Culture & Data Presentation", japaneseTitle: "第21課 日本の誇り、水文化を守れ・発表：データに基づいてお話ししたいと思います", subtitle: "〜もせずに · 〜といえども · よほど〜でも · いかに〜か · 〜とか · 〜に言わせれば · 〜に基づいて · 〜と言える · 一方で · 〜に限らず" },
+    22: { title: "My Obituary & Agreed!", japaneseTitle: "第22課 私の死亡記事・賛成！", subtitle: "〜次第です · 〜をもって · 〜におきましては · 〜うる／えない · 〜のであろう · 〜と思われる · 〜たとしても · 〜ようにも〜ない · 〜わりに · 〜べきだ · 〜というより" },
+    23: { title: "Tragedy of the Commons & One Global Citizen", japaneseTitle: "第23課 コモンズの悲劇・スピーチ：一人の地球市民として", subtitle: "〜に及ぶ · 〜可能性がある · 〜上で · 〜につれて · 〜ことに · 〜恐れがある · 〜までもない · 〜がきっかけで · 〜をはじめ" },
+    24: { title: "Fitting into a Form & Curiosity and Perseverance", japaneseTitle: "第24課 型にはまる・好奇心と忍耐力は誰にも負けないつもりです", subtitle: "〜ざる · 〜から〜に至るまで · 〜きる · 〜ならぬ · 〜さえ〜ば · 一つとして〜ない · 〜以上は · 〜かぎり · 〜わけにはいかない · 〜あまりに" },
+  };
+
   // 5. Build Lessons & Books
   function buildBook(
-    id: "genki-1" | "genki-2" | "mnn-1" | "mnn-2" | "mnn-3",
+    id: "genki-1" | "genki-2" | "mnn-1" | "mnn-2" | "mnn-3" | "mnn-4" | "try-n1",
     title: string,
     japaneseTitle: string,
-    level: "N5" | "N4" | "N3",
+    level: "N5" | "N4" | "N3" | "N2" | "N1",
     lessonStart: number,
     lessonEnd: number,
     description: string,
@@ -1642,6 +1710,46 @@ async function main() {
     }
   );
 
+  const mnn4Detail = buildBook(
+    "mnn-4",
+    "Minna no Nihongo IV: Intermediate II Main Textbook",
+    "みんなの日本語 中級 II",
+    "N2",
+    13,
+    24,
+    "Upper-intermediate Japanese textbook (Chūkyū II) covering JLPT N2 grammar, authentic reading/writing passages (読む・書く), speaking/listening strategies (話す・聞く), and review problems across Lessons 13–24.",
+    mnn4Vocab,
+    mnn4Grammar,
+    mnn4Dialogues,
+    mnn4Practice,
+    {
+      series: "Minna no Nihongo",
+      kanjiMap: mnn4KanjiMap,
+      readingMap: mnn4Reading,
+      lessonMetas: MNN4_LESSON_METAS,
+    }
+  );
+
+  const tryN1Detail = buildBook(
+    "try-n1",
+    "TRY! JLPT N1: Grammar from Context",
+    "TRY! 日本語能力試験 N1",
+    "N1",
+    1,
+    16,
+    "Advanced JLPT N1 textbook organized into 16 genre-based sub-units (news, speeches, folktales, business, drama, novel, lecture, essay) covering 123 N1 grammar points, Check cloze drills, Star-Scramble (問題2), Paragraph Cloze (問題3), and Listening (問題4).",
+    tryN1Vocab,
+    tryN1Grammar,
+    tryN1Dialogues,
+    tryN1Practice,
+    {
+      series: "TRY! JLPT",
+      kanjiMap: new Map(),
+      readingMap: tryN1Reading,
+      lessonMetas: TRY_N1_LESSON_METAS,
+    }
+  );
+
   const catalog: BookCatalogEntry[] = [
     {
       id: genki1Detail.id,
@@ -1703,6 +1811,30 @@ async function main() {
       lessonRange: mnn3Detail.lessonRange,
       stats: mnn3Detail.stats,
     },
+    {
+      id: mnn4Detail.id,
+      title: mnn4Detail.title,
+      japaneseTitle: mnn4Detail.japaneseTitle,
+      level: mnn4Detail.level,
+      series: mnn4Detail.series,
+      description: mnn4Detail.description,
+      coverImage: mnn4Detail.coverImage,
+      totalLessons: mnn4Detail.totalLessons,
+      lessonRange: mnn4Detail.lessonRange,
+      stats: mnn4Detail.stats,
+    },
+    {
+      id: tryN1Detail.id,
+      title: tryN1Detail.title,
+      japaneseTitle: tryN1Detail.japaneseTitle,
+      level: tryN1Detail.level,
+      series: tryN1Detail.series,
+      description: tryN1Detail.description,
+      coverImage: tryN1Detail.coverImage,
+      totalLessons: tryN1Detail.totalLessons,
+      lessonRange: tryN1Detail.lessonRange,
+      stats: tryN1Detail.stats,
+    },
   ];
 
   // 6. Write JSON files to public/data/v1/books/
@@ -1738,6 +1870,16 @@ async function main() {
   fs.writeFileSync(
     path.join(PUBLIC_BOOKS_DIR, "mnn-3.json"),
     JSON.stringify(mnn3Detail, null, 2),
+    "utf8"
+  );
+  fs.writeFileSync(
+    path.join(PUBLIC_BOOKS_DIR, "mnn-4.json"),
+    JSON.stringify(mnn4Detail, null, 2),
+    "utf8"
+  );
+  fs.writeFileSync(
+    path.join(PUBLIC_BOOKS_DIR, "try-n1.json"),
+    JSON.stringify(tryN1Detail, null, 2),
     "utf8"
   );
 

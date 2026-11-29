@@ -1044,99 +1044,211 @@ export default function BooksShelfPage() {
           }
         />
 
-        <ResponsiveGrid columns={3} gap="md">
-          {catalog.map((book) => {
-            const isActive = book.id === activeBookId;
-            const shortName = book.title.split(":")[0];
-            const coverSrc = book.coverImage || `/images/books/${book.id}.webp`;
-            const bookSummary = computeBookProgress(allBooksMap[book.id], srsLookup, visitedKeys);
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 items-start">
+          {[
+            {
+              setId: "genki",
+              setTitle: "Genki Series",
+              setSubtitle: "N5 → N4",
+              bookIds: ["genki-1", "genki-2"],
+            },
+            {
+              setId: "mnn-shokyuu",
+              setTitle: "Minna no Nihongo · Shokyū",
+              setSubtitle: "Beginner–Elementary (N5 → N4)",
+              bookIds: ["mnn-1", "mnn-2"],
+            },
+            {
+              setId: "mnn-chukyuu",
+              setTitle: "Minna no Nihongo · Chūkyū",
+              setSubtitle: "Lower Int.–Intermediate (N3 → N2)",
+              bookIds: ["mnn-3", "mnn-4"],
+            },
+            {
+              setId: "try-n1",
+              setTitle: "TRY! JLPT",
+              setSubtitle: "Advanced (N1)",
+              bookIds: ["try-n1"],
+            },
+          ].map((group) => {
+            const groupBooks = group.bookIds
+              .map((id) => catalog.find((b) => b.id === id))
+              .filter((b): b is NonNullable<typeof b> => Boolean(b));
+            if (groupBooks.length === 0) return null;
+            const hasActiveInGroup = groupBooks.some((b) => b.id === activeBookId);
+
+            const levelCaptionMap: Record<string, string> = {
+              "genki-1": "Beginner · Lessons 1–12 (JLPT N5)",
+              "genki-2": "Elementary · Lessons 13–23 (JLPT N4)",
+              "mnn-1": "Shokyū I · Lessons 1–25 (~JLPT N5)",
+              "mnn-2": "Shokyū II · Lessons 26–50 (~JLPT N4)",
+              "mnn-3": "Chūkyū I · Lessons 1–12 (toward JLPT N3)",
+              "mnn-4": "Chūkyū II · Lessons 13–24 (N3 toward JLPT N2)",
+              "try-n1": "TRY! N1 · 16 Units · 123 Grammar (JLPT N1)",
+            };
 
             return (
-              <button
-                key={book.id}
-                type="button"
-                onClick={() => {
-                  setActiveBookId(book.id);
-                  setStateFilter("all");
-                  if (hasActiveSearchOrFacet && searchBookFilter !== "all") {
-                    setSearchBookFilter(book.id);
-                  }
-                }}
-                role="button"
-                aria-label={shortName}
-                aria-pressed={isActive}
-                className={cn(
-                  "tb-focus-ring group relative flex items-start gap-4 rounded-2xl border p-4 text-left transition-all duration-200 cursor-pointer",
-                  isActive
-                    ? "border-[var(--tb-primary)] bg-gradient-to-br from-[var(--tb-surface)] via-[var(--tb-surface)] to-[var(--tb-accent-soft)]/45 shadow-sm ring-2 ring-[var(--tb-primary)]/35"
-                    : "border-[var(--tb-border)] bg-[var(--tb-surface)] hover:border-[var(--tb-accent)] hover:shadow-xs"
-                )}
+              <div
+                key={group.setId}
+                className="rounded-2xl border border-[var(--tb-border)] bg-[var(--tb-surface)]/50 p-3.5 space-y-3"
               >
-                <div className="relative w-20 shrink-0 aspect-[3/4] overflow-hidden rounded-xl border border-[var(--tb-border)] shadow-xs bg-[var(--tb-bg)] transition-transform duration-200 group-hover:scale-102">
-                  <img
-                    src={coverSrc}
-                    alt={book.title}
-                    className="size-full object-cover"
-                    loading="lazy"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-r from-black/15 via-transparent to-black/10 pointer-events-none" />
-                  <div className="absolute left-1 top-0 bottom-0 w-0.5 bg-white/40 pointer-events-none" />
+                <div className="flex items-baseline justify-between gap-2 px-0.5">
+                  <span className="text-xs font-extrabold uppercase tracking-wider text-[var(--tb-text-primary)]">
+                    {group.setTitle}
+                  </span>
+                  <span className="text-[11px] font-semibold text-[var(--tb-text-secondary)]">
+                    {group.setSubtitle}
+                  </span>
                 </div>
 
-                <div className="flex-1 min-w-0 space-y-1.5">
-                  <div className="flex items-center justify-between gap-1">
-                    <span className="inline-block font-mono text-[10px] font-black uppercase tracking-wider text-[var(--tb-text-secondary)] truncate">
-                      {book.series}
-                    </span>
-                    <LevelBadge level={book.level} />
-                  </div>
+                <div className="grid grid-cols-2 gap-3 items-stretch">
+                  {groupBooks.map((book) => {
+                    const isActive = book.id === activeBookId;
+                    const shortName = book.title.split(":")[0];
+                    const coverSrc = book.coverImage || `/images/books/${book.id}.webp`;
+                    const bookSummary = computeBookProgress(allBooksMap[book.id], srsLookup, visitedKeys);
+                    const levelCaption = levelCaptionMap[book.id] || `${book.totalLessons} Units · ${book.level}`;
 
-                  <h3 className="text-base font-extrabold text-[var(--tb-text-primary)] leading-snug truncate group-hover:text-[var(--primary-fg)] transition-colors">
-                    {shortName}
-                  </h3>
+                    return (
+                      <button
+                        key={book.id}
+                        type="button"
+                        onClick={() => {
+                          setActiveBookId(book.id);
+                          setStateFilter("all");
+                          if (hasActiveSearchOrFacet && searchBookFilter !== "all") {
+                            setSearchBookFilter(book.id);
+                          }
+                        }}
+                        role="button"
+                        aria-label={shortName}
+                        aria-pressed={isActive}
+                        className={cn(
+                          "tb-focus-ring group relative text-left transition-all duration-200 cursor-pointer rounded-2xl border",
+                          isActive
+                            ? "col-span-2 flex items-center gap-4 p-4 border-[var(--tb-primary)] bg-gradient-to-br from-[var(--tb-surface)] via-[var(--tb-surface)] to-[var(--tb-accent-soft)]/45 shadow-sm ring-2 ring-[var(--tb-primary)]/35"
+                            : hasActiveInGroup
+                            ? "col-span-2 flex items-center gap-3.5 p-3 border-[var(--tb-border)] bg-[var(--tb-surface)] hover:border-[var(--tb-accent)] hover:shadow-xs"
+                            : "col-span-1 flex flex-col justify-between p-3 border-[var(--tb-border)] bg-[var(--tb-surface)] hover:border-[var(--tb-accent)] hover:shadow-xs"
+                        )}
+                      >
+                        {isActive ? (
+                          <>
+                            <div className="relative w-24 sm:w-28 shrink-0 aspect-[3/4] overflow-hidden rounded-xl border border-[var(--tb-border)] shadow-sm bg-[var(--tb-bg)] transition-transform duration-200 group-hover:scale-102">
+                              <img
+                                src={coverSrc}
+                                alt={book.title}
+                                className="size-full object-cover"
+                                loading="lazy"
+                              />
+                              <div className="absolute inset-0 bg-gradient-to-r from-black/15 via-transparent to-black/10 pointer-events-none" />
+                              <div className="absolute left-1 top-0 bottom-0 w-0.5 bg-white/40 pointer-events-none" />
+                            </div>
 
-                  <p className="font-japanese text-xs font-semibold text-[var(--tb-text-secondary)] truncate">
-                    {book.japaneseTitle}
-                  </p>
+                            <div className="flex-1 min-w-0 space-y-1.5">
+                              <div className="flex items-center justify-between gap-2">
+                                <span className="inline-block font-mono text-[10px] font-black uppercase tracking-wider text-[var(--tb-text-secondary)] truncate">
+                                  {book.series}
+                                </span>
+                                <LevelBadge level={book.level} />
+                              </div>
 
-                  <div className="pt-0.5 flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-[11px] font-medium text-[var(--tb-text-secondary)]">
-                    <span className="font-bold text-[var(--tb-text-primary)]">
-                      {book.totalLessons} Units
-                    </span>
-                    <span>·</span>
-                    <span>{book.stats.vocabularyCount} Vocab</span>
-                    <span>·</span>
-                    <span>{book.stats.kanjiCount} Kanji</span>
-                    <span>·</span>
-                    <span>{book.stats.grammarCount} Grammar</span>
-                  </div>
+                              <div>
+                                <h3 className="text-base font-extrabold text-[var(--tb-text-primary)] leading-snug line-clamp-2 group-hover:text-[var(--primary-fg)] transition-colors">
+                                  {shortName}
+                                </h3>
+                                <p className="font-japanese text-xs font-semibold text-[var(--tb-text-secondary)] truncate mt-0.5">
+                                  {book.japaneseTitle}
+                                </p>
+                                <p className="text-[11px] font-medium text-[var(--tb-text-secondary)] truncate mt-0.5">
+                                  {levelCaption}
+                                </p>
+                              </div>
 
-                  <div className="pt-1">
-                    <ProgressBar
-                      value={bookSummary.overallPercent}
-                      masteryValue={bookSummary.masteryPercent}
-                      statusText={`${bookSummary.completedLessons}/${book.totalLessons} completed`}
-                    />
-                  </div>
+                              <div className="flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-[11px] font-medium text-[var(--tb-text-secondary)]">
+                                <span className="font-bold text-[var(--tb-text-primary)]">
+                                  {book.totalLessons} Units
+                                </span>
+                                <span>·</span>
+                                <span>{book.stats.vocabularyCount} Vocab</span>
+                                <span>·</span>
+                                <span>{book.stats.kanjiCount} Kanji</span>
+                                <span>·</span>
+                                <span>{book.stats.grammarCount} Grammar</span>
+                              </div>
 
-                  <div className="pt-1">
-                    {isActive ? (
-                      <span className="inline-flex items-center gap-1.5 text-xs font-black text-[var(--primary-fg)]">
-                        <CheckCircle2 className="size-3.5 fill-[var(--tb-primary)] text-white" />
-                        <span>Currently Selected</span>
-                      </span>
-                    ) : (
-                      <span className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--tb-text-secondary)] group-hover:text-[var(--tb-text-primary)] transition-colors">
-                        <span>View lessons</span>
-                        <ArrowRight className="size-3 transition-transform group-hover:translate-x-0.5" />
-                      </span>
-                    )}
-                  </div>
+                              <div className="pt-0.5">
+                                <ProgressBar
+                                  value={bookSummary.overallPercent}
+                                  masteryValue={bookSummary.masteryPercent}
+                                  statusText={`${bookSummary.completedLessons}/${book.totalLessons} completed`}
+                                />
+                              </div>
+
+                              <div className="pt-0.5">
+                                <span className="inline-flex items-center gap-1.5 text-xs font-black text-[var(--primary-fg)]">
+                                  <CheckCircle2 className="size-3.5 fill-[var(--tb-primary)] text-white" />
+                                  <span>Currently Selected</span>
+                                </span>
+                              </div>
+                            </div>
+                          </>
+                        ) : hasActiveInGroup ? (
+                          <>
+                            <div className="relative w-12 shrink-0 aspect-[3/4] overflow-hidden rounded-lg border border-[var(--tb-border)] shadow-xs bg-[var(--tb-bg)] transition-transform duration-200 group-hover:scale-102">
+                              <img
+                                src={coverSrc}
+                                alt={book.title}
+                                className="size-full object-cover"
+                                loading="lazy"
+                              />
+                            </div>
+                            <div className="flex-1 min-w-0">
+                              <div className="flex items-center justify-between gap-2">
+                                <h3 className="text-sm font-extrabold text-[var(--tb-text-primary)] truncate group-hover:text-[var(--primary-fg)] transition-colors">
+                                  {shortName}
+                                </h3>
+                                <LevelBadge level={book.level} />
+                              </div>
+                              <p className="text-[11px] text-[var(--tb-text-secondary)] truncate mt-0.5">
+                                {levelCaption}
+                              </p>
+                            </div>
+                          </>
+                        ) : (
+                          <>
+                            <div className="relative w-full aspect-[3/4] overflow-hidden rounded-xl border border-[var(--tb-border)] shadow-xs bg-[var(--tb-bg)] transition-transform duration-200 group-hover:scale-102">
+                              <img
+                                src={coverSrc}
+                                alt={book.title}
+                                className="size-full object-cover"
+                                loading="lazy"
+                              />
+                              <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent pointer-events-none" />
+                              <div className="absolute left-1 top-0 bottom-0 w-0.5 bg-white/40 pointer-events-none" />
+                              <div className="absolute top-2 right-2">
+                                <LevelBadge level={book.level} />
+                              </div>
+                            </div>
+
+                            <div className="pt-2.5 min-w-0">
+                              <h3 className="text-sm font-extrabold text-[var(--tb-text-primary)] leading-snug line-clamp-2 group-hover:text-[var(--primary-fg)] transition-colors">
+                                {shortName}
+                              </h3>
+                              <p className="text-[11px] text-[var(--tb-text-secondary)] truncate mt-0.5">
+                                {levelCaption}
+                              </p>
+                            </div>
+                          </>
+                        )}
+                      </button>
+                    );
+                  })}
                 </div>
-              </button>
+              </div>
             );
           })}
-        </ResponsiveGrid>
+        </div>
       </section>
 
       {/* SEARCH & MULTI-FACET FILTERING */}

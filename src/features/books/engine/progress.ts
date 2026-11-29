@@ -1443,6 +1443,12 @@ export function formatPracticeTypeLabel(type: string): string {
             return "Conversational Pair Work";
         case "reading":
             return "Reading Comprehension";
+        case "star_scramble":
+            return "Star Scramble (★)";
+        case "paragraph_cloze":
+            return "Paragraph Cloze";
+        case "listening":
+            return "Listening Comprehension";
         default:
             return type.replace(/_/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
     }

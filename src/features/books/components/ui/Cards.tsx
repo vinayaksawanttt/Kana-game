@@ -2157,6 +2157,113 @@ export interface ExerciseCardProps {
   className?: string;
 }
 
+function StarScrambleBuilder({
+  item,
+  section,
+  isRevealed,
+  onSelectStarAnswer,
+}: {
+  item: BookPracticeItem;
+  section: BookPracticeSection;
+  isRevealed: boolean;
+  onSelectStarAnswer: (item: BookPracticeItem, section: BookPracticeSection, value: string) => void;
+}) {
+  const segments = item.segments || [];
+  const starSlot = item.starIndex ?? 2;
+  const [slots, setSlots] = useState<Array<number | null>>([null, null, null, null]);
+
+  const assignNextSlot = (segIdx: number) => {
+    if (slots.includes(segIdx)) return;
+    const emptyIdx = slots.findIndex((s) => s === null);
+    if (emptyIdx === -1) return;
+    const next = [...slots];
+    next[emptyIdx] = segIdx;
+    setSlots(next);
+    if (next[starSlot] !== null) {
+      const chosenIdx = next[starSlot]!;
+      onSelectStarAnswer(item, section, `${chosenIdx + 1}. ${segments[chosenIdx]}`);
+    }
+  };
+
+  const clearSlot = (slotIdx: number) => {
+    const next = [...slots];
+    next[slotIdx] = null;
+    setSlots(next);
+  };
+
+  return (
+    <div className="space-y-2.5 pt-1">
+      <div className="flex flex-wrap items-center gap-2">
+        {slots.map((segIdx, sIdx) => {
+          const isStar = sIdx === starSlot;
+          return (
+            <button
+              key={sIdx}
+              type="button"
+              onClick={() => segIdx !== null && clearSlot(sIdx)}
+              className={cn(
+                "tb-focus-ring min-w-[92px] rounded-xl border px-3 py-1.5 text-xs font-japanese font-bold transition-all cursor-pointer flex items-center gap-1.5",
+                isStar
+                  ? "border-amber-500/60 bg-amber-500/10 text-amber-800 dark:text-amber-300 ring-1 ring-amber-500/30"
+                  : "border-[var(--tb-border-strong)] bg-[var(--tb-surface)] text-[var(--tb-text-primary)]"
+              )}
+              title={segIdx !== null ? "Click to remove from slot" : isStar ? "★ Target slot" : "Empty slot"}
+            >
+              <span className="text-[10px] font-black uppercase opacity-75">
+                {isStar ? "★" : sIdx + 1}
+              </span>
+              <span>{segIdx !== null ? `${segIdx + 1}. ${segments[segIdx]}` : "＿＿＿"}</span>
+            </button>
+          );
+        })}
+        {slots.some((s) => s !== null) && (
+          <button
+            type="button"
+            onClick={() => setSlots([null, null, null, null])}
+            className="text-[11px] font-bold text-[var(--tb-text-secondary)] hover:text-[var(--tb-text-primary)] px-2 py-1 cursor-pointer"
+          >
+            Reset
+          </button>
+        )}
+      </div>
+
+      <div className="flex flex-wrap gap-2">
+        {segments.map((seg, idx) => {
+          const used = slots.includes(idx);
+          return (
+            <button
+              key={idx}
+              type="button"
+              disabled={used}
+              onClick={() => assignNextSlot(idx)}
+              className={cn(
+                "tb-focus-ring rounded-xl border px-3 py-1.5 text-xs font-japanese font-bold transition-all",
+                used
+                  ? "border-[var(--tb-border)] bg-[var(--surface-overlay)]/40 text-[var(--tb-text-secondary)]/50 cursor-not-allowed"
+                  : "border-[var(--tb-border)] bg-[var(--tb-surface)] text-[var(--tb-text-primary)] hover:border-[var(--tb-primary)] cursor-pointer"
+              )}
+            >
+              {idx + 1}. {seg}
+            </button>
+          );
+        })}
+      </div>
+
+      {isRevealed && item.orderedAnswer && item.orderedAnswer.length === 4 && (
+        <div className="rounded-xl border border-amber-500/30 bg-amber-500/10 px-3 py-2 text-xs font-japanese text-amber-900 dark:text-amber-200">
+          <span className="font-sans font-bold uppercase tracking-wider text-[10px] mr-2">Full Order:</span>
+          {item.orderedAnswer.map((seg, idx) => (
+            <span key={idx} className={cn(idx === starSlot && "font-black underline decoration-amber-500")}>
+              {idx > 0 ? " → " : ""}
+              {idx === starSlot ? `★ ${seg}` : seg}
+            </span>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
 export function ExerciseCard({
   section,
   userInputs,
@@ -2173,6 +2280,7 @@ export function ExerciseCard({
   className,
 }: ExerciseCardProps) {
   const [showTable, setShowTable] = useState(true);
+  const [showTranscript, setShowTranscript] = useState(false);
 
   const sectionCorrectCount = useMemo(() => {
     return section.items.filter((item) => feedbackMap[item.id] === "correct").length;
@@ -2290,6 +2398,47 @@ export function ExerciseCard({
         </div>
       )}
 
+      {/* Passage / Listening Transcript Card (N1 Paragraph Cloze, Reading, Listening) */}
+      {section.passage && (
+        <div className="border-b border-[var(--tb-border)] bg-[var(--surface-overlay)]/20 px-5 sm:px-6 py-4 space-y-2.5">
+          {section.type === "listening" ? (
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2">
+                <AudioButton
+                  text={section.passage}
+                  size="sm"
+                  label="Play listening comprehension audio"
+                />
+                <span className="text-xs font-bold text-[var(--tb-text-primary)]">
+                  Listening Audio
+                </span>
+              </div>
+              <button
+                type="button"
+                onClick={() => setShowTranscript((prev) => !prev)}
+                className="tb-focus-ring inline-flex items-center gap-1.5 rounded-xl border border-[var(--tb-border)] bg-[var(--tb-surface)] px-2.5 py-1 text-xs font-bold text-[var(--tb-text-secondary)] hover:text-[var(--tb-text-primary)] cursor-pointer"
+              >
+                {showTranscript ? <EyeOff size={13} /> : <Eye size={13} />}
+                <span>{showTranscript ? "Hide Transcript" : "Show Transcript"}</span>
+              </button>
+            </div>
+          ) : (
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-[11px] font-extrabold uppercase tracking-wider text-[var(--tb-text-secondary)]">
+                Passage
+              </span>
+              <AudioButton text={section.passage} size="sm" label="Read passage aloud" />
+            </div>
+          )}
+
+          {(section.type !== "listening" || showTranscript) && (
+            <div className="rounded-2xl border border-[var(--tb-border)] bg-[var(--tb-surface)] p-4 font-japanese text-sm leading-7 text-[var(--tb-text-primary)] whitespace-pre-line">
+              {section.passage}
+            </div>
+          )}
+        </div>
+      )}
+
       {/* Items List */}
       <div className="divide-y divide-[var(--tb-border)]/60 p-4 sm:p-6 space-y-4">
         {section.items.map((item, idx) => {
@@ -2332,8 +2481,20 @@ export function ExerciseCard({
                 </button>
               </div>
 
-              {/* Multiple Choice Options if provided */}
-              {item.options && item.options.length > 0 && (
+              {/* Star-Scramble Builder (N1 問題2 ★) or Multiple Choice Options */}
+              {section.type === "star_scramble" && item.segments && item.segments.length === 4 ? (
+                <StarScrambleBuilder
+                  item={item}
+                  section={section}
+                  isRevealed={isRevealed}
+                  onSelectStarAnswer={(it, sec, val) => {
+                    onInputChange(it.id, val);
+                    onCheckAnswer({ ...it, answer: it.answer }, sec);
+                  }}
+                />
+              ) : (
+                item.options &&
+                item.options.length > 0 && (
                 <div className="flex flex-wrap items-center gap-1.5 pt-1">
                   {item.options.map((opt) => {
                     const isSelected = currentInput === opt;
@@ -2361,6 +2522,7 @@ export function ExerciseCard({
                     );
                   })}
                 </div>
+                )
               )}
 
               {/* Text Input Row */}

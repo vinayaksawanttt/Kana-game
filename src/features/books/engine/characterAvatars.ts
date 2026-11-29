@@ -679,6 +679,134 @@ export const MNN_CHARACTER_CAST: Record<string, MnnCharacterProfile> = {
     neutral: "/images/characters/linlin/neutral.webp",
     talking: "/images/characters/linlin/talking.webp",
   },
+  // Minna no Nihongo IV (Lessons 13–24) New Cast
+  ilwan: {
+    id: "ilwan",
+    name: "Ilwan",
+    nameJa: "イルワン",
+    country: "Turkey",
+    countryJa: "トルコ",
+    affiliation: "Head of Osman Carpets Tokyo Branch",
+    affiliationJa: "「オスマン絨毯」所長",
+    aivisSpeaker: "Flow",
+    aivisModelUuid: "7bf1264c-7e3d-4b51-bfb5-1272bb55527e",
+    aivisSpeakerUuid: "7bf1264c-7e3d-4b51-bfb5-1272bb55527e",
+    aivisStyleId: 1467191392,
+    aivisStyleName: "ノーマル",
+    speedScale: 1.0,
+    pitchScale: 0.0,
+    neutral: "/images/characters/ilwan/neutral.webp",
+    talking: "/images/characters/ilwan/talking.webp",
+  },
+  jean: {
+    id: "jean",
+    name: "Jean",
+    nameJa: "ジャン",
+    country: "France",
+    countryJa: "フランス",
+    affiliation: "Student at Sakura University",
+    affiliationJa: "さくら大学の学生",
+    aivisSpeaker: "にせ",
+    aivisModelUuid: "bf56410a-d8e6-430d-a477-f789e16206d3",
+    aivisSpeakerUuid: "bf56410a-d8e6-430d-a477-f789e16206d3",
+    aivisStyleId: 1937616896,
+    aivisStyleName: "ノーマル",
+    speedScale: 1.0,
+    pitchScale: 0.0,
+    neutral: "/images/characters/jean/neutral.webp",
+    talking: "/images/characters/jean/talking.webp",
+  },
+  "ogawa-student": {
+    id: "ogawa-student",
+    name: "Ogawa",
+    nameJa: "小川",
+    country: "Japan",
+    countryJa: "日本",
+    affiliation: "Student at Sakura University",
+    affiliationJa: "さくら大学の学生",
+    aivisSpeaker: "kokuren_3rd",
+    aivisModelUuid: "38d7216c-e595-4d8f-b06c-1fc376e47c0a",
+    aivisSpeakerUuid: "38d7216c-e595-4d8f-b06c-1fc376e47c0a",
+    aivisStyleId: 1069147200,
+    aivisStyleName: "ノーマル",
+    speedScale: 1.0,
+    pitchScale: 0.0,
+    neutral: "/images/characters/ogawa-student/neutral.webp",
+    talking: "/images/characters/ogawa-student/talking.webp",
+  },
+  yamaguchi: {
+    id: "yamaguchi",
+    name: "Yamaguchi",
+    nameJa: "山口",
+    country: "Japan",
+    countryJa: "日本",
+    affiliation: "Student at Sakura University",
+    affiliationJa: "さくら大学の学生",
+    aivisSpeaker: "ほのか",
+    aivisModelUuid: "05df32d1-1c20-48d3-860d-83310004e046",
+    aivisSpeakerUuid: "05df32d1-1c20-48d3-860d-83310004e046",
+    aivisStyleId: 808373280,
+    aivisStyleName: "ノーマル",
+    speedScale: 1.0,
+    pitchScale: 0.0,
+    neutral: "/images/characters/yamaguchi/neutral.webp",
+    talking: "/images/characters/yamaguchi/talking.webp",
+  },
+  zhang: {
+    id: "zhang",
+    name: "Zhang",
+    nameJa: "張",
+    country: "China",
+    countryJa: "中国",
+    affiliation: "Student at Sakura University",
+    affiliationJa: "さくら大学の学生",
+    aivisSpeaker: "わかな",
+    aivisModelUuid: "ef92118d-eda3-49d9-858d-1e9ae4dae714",
+    aivisSpeakerUuid: "ef92118d-eda3-49d9-858d-1e9ae4dae714",
+    aivisStyleId: 1138003200,
+    aivisStyleName: "ノーマル",
+    speedScale: 1.0,
+    pitchScale: 0.0,
+    neutral: "/images/characters/zhang/neutral.webp",
+    talking: "/images/characters/zhang/talking.webp",
+  },
+  yuta: {
+    id: "yuta",
+    name: "Yuta",
+    nameJa: "優太",
+    country: "Japan",
+    countryJa: "日本",
+    affiliation: "Ikeda & Miranda's Son (6 yrs)",
+    affiliationJa: "池田とミランダの息子",
+    age: 6,
+    aivisSpeaker: "まい",
+    aivisModelUuid: "e9339137-2ae3-4d41-9394-fb757a7e61e6",
+    aivisSpeakerUuid: "41b7785f-35cc-4089-a360-dd8a63da5e75",
+    aivisStyleId: 1431611904,
+    aivisStyleName: "ノーマル",
+    speedScale: 1.0,
+    pitchScale: 0.02,
+    neutral: "/images/characters/yuta/neutral.webp",
+    talking: "/images/characters/yuta/talking.webp",
+  },
+  miranda: {
+    id: "miranda",
+    name: "Miranda",
+    nameJa: "ミランダ",
+    country: "Mexico",
+    countryJa: "メキシコ",
+    affiliation: "Ikeda's Wife",
+    affiliationJa: "池田の妻",
+    aivisSpeaker: "れな",
+    aivisModelUuid: "4a43610f-8ace-4fe2-9541-eb26255f1927",
+    aivisSpeakerUuid: "4a43610f-8ace-4fe2-9541-eb26255f1927",
+    aivisStyleId: 1929056672,
+    aivisStyleName: "ノーマル",
+    speedScale: 1.0,
+    pitchScale: 0.0,
+    neutral: "/images/characters/miranda/neutral.webp",
+    talking: "/images/characters/miranda/talking.webp",
+  },
 };
 
 export const MNN_SERVICE_ROLES: Record<string, CharacterAvatar> = {
@@ -836,6 +964,63 @@ export const MNN_SERVICE_ROLES: Record<string, CharacterAvatar> = {
     neutral: "/images/characters/university-president/neutral.webp",
     talking: "/images/characters/university-president/talking.webp",
   },
+  // Minna no Nihongo IV Side Roles
+  aoki: {
+    id: "aoki",
+    name: "Aoki",
+    nameJa: "青木",
+    neutral: "/images/characters/aoki/neutral.webp",
+    talking: "/images/characters/aoki/talking.webp",
+  },
+  minami: {
+    id: "minami",
+    name: "Minami",
+    nameJa: "南",
+    neutral: "/images/characters/minami/neutral.webp",
+    talking: "/images/characters/minami/talking.webp",
+  },
+  furuta: {
+    id: "furuta",
+    name: "Furuta",
+    nameJa: "古田",
+    neutral: "/images/characters/furuta/neutral.webp",
+    talking: "/images/characters/furuta/talking.webp",
+  },
+  mayolan: {
+    id: "mayolan",
+    name: "Mayolan",
+    nameJa: "マヨラン",
+    neutral: "/images/characters/mayolan/neutral.webp",
+    talking: "/images/characters/mayolan/talking.webp",
+  },
+  matsushita: {
+    id: "matsushita",
+    name: "Matsushita",
+    nameJa: "松下",
+    neutral: "/images/characters/matsushita/neutral.webp",
+    talking: "/images/characters/matsushita/talking.webp",
+  },
+  anne: {
+    id: "anne",
+    name: "Anne",
+    nameJa: "アンヌ",
+    neutral: "/images/characters/anne/neutral.webp",
+    talking: "/images/characters/anne/talking.webp",
+  },
+  gagamaru: {
+    id: "gagamaru",
+    name: "Gagamaru",
+    nameJa: "臥牙丸",
+    neutral: "/images/characters/gagamaru/neutral.webp",
+    talking: "/images/characters/gagamaru/talking.webp",
+  },
+  interviewer: {
+    id: "interviewer",
+    name: "Interviewer",
+    nameJa: "面接担当者",
+    neutral: "/images/characters/interviewer/neutral.webp",
+    talking: "/images/characters/interviewer/talking.webp",
+  },
 };
 
 export function getAllMnnCharacterProfiles(): MnnCharacterProfile[] {
@@ -844,7 +1029,8 @@ export function getAllMnnCharacterProfiles(): MnnCharacterProfile[] {
 
 export function getMnnCharacterProfile(
   speaker?: string | null,
-  speakerJa?: string | null
+  speakerJa?: string | null,
+  bookId?: string
 ): MnnCharacterProfile | null {
   const normEn = (speaker || "").toLowerCase().trim();
   const normJa = (speakerJa || "").trim();
@@ -876,6 +1062,7 @@ export function getMnnCharacterProfile(
   if (normJa.includes("中村秋子") || normJa.includes("秋子") || normEn.includes("akiko") || (normJa.includes("課長") && !normJa.includes("部長"))) return MNN_CHARACTER_CAST["akiko-nakamura"];
   if (normJa.includes("小川よね") || normJa.includes("よね") || normEn.includes("yone")) return MNN_CHARACTER_CAST["yone-ogawa"];
   if (normJa.includes("小川幸子") || normJa.includes("幸子") || normEn.includes("sachiko")) return MNN_CHARACTER_CAST["sachiko-ogawa"];
+  if (bookId === "mnn-4" && (normJa.includes("小川") || normEn.includes("ogawa"))) return MNN_CHARACTER_CAST["ogawa-student"];
   if (normJa.includes("小川博") || normJa.includes("小川") || normEn.includes("hiroshi") || normEn.includes("ogawa")) return MNN_CHARACTER_CAST["hiroshi-ogawa"];
   if (normJa.includes("伊藤") || normJa.includes("ちせ子") || normEn.includes("chiseko") || normEn.includes("ito")) return MNN_CHARACTER_CAST["chiseko-ito"];
   if (normJa.includes("渡辺") || normJa.includes("あけみ") || normEn.includes("akemi") || normEn.includes("watanabe")) return MNN_CHARACTER_CAST["akemi-watanabe"];
@@ -887,6 +1074,12 @@ export function getMnnCharacterProfile(
   if (normJa.includes("野村") || normEn.includes("nomura")) return MNN_CHARACTER_CAST["nomura"];
   if (normJa.includes("池田") || normEn.includes("ikeda")) return MNN_CHARACTER_CAST["ikeda"];
   if (normJa.includes("リンリン") || normEn.includes("linlin")) return MNN_CHARACTER_CAST["linlin"];
+  if (normJa.includes("イルワン") || normEn.includes("ilwan")) return MNN_CHARACTER_CAST["ilwan"];
+  if (normJa.includes("ジャン") || normEn === "jean") return MNN_CHARACTER_CAST["jean"];
+  if (normJa.includes("山口") || normEn.includes("yamaguchi")) return MNN_CHARACTER_CAST["yamaguchi"];
+  if (normJa === "張" || normEn === "zhang") return MNN_CHARACTER_CAST["zhang"];
+  if (normJa.includes("優太") || normEn.includes("yuta")) return MNN_CHARACTER_CAST["yuta"];
+  if (normJa.includes("ミランダ") || normEn.includes("miranda")) return MNN_CHARACTER_CAST["miranda"];
 
   return null;
 }
@@ -1129,7 +1322,8 @@ export function getAllCharacterAvatars(): CharacterAvatar[] {
  */
 export function getCharacterAvatar(
   speaker?: string | null,
-  speakerJa?: string | null
+  speakerJa?: string | null,
+  bookId?: string
 ): CharacterAvatar | null {
   const normEn = (speaker || "").toLowerCase().trim();
   const normJa = (speakerJa || "").trim();
@@ -1147,10 +1341,22 @@ export function getCharacterAvatar(
     return MNN_SERVICE_ROLES[normEn];
   }
 
-  // Minna no Nihongo I cast match (check specific MNN characters before general Genki surname rules)
-  const mnnProfile = getMnnCharacterProfile(speaker, speakerJa);
+  // Minna no Nihongo I–IV cast match (check specific MNN characters before general Genki surname rules)
+  const mnnProfile = getMnnCharacterProfile(speaker, speakerJa, bookId);
   if (mnnProfile) {
     return mnnProfile;
+  }
+
+  // MNN IV Side Roles
+  if (normJa.includes("青木") || normEn.includes("aoki")) return MNN_SERVICE_ROLES["aoki"];
+  if (normJa === "南" || normEn === "minami") return MNN_SERVICE_ROLES["minami"];
+  if (normJa.includes("古田") || normEn.includes("furuta")) return MNN_SERVICE_ROLES["furuta"];
+  if (normJa.includes("マヨラン") || normEn.includes("mayolan")) return MNN_SERVICE_ROLES["mayolan"];
+  if (normJa.includes("松下") || normEn.includes("matsushita")) return MNN_SERVICE_ROLES["matsushita"];
+  if (normJa.includes("アンヌ") || normEn === "anne") return MNN_SERVICE_ROLES["anne"];
+  if (normJa.includes("臥牙丸") || normEn.includes("gagamaru")) return MNN_SERVICE_ROLES["gagamaru"];
+  if (normJa.includes("面接担当者") || normJa === "担当者" || normEn.includes("interviewer")) {
+    return MNN_SERVICE_ROLES["interviewer"];
   }
 
   // Minna no Nihongo I service roles

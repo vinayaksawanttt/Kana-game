@@ -70,6 +70,7 @@ export function WorkbookDrillMode({
   const [romajiIme, setRomajiIme] = useState(initialRomajiIme);
   const [retryMissedOnly, setRetryMissedOnly] = useState(false);
   const [missedItemIds, setMissedItemIds] = useState<Set<string>>(new Set());
+  const [showTranscript, setShowTranscript] = useState(false);
 
   const activeItems: FlattenedWorkbookItem[] = useMemo(() => {
     if (!retryMissedOnly) return flatItems;
@@ -432,6 +433,46 @@ export function WorkbookDrillMode({
                     ))}
                   </tbody>
                 </table>
+              </div>
+            )}
+
+            {/* Passage / Listening Transcript (N1 Paragraph Cloze, Reading, Listening) */}
+            {current.section.passage && (
+              <div className="rounded-2xl border border-[var(--line)] bg-[var(--surface-overlay)]/20 p-4 space-y-2.5">
+                {current.section.type === "listening" ? (
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div className="flex items-center gap-2">
+                      <AudioButton
+                        text={current.section.passage}
+                        size="sm"
+                        label="Play listening comprehension audio"
+                      />
+                      <span className="text-xs font-bold text-[var(--ink)]">
+                        Listening Audio
+                      </span>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => setShowTranscript((p) => !p)}
+                      className="inline-flex items-center gap-1.5 rounded-xl border border-[var(--line)] bg-[var(--surface)] px-2.5 py-1 text-xs font-bold text-[var(--muted)] hover:text-[var(--ink)] cursor-pointer"
+                    >
+                      {showTranscript ? <EyeOff size={13} /> : <Eye size={13} />}
+                      <span>{showTranscript ? "Hide Transcript" : "Show Transcript"}</span>
+                    </button>
+                  </div>
+                ) : (
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-[11px] font-extrabold uppercase tracking-wider text-[var(--muted)]">
+                      Passage
+                    </span>
+                    <AudioButton text={current.section.passage} size="sm" label="Read passage aloud" />
+                  </div>
+                )}
+                {(current.section.type !== "listening" || showTranscript) && (
+                  <div className="rounded-xl border border-[var(--line)] bg-[var(--surface)] p-3.5 font-japanese text-xs sm:text-sm leading-7 text-[var(--ink)] whitespace-pre-line">
+                    {current.section.passage}
+                  </div>
+                )}
               </div>
             )}
 

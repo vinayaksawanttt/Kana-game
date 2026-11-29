@@ -1,31 +1,39 @@
 {
   "schemaVersion": "1.2.0",
-  "generatedAt": "2026-11-28T07:03:38.747Z",
-  "bundleHash": "0d14286e2be0",
+  "generatedAt": "2026-11-29T10:39:29.092Z",
+  "bundleHash": "2122ee756936",
   "assets": {
     "books/genki-1.json": {
-      "hash": "0c23644f817c",
-      "bytes": 794342
+      "hash": "865eeac6e82b",
+      "bytes": 752189
     },
     "books/genki-2.json": {
-      "hash": "3cf6ab382e93",
-      "bytes": 785367
+      "hash": "be3cc12db630",
+      "bytes": 746935
     },
     "books/index.json": {
-      "hash": "bfef8ddb6397",
-      "bytes": 3370
+      "hash": "4bdb2448fda2",
+      "bytes": 4775
     },
     "books/mnn-1.json": {
-      "hash": "a0b086185547",
-      "bytes": 1974019
+      "hash": "f8d1ebdd0dc7",
+      "bytes": 1906696
     },
     "books/mnn-2.json": {
-      "hash": "88643ac6c08f",
-      "bytes": 1719212
+      "hash": "ed5468dc1157",
+      "bytes": 1637905
     },
     "books/mnn-3.json": {
-      "hash": "3a79f85ece02",
-      "bytes": 719956
+      "hash": "c9d0ae5502eb",
+      "bytes": 706783
+    },
+    "books/mnn-4.json": {
+      "hash": "3f66f151514d",
+      "bytes": 755455
+    },
+    "books/try-n1.json": {
+      "hash": "600b646bdbb1",
+      "bytes": 571337
     },
     "dictionary-index.json": {
       "hash": "3d98ac74562d",

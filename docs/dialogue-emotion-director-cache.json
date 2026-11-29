@@ -357,39 +357,39 @@
     "tempoDynamicsScale": 1.05
   },
   "l20-scene-i-1": {
-    "style": "sad",
-    "phrasedJa": "ううん。帰りたいけど、……。",
-    "speedScale": 0.94,
-    "intonationScale": 1.05,
-    "tempoDynamicsScale": 0.95
+    "style": "warm",
+    "phrasedJa": "光栄です。よろしくお願いします。",
+    "speedScale": 0.95,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
   },
   "l20-scene-i-3": {
     "style": "normal",
-    "phrasedJa": "ううん、ない。",
-    "speedScale": 0.96,
-    "intonationScale": 0.98,
-    "tempoDynamicsScale": 1.0
-  },
-  "l20-scene-i-5": {
-    "style": "cheerful",
-    "phrasedJa": "うん。いつごろ？",
-    "speedScale": 1.02,
-    "intonationScale": 1.25,
+    "phrasedJa": "はい、6歳から柔道を始めました。ですが、僕のうちが今活躍している黒海関の実家の近くだったことから、相撲に興味を持ちました。それで相撲を始めて、2005年のジュニア世界選手権大会で日本へ来たのがきっかけです。",
+    "speedScale": 1.0,
+    "intonationScale": 1.0,
     "tempoDynamicsScale": 1.1
   },
+  "l20-scene-i-5": {
+    "style": "sad",
+    "phrasedJa": "いえ、そうでもなかったんですよ。入門した翌年に父が交通事故で亡くなりました。また、十両に上がるのに3年もかかりました。けれども、父の命日の前日に昇進の知らせを受けたので、すごくうれしかったです。",
+    "speedScale": 0.94,
+    "intonationScale": 0.95,
+    "tempoDynamicsScale": 0.9
+  },
   "l20-scene-i-7": {
-    "style": "cheerful",
-    "phrasedJa": "いいよ。",
-    "speedScale": 1.04,
-    "intonationScale": 1.2,
-    "tempoDynamicsScale": 1.15
+    "style": "sad",
+    "phrasedJa": "ええ。優勝が決まってすぐ母に電話したんです。でも、声を聞いたとたんに、涙が……。",
+    "speedScale": 0.93,
+    "intonationScale": 0.98,
+    "tempoDynamicsScale": 0.88
   },
   "l20-scene-i-9": {
-    "style": "warm",
-    "phrasedJa": "ありがとう。待ってるよ。",
-    "speedScale": 0.98,
+    "style": "cheerful",
+    "phrasedJa": "はい。黒海関にいろいろ教えてもらってはいたんですが、先輩後輩の関係とか、やはり戸惑うことも多かったです。それから、食べ物。はじめのうちは魚のちゃんこ鍋が苦手でした。でも、外国人だからといってわがままは言えないし……。今では寿司も納豆もいけますよ。",
+    "speedScale": 1.02,
     "intonationScale": 1.15,
-    "tempoDynamicsScale": 1.05
+    "tempoDynamicsScale": 1.2
   },
   "l20-scene-iii-1": {
     "style": "cheerful",
@@ -1100,38 +1100,38 @@
   },
   "l13-scene-i-6": {
     "style": "normal",
-    "phrasedJa": "わたしはてんぷら定食。",
+    "phrasedJa": "どんなことわざですか。",
+    "speedScale": 1.0,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.0
+  },
+  "l13-scene-i-8": {
+    "style": "normal",
+    "phrasedJa": "日本語だったら、笑う門には福来るってとこかな。",
     "speedScale": 0.98,
     "intonationScale": 1.05,
     "tempoDynamicsScale": 1.0
   },
-  "l13-scene-i-8": {
-    "style": "warm",
-    "phrasedJa": "てんぷら定食と牛どんですね。少々お待ちください。",
-    "speedScale": 0.95,
-    "intonationScale": 1.15,
-    "tempoDynamicsScale": 1.1
-  },
   "l13-scene-i-9": {
-    "style": "polite",
-    "phrasedJa": "1,680円でございます。",
-    "speedScale": 0.95,
-    "intonationScale": 1.08,
-    "tempoDynamicsScale": 1.05
+    "style": "cheerful",
+    "phrasedJa": "そうそう、この前、太郎がおばあさんに道を聞かれて、その場所まで連れて行ってあげたって言うんですよ。",
+    "speedScale": 1.03,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.2
   },
   "l13-scene-i-10": {
-    "style": "normal",
-    "phrasedJa": "すみません。別々にお願いします。",
-    "speedScale": 0.94,
-    "intonationScale": 1.12,
-    "tempoDynamicsScale": 1.02
+    "style": "warm",
+    "phrasedJa": "ふうん、太郎君らしいですね。",
+    "speedScale": 1.0,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
   },
   "l13-scene-i-11": {
-    "style": "warm",
-    "phrasedJa": "はい。てんぷら定食は980円、牛どんは700円です。",
-    "speedScale": 0.96,
-    "intonationScale": 1.1,
-    "tempoDynamicsScale": 1.08
+    "style": "surprise",
+    "phrasedJa": "でしょう。わたしも太郎を褒めて、きっといいことあるよ。情けは人のためならずっていうからって言ったら、太郎がえっ、親切は人のためにならないってどういうこと？ですって。ちょっとびっくりしちゃいました。",
+    "speedScale": 1.05,
+    "intonationScale": 1.3,
+    "tempoDynamicsScale": 1.35
   },
   "l13-scene-ii-1": {
     "style": "normal",
@@ -1330,11 +1330,11 @@
     "tempoDynamicsScale": 1.05
   },
   "l15-scene-i-0": {
-    "style": "normal",
-    "phrasedJa": "いい映画でしたね。",
-    "speedScale": 0.99,
-    "intonationScale": 1.18,
-    "tempoDynamicsScale": 1.12
+    "style": "cheerful",
+    "phrasedJa": "ミラーさん、ちょっと。イルワンさん、うちの課のミラーです。ミラーさん、こちら、オスマン絨毯東京出張所のイルワン所長です。",
+    "speedScale": 1.0,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
   },
   "l15-scene-i-1": {
     "style": "normal",
@@ -1345,10 +1345,10 @@
   },
   "l15-scene-i-2": {
     "style": "normal",
-    "phrasedJa": "そうですか。ミラーさんのご家族は？",
-    "speedScale": 0.99,
-    "intonationScale": 1.18,
-    "tempoDynamicsScale": 1.12
+    "phrasedJa": "はじめまして。オスマン絨毯のイルワンです。よろしくお願いいたします。",
+    "speedScale": 0.95,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
   },
   "l15-scene-i-3": {
     "style": "normal",
@@ -1359,24 +1359,24 @@
   },
   "l15-scene-i-4": {
     "style": "normal",
-    "phrasedJa": "どちらにいらっしゃいますか。",
-    "speedScale": 0.99,
-    "intonationScale": 1.18,
-    "tempoDynamicsScale": 1.12
+    "phrasedJa": "そう。その名の通り、トルコでは老舗の織物会社なんですよ。",
+    "speedScale": 1.0,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.05
   },
   "l15-scene-i-5": {
     "style": "normal",
-    "phrasedJa": "両親はニューヨークの近くに住んでいます。姉はロンドンで働いています。木村さんのご家族は？",
-    "speedScale": 0.99,
-    "intonationScale": 1.18,
-    "tempoDynamicsScale": 1.12
+    "phrasedJa": "いえ、そんなことはありません。今は伝統的なものだけじゃなく、モダンなデザインの織物製品も製造しておりますが。",
+    "speedScale": 0.98,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
   },
   "l15-scene-i-6": {
-    "style": "normal",
-    "phrasedJa": "3人です。父は銀行員です。母は高校で英語を教えています。",
-    "speedScale": 1.0,
-    "intonationScale": 1.05,
-    "tempoDynamicsScale": 1.05
+    "style": "cheerful",
+    "phrasedJa": "イルワンさんは今回、日本の市場開拓のために来られたんですが、イスタンブール本社きっての営業マンでいらっしゃるんですよ。何しろ絨毯に関する知識ではイルワンさんの右に出る人はいないということですから。",
+    "speedScale": 1.02,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
   },
   "l15-scene-ii-0": {
     "style": "calm",
@@ -1512,80 +1512,80 @@
     "tempoDynamicsScale": 1.1
   },
   "l16-scene-i-0": {
-    "style": "normal",
-    "phrasedJa": "すみませんが、ちょっと使い方を教えてください。",
-    "speedScale": 0.95,
-    "intonationScale": 1.15,
+    "style": "cheerful",
+    "phrasedJa": "おはよう。",
+    "speedScale": 1.0,
+    "intonationScale": 1.2,
     "tempoDynamicsScale": 1.0
   },
   "l16-scene-i-1": {
-    "style": "normal",
-    "phrasedJa": "お引き出しですか。",
-    "speedScale": 0.96,
-    "intonationScale": 1.1,
-    "tempoDynamicsScale": 1.0
+    "style": "sad",
+    "phrasedJa": "おはよう……。",
+    "speedScale": 0.94,
+    "intonationScale": 0.96,
+    "tempoDynamicsScale": 0.9
   },
   "l16-scene-i-2": {
-    "style": "normal",
-    "phrasedJa": "そうです。",
+    "style": "warm",
+    "phrasedJa": "どうしたの？元気ないじゃない。",
     "speedScale": 0.98,
-    "intonationScale": 1.0,
-    "tempoDynamicsScale": 0.95
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.1
   },
   "l16-scene-i-3": {
-    "style": "normal",
-    "phrasedJa": "じゃ、まずここを押してください。",
-    "speedScale": 0.95,
-    "intonationScale": 1.1,
-    "tempoDynamicsScale": 1.0
+    "style": "sad",
+    "phrasedJa": "うん、ちょっと……。昨日、バイクでね……。",
+    "speedScale": 0.93,
+    "intonationScale": 0.98,
+    "tempoDynamicsScale": 0.9
   },
   "l16-scene-i-4": {
-    "style": "normal",
-    "phrasedJa": "はい。",
-    "speedScale": 0.96,
-    "intonationScale": 1.0,
-    "tempoDynamicsScale": 0.95
+    "style": "surprise",
+    "phrasedJa": "えっ、まさか…事故？",
+    "speedScale": 1.02,
+    "intonationScale": 1.3,
+    "tempoDynamicsScale": 1.2
   },
   "l16-scene-i-5": {
     "style": "normal",
-    "phrasedJa": "次にキャッシュカードをここに入れて、暗証番号を押してください。",
-    "speedScale": 0.95,
-    "intonationScale": 1.15,
-    "tempoDynamicsScale": 1.1
+    "phrasedJa": "まあ、事故っていうか……。ハンドル切り損ねて、ひっくり返っちゃったんだ。",
+    "speedScale": 0.96,
+    "intonationScale": 1.02,
+    "tempoDynamicsScale": 1.0
   },
   "l16-scene-i-6": {
     "style": "normal",
-    "phrasedJa": "はい。押しました。",
-    "speedScale": 0.95,
-    "intonationScale": 1.05,
-    "tempoDynamicsScale": 1.0
+    "phrasedJa": "ああ、びっくりした。あんまり落ち込んでるから、人身事故でも起こしたのかと思った。",
+    "speedScale": 1.0,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.05
   },
   "l16-scene-i-7": {
     "style": "normal",
-    "phrasedJa": "じゃ、金額を押してください。",
-    "speedScale": 0.96,
+    "phrasedJa": "危うく起こすところだったよ。交差点で左折しようとしたら、横から急に自転車が飛び出してきてね。あわててハンドル切ったら、スリップして、ひっくり返っちゃったんだ。",
+    "speedScale": 0.98,
     "intonationScale": 1.1,
-    "tempoDynamicsScale": 1.0
+    "tempoDynamicsScale": 1.15
   },
   "l16-scene-i-8": {
-    "style": "normal",
-    "phrasedJa": "5万円ですが、5……。",
-    "speedScale": 0.94,
-    "intonationScale": 1.05,
-    "tempoDynamicsScale": 1.05
+    "style": "warm",
+    "phrasedJa": "そうだったの。それでけがは？",
+    "speedScale": 0.98,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.0
   },
   "l16-scene-i-9": {
-    "style": "normal",
-    "phrasedJa": "この万円を押します。それからこの確認ボタンを押してください。",
+    "style": "sad",
+    "phrasedJa": "うん。ひざを打ったんだけど、それは大したことないんだ。問題はバイク。前のライトのカバーが割れちゃって。買ったばかりなのに……。ほんと、ついてないよ。",
     "speedScale": 0.95,
-    "intonationScale": 1.2,
-    "tempoDynamicsScale": 1.15
+    "intonationScale": 0.98,
+    "tempoDynamicsScale": 0.95
   },
   "l16-scene-i-10": {
     "style": "warm",
-    "phrasedJa": "はい。どうもありがとうございました。",
-    "speedScale": 0.96,
-    "intonationScale": 1.25,
+    "phrasedJa": "何言ってるの。けがが大したことなくてよかったじゃない。もし人をはねたりしてたら、大変だったじゃない。",
+    "speedScale": 1.02,
+    "intonationScale": 1.22,
     "tempoDynamicsScale": 1.2
   },
   "l16-scene-ii-1": {
@@ -2142,11 +2142,11 @@
     "tempoDynamicsScale": 1.05
   },
   "l7-scene-ii-10": {
-    "style": "warm",
-    "phrasedJa": "わかった。じゃ、また 今度ね。",
+    "style": "surprise",
+    "phrasedJa": "セ・ロ・テ・ー・プですか。",
     "speedScale": 0.95,
-    "intonationScale": 1.08,
-    "tempoDynamicsScale": 0.98
+    "intonationScale": 1.3,
+    "tempoDynamicsScale": 1.15
   },
   "l9-scene-iv-7": {
     "style": "normal",
@@ -2166,22 +2166,22 @@
     "style": "cheerful",
     "phrasedJa": "映画のチケットをもらいました。いっしょに行きませんか。",
     "speedScale": 1.04,
-    "intonationScale": 1.25,
+    "intonationScale": 1.28,
     "tempoDynamicsScale": 1.2
   },
   "l9-scene-iv-12": {
     "style": "normal",
     "phrasedJa": "来週の土曜日です。",
     "speedScale": 0.98,
-    "intonationScale": 1.05,
+    "intonationScale": 1.1,
     "tempoDynamicsScale": 1.0
   },
   "l9-scene-iv-14": {
     "style": "calm",
     "phrasedJa": "そうですか。",
     "speedScale": 0.95,
-    "intonationScale": 0.98,
-    "tempoDynamicsScale": 0.9
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 0.95
   },
   "l10-scene-ii-3": {
     "style": "surprise",
@@ -2361,37 +2361,37 @@
   "l12-scene-ii-6": {
     "style": "cheerful",
     "phrasedJa": "きのう初めて生け花をしました。",
-    "speedScale": 1.02,
-    "intonationScale": 1.1,
-    "tempoDynamicsScale": 1.15
+    "speedScale": 1.0,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.1
   },
   "l12-scene-ii-8": {
-    "style": "calm",
+    "style": "normal",
     "phrasedJa": "ちょっと難しかったです。",
-    "speedScale": 0.94,
-    "intonationScale": 1.05,
-    "tempoDynamicsScale": 0.98
+    "speedScale": 0.95,
+    "intonationScale": 1.0,
+    "tempoDynamicsScale": 0.95
   },
   "l13-scene-i-0": {
     "style": "cheerful",
-    "phrasedJa": "もう12時ですよ。昼ごはんを食べに行きませんか。",
-    "speedScale": 1.04,
+    "phrasedJa": "お二人とも、お好み焼きは初めて？",
+    "speedScale": 1.02,
     "intonationScale": 1.25,
     "tempoDynamicsScale": 1.15
   },
   "l13-scene-i-2": {
-    "style": "normal",
-    "phrasedJa": "どこへ行きますか。",
-    "speedScale": 1.0,
-    "intonationScale": 1.1,
-    "tempoDynamicsScale": 1.0
+    "style": "cheerful",
+    "phrasedJa": "そうですか。こうしてわいわいおしゃべりしながら焼くと楽しいし、簡単だし、うちではよく作るんですよ。",
+    "speedScale": 1.04,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.2
   },
   "l13-scene-iii-7": {
     "style": "cheerful",
     "phrasedJa": "ええ、そうしましょう。",
     "speedScale": 1.02,
-    "intonationScale": 1.18,
-    "tempoDynamicsScale": 1.1
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.15
   },
   "l16-scene-ii-0": {
     "style": "normal",
@@ -2417,9 +2417,9 @@
   "l16-scene-ii-7": {
     "style": "cheerful",
     "phrasedJa": "友達に会って、美術館へ行って、それから公園を散歩しました。",
-    "speedScale": 1.0,
-    "intonationScale": 1.1,
-    "tempoDynamicsScale": 1.15
+    "speedScale": 1.04,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.25
   },
   "l16-scene-iii-0": {
     "style": "cheerful",
@@ -2440,14 +2440,14 @@
     "phrasedJa": "2年ぐらいです。高校を出てから、始めました。",
     "speedScale": 0.98,
     "intonationScale": 1.05,
-    "tempoDynamicsScale": 1.0
+    "tempoDynamicsScale": 1.1
   },
   "l16-scene-iii-7": {
-    "style": "calm",
+    "style": "normal",
     "phrasedJa": "いいえ、まだまだです。",
     "speedScale": 0.95,
-    "intonationScale": 0.98,
-    "tempoDynamicsScale": 0.9
+    "intonationScale": 1.0,
+    "tempoDynamicsScale": 0.95
   },
   "l16-scene-iv-1": {
     "style": "normal",
@@ -2460,8 +2460,8 @@
     "style": "warm",
     "phrasedJa": "そうですね。緑が多くて、きれいな所です。",
     "speedScale": 0.96,
-    "intonationScale": 1.08,
-    "tempoDynamicsScale": 1.05
+    "intonationScale": 1.22,
+    "tempoDynamicsScale": 1.18
   },
   "l16-scene-iv-3": {
     "style": "calm",
@@ -2513,11 +2513,11 @@
     "tempoDynamicsScale": 1.12
   },
   "l17-scene-iii-3": {
-    "style": "normal",
+    "style": "cheerful",
     "phrasedJa": "絵を見に行きませんか。",
-    "speedScale": 0.99,
-    "intonationScale": 1.18,
-    "tempoDynamicsScale": 1.12
+    "speedScale": 1.02,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.1
   },
   "l17-scene-iii-7": {
     "style": "calm",
@@ -2534,17 +2534,17 @@
     "tempoDynamicsScale": 1.05
   },
   "l18-scene-i-2": {
-    "style": "normal",
-    "phrasedJa": "どんな写真を撮りますか。",
-    "speedScale": 0.99,
-    "intonationScale": 1.18,
-    "tempoDynamicsScale": 1.12
+    "style": "cheerful",
+    "phrasedJa": "あ、あった、あった。",
+    "speedScale": 1.02,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
   },
   "l18-scene-i-6": {
-    "style": "normal",
-    "phrasedJa": "北海道に馬がたくさんいますよ。",
-    "speedScale": 1.0,
-    "intonationScale": 1.05,
+    "style": "warm",
+    "phrasedJa": "だって、このお皿もお茶碗も新婚時代の思い出がいっぱいなんだもの。",
+    "speedScale": 0.98,
+    "intonationScale": 1.2,
     "tempoDynamicsScale": 1.05
   },
   "l18-scene-ii-3": {
@@ -2639,17 +2639,17 @@
     "tempoDynamicsScale": 1.12
   },
   "l19-scene-ii-6": {
-    "style": "normal",
+    "style": "cheerful",
     "phrasedJa": "ええ、先週見ました。",
-    "speedScale": 1.0,
-    "intonationScale": 1.05,
-    "tempoDynamicsScale": 1.05
+    "speedScale": 1.02,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.1
   },
   "l19-scene-ii-8": {
     "style": "normal",
     "phrasedJa": "きれいでした。でも、長かったです。",
-    "speedScale": 1.0,
-    "intonationScale": 1.05,
+    "speedScale": 0.98,
+    "intonationScale": 1.1,
     "tempoDynamicsScale": 1.05
   },
   "l19-scene-iii-0": {
@@ -2674,11 +2674,11 @@
     "tempoDynamicsScale": 1.25
   },
   "l19-scene-iii-13": {
-    "style": "normal",
+    "style": "cheerful",
     "phrasedJa": "そうですね。絵をかいたり、音楽を聞いたりしたいです。",
-    "speedScale": 1.0,
-    "intonationScale": 1.05,
-    "tempoDynamicsScale": 1.05
+    "speedScale": 1.04,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.25
   },
   "l19-scene-iv-0": {
     "style": "normal",
@@ -2695,11 +2695,11 @@
     "tempoDynamicsScale": 1.12
   },
   "l20-scene-ii-8": {
-    "style": "normal",
+    "style": "cheerful",
     "phrasedJa": "どうだった？",
-    "speedScale": 0.99,
-    "intonationScale": 1.18,
-    "tempoDynamicsScale": 1.12
+    "speedScale": 1.0,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
   },
   "l20-scene-ii-10": {
     "style": "cheerful",
@@ -2732,9 +2732,9 @@
   "l20-scene-iii-5": {
     "style": "normal",
     "phrasedJa": "うん。",
-    "speedScale": 1.0,
+    "speedScale": 0.98,
     "intonationScale": 1.05,
-    "tempoDynamicsScale": 1.05
+    "tempoDynamicsScale": 0.95
   },
   "l20-scene-iv-5": {
     "style": "normal",
@@ -2753,16 +2753,16 @@
   "l20-scene-iv-8": {
     "style": "normal",
     "phrasedJa": "この漢字の読み方［を］知って［い］る？",
-    "speedScale": 0.99,
-    "intonationScale": 1.18,
-    "tempoDynamicsScale": 1.12
+    "speedScale": 0.98,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.15
   },
   "l20-scene-iv-10": {
-    "style": "normal",
+    "style": "cheerful",
     "phrasedJa": "じゃ、ちょっと教えて。",
     "speedScale": 1.0,
-    "intonationScale": 1.05,
-    "tempoDynamicsScale": 1.05
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.1
   },
   "l21-scene-ii-0": {
     "style": "normal",
@@ -2822,24 +2822,24 @@
   },
   "l22-scene-i-2": {
     "style": "cheerful",
-    "phrasedJa": "では、こちらはいかがですか。駅から10分で、家賃は83,000円です。",
-    "speedScale": 0.98,
+    "phrasedJa": "その通りですね。とにかく希望する人は全員保育所に入れるようにするべきですよ。",
+    "speedScale": 1.02,
     "intonationScale": 1.2,
     "tempoDynamicsScale": 1.1
   },
   "l22-scene-i-4": {
-    "style": "normal",
-    "phrasedJa": "押し入れです。布団を入れる所ですよ。",
-    "speedScale": 0.96,
+    "style": "calm",
+    "phrasedJa": "保育施設の充実や教育の無償化…そうなると子どものいない人とか、お年寄りだけの家庭などでは負担のわりに受ける恩恵が少なくて不公平感があるんじゃないかな。",
+    "speedScale": 0.95,
     "intonationScale": 1.05,
-    "tempoDynamicsScale": 1.0
+    "tempoDynamicsScale": 0.98
   },
   "l22-scene-i-6": {
-    "style": "cheerful",
-    "phrasedJa": "ええ。今から行きましょうか。",
-    "speedScale": 1.02,
-    "intonationScale": 1.25,
-    "tempoDynamicsScale": 1.15
+    "style": "normal",
+    "phrasedJa": "なるほど。それに加えて、男性の育児参加も重要だと思います。今は核家族化しているので、男性も育児休暇を取らないとやっていけないんですけど、非常に取りにくいのが現実ですよね。",
+    "speedScale": 0.96,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.02
   },
   "l22-scene-ii-1": {
     "style": "normal",
@@ -2907,29 +2907,29 @@
   "l23-scene-i-5": {
     "style": "normal",
     "phrasedJa": "わかりました。それから本を借りたいとき、何か要りますか。",
-    "speedScale": 0.99,
-    "intonationScale": 1.18,
-    "tempoDynamicsScale": 1.12
+    "speedScale": 0.95,
+    "intonationScale": 1.22,
+    "tempoDynamicsScale": 1.1
   },
   "l23-scene-i-7": {
     "style": "warm",
     "phrasedJa": "はい。どうもありがとうございました。",
-    "speedScale": 0.97,
-    "intonationScale": 1.12,
-    "tempoDynamicsScale": 1.1
+    "speedScale": 0.94,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.02
   },
   "l23-scene-ii-5": {
-    "style": "calm",
+    "style": "normal",
     "phrasedJa": "すみません。",
     "speedScale": 0.94,
-    "intonationScale": 1.02,
-    "tempoDynamicsScale": 0.95
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 0.98
   },
   "l23-scene-ii-7": {
     "style": "normal",
     "phrasedJa": "友達が結婚したとき、どんな物をあげますか。",
-    "speedScale": 0.99,
-    "intonationScale": 1.18,
+    "speedScale": 0.96,
+    "intonationScale": 1.25,
     "tempoDynamicsScale": 1.12
   },
   "l23-scene-ii-11": {
@@ -2976,31 +2976,31 @@
   },
   "l24-scene-i-4": {
     "style": "normal",
-    "phrasedJa": "車は？",
-    "speedScale": 0.99,
-    "intonationScale": 1.18,
-    "tempoDynamicsScale": 1.12
+    "phrasedJa": "なるほど。ところで、日本へ留学されたきっかけは何ですか？",
+    "speedScale": 0.97,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.05
   },
   "l24-scene-i-6": {
     "style": "normal",
-    "phrasedJa": "昼ごはんはどうしますか。",
-    "speedScale": 0.99,
-    "intonationScale": 1.18,
-    "tempoDynamicsScale": 1.12
+    "phrasedJa": "そうですか。それで、そういうテレビのCMや、アニメの制作などにはご興味があるんですか。企画とか、宣伝とか、……。",
+    "speedScale": 0.96,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.05
   },
   "l24-scene-i-8": {
     "style": "normal",
-    "phrasedJa": "わたしが お弁当を持って行きましょうか。",
-    "speedScale": 0.99,
-    "intonationScale": 1.18,
-    "tempoDynamicsScale": 1.12
+    "phrasedJa": "なるほど。会社組織の中では必ずしも希望する職種につけるわけではありませんが、ジャンさんは当社でどのような仕事を希望されていますか。",
+    "speedScale": 0.95,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
   },
   "l24-scene-i-10": {
-    "style": "normal",
-    "phrasedJa": "じゃ、日曜日に。",
-    "speedScale": 1.0,
-    "intonationScale": 1.05,
-    "tempoDynamicsScale": 1.05
+    "style": "calm",
+    "phrasedJa": "分かりました。けっこうです。今日は、どうもありがとうございました。",
+    "speedScale": 0.94,
+    "intonationScale": 1.0,
+    "tempoDynamicsScale": 0.95
   },
   "l24-scene-ii-1": {
     "style": "warm",
@@ -3129,38 +3129,38 @@
     "tempoDynamicsScale": 0.95
   },
   "l20-scene-i-0": {
-    "style": "cheerful",
-    "phrasedJa": "夏休みは国へ帰る？",
-    "speedScale": 0.98,
-    "intonationScale": 1.25,
-    "tempoDynamicsScale": 1.1
+    "style": "warm",
+    "phrasedJa": "本日は、お忙しいところ、お時間をいただきありがとうございます。AKC研究センターのイー・ジンジュと申します。当センターの機関誌国際人に臥牙丸関のお話を伺いたいと思います。",
+    "speedScale": 0.94,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.0
   },
   "l20-scene-i-2": {
     "style": "normal",
-    "phrasedJa": "そう。タワポン君、富士山に登ったことある？",
-    "speedScale": 0.96,
+    "phrasedJa": "まず伺いたいのですが、グルジアの方が、なぜ、日本で相撲を取ろうと思われたのですか。",
+    "speedScale": 0.98,
     "intonationScale": 1.2,
     "tempoDynamicsScale": 1.05
   },
   "l20-scene-i-4": {
-    "style": "cheerful",
-    "phrasedJa": "じゃ、よかったら、いっしょに行かない？",
-    "speedScale": 0.98,
-    "intonationScale": 1.28,
+    "style": "surprise",
+    "phrasedJa": "そうですか。入門されて4か月で初土俵、それからわずか4年で関取に。順風満帆ですね。",
+    "speedScale": 1.02,
+    "intonationScale": 1.25,
     "tempoDynamicsScale": 1.15
   },
   "l20-scene-i-6": {
-    "style": "cheerful",
-    "phrasedJa": "8月の初めごろはどう？",
-    "speedScale": 0.97,
-    "intonationScale": 1.22,
-    "tempoDynamicsScale": 1.1
-  },
-  "l20-scene-i-8": {
-    "style": "warm",
-    "phrasedJa": "じゃ、いろいろ調べて、また電話するよ。",
+    "style": "sad",
+    "phrasedJa": "それは大変でしたね。そして二場所目で十両優勝……。お母様もさぞお喜びだったでしょうね。",
     "speedScale": 0.95,
     "intonationScale": 1.1,
+    "tempoDynamicsScale": 0.95
+  },
+  "l20-scene-i-8": {
+    "style": "calm",
+    "phrasedJa": "そうでしょうね。故郷を離れて日本での生活、中でも特殊な相撲部屋での生活は、お国の環境とは全く違っていて、大変なことも多かったのではないでしょうか。",
+    "speedScale": 0.96,
+    "intonationScale": 1.05,
     "tempoDynamicsScale": 1.0
   },
   "l20-scene-ii-0": {
@@ -3487,31 +3487,31 @@
   },
   "l22-scene-i-1": {
     "style": "normal",
-    "phrasedJa": "そうですね。家賃は8万円ぐらいで、駅から遠くない所がいいです。",
-    "speedScale": 1.0,
-    "intonationScale": 1.05,
+    "phrasedJa": "はい。女性が安心して子どもが産める社会にすること。働く女性が子どもを欲しいと思っても、保育所がない。あったとしても、費用が高い。それに時間が短い。これでは子どもを産むにも産めないと思うのですが。",
+    "speedScale": 0.98,
+    "intonationScale": 1.15,
     "tempoDynamicsScale": 1.05
   },
   "l22-scene-i-3": {
     "style": "normal",
-    "phrasedJa": "ダイニングキッチンと和室ですね。すみません。ここは何ですか。",
-    "speedScale": 0.99,
+    "phrasedJa": "それに、教育にお金がかかりすぎます。1人の子どもが生まれてから大学を出るまでに3,000万円はかかるそうです。そういうことを聞くと、子どもを持つのをためらう人がいます。せめて高校までは給食費や学費などすべてタダにしてもいいんじゃないでしょうか。",
+    "speedScale": 0.98,
     "intonationScale": 1.18,
-    "tempoDynamicsScale": 1.12
+    "tempoDynamicsScale": 1.08
   },
   "l22-scene-i-5": {
     "style": "normal",
-    "phrasedJa": "そうですか。この部屋、きょう見ることができますか。",
-    "speedScale": 0.99,
-    "intonationScale": 1.18,
-    "tempoDynamicsScale": 1.12
+    "phrasedJa": "でも、近い将来、4人のお年寄りが1人の若者に支えられるときが来るんです。今、若い人を支えておくことが、やがて自分を支えてもらうことになるんじゃないでしょうか。",
+    "speedScale": 0.97,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.03
   },
   "l22-scene-i-7": {
     "style": "normal",
-    "phrasedJa": "ええ、お願いします。",
-    "speedScale": 1.0,
-    "intonationScale": 1.05,
-    "tempoDynamicsScale": 1.05
+    "phrasedJa": "そうですね。日本の父親は子育てにもっと積極的に参加するべきじゃないでしょうか。子育ての放棄やイジメなんかが起きるのは、母親1人だけに任せているからじゃないかと思います。",
+    "speedScale": 0.98,
+    "intonationScale": 1.16,
+    "tempoDynamicsScale": 1.06
   },
   "l22-scene-ii-0": {
     "style": "normal",
@@ -3647,25 +3647,25 @@
     "tempoDynamicsScale": 1.05
   },
   "l23-scene-i-0": {
-    "style": "warm",
-    "phrasedJa": "はい、みどり図書館です。",
-    "speedScale": 0.96,
-    "intonationScale": 1.15,
-    "tempoDynamicsScale": 1.0
+    "style": "cheerful",
+    "phrasedJa": "皆さん、こんにちは。カリナと申します。今日はクマゲラの棲む森についてお話しします。クマゲラって何でしょうか。クマのような動物？……いいえ。クマゲラとは啄木鳥という鳥の仲間です。頭からしっぽの先までの長さは40センチから50センチ、頭の後ろの羽毛が赤い色をしています。",
+    "speedScale": 0.98,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
   },
   "l23-scene-i-2": {
     "style": "normal",
-    "phrasedJa": "本田駅から12番のバスに乗って、図書館前で降りてください。3つ目です。",
-    "speedScale": 0.98,
-    "intonationScale": 1.05,
-    "tempoDynamicsScale": 1.02
+    "phrasedJa": "クマゲラの棲む白神山地は日本に残された最大のブナの原生林で、広さは1万7000ヘクタールあります。そこにはクマゲラをはじめ、多種多様な動植物が見られます。しかし、戦後、ブナは使い道のあまりない木材だからと伐採されました。また、それを運び出すために道が造られました。こうしてブナの原生林は次第に狭められてきました。一方で、ブナの原生林を守ろうという動きが出てきました。ちょうどそのころ、青森と秋田を結ぶ新たな道路が計画され、開発か保護かの議論が起こりました。その中でかぎとなったのがクマゲラでした。クマゲラにとって、巣作り、餌集め、ねぐらのどれをとってもブナの木の存在は欠かせません。天然記念物であると同時に絶滅危惧種に指定されているクマゲラを守るためには、ブナの伐採を止めさせる必要があったというわけです。結局、道路計画は見直され、中止されました。そしてその後、白神山地は世界自然遺産として登録されたのです。",
+    "speedScale": 0.95,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
   },
   "l23-scene-i-4": {
-    "style": "normal",
-    "phrasedJa": "ええ。降りると、前に公園があります。図書館は公園の中の白い建物です。",
-    "speedScale": 0.97,
-    "intonationScale": 1.03,
-    "tempoDynamicsScale": 0.98
+    "style": "warm",
+    "phrasedJa": "持続可能な開発という言葉があります。私は、人間にはそれを可能にする知恵があると信じます。ブナ林のすばらしさは言うまでもありません。そして、人間の知恵が生かされた素晴らしい森のように、白神山地を守ることもできるはずです。水、大気、食糧…、世界中に多くの環境問題が存在しています。それらを解決していくためには、国を超えて人々が理解し合い、経験と知識を共有し、ともに協力し合うことが必要です。私は、一人の地球市民として、できることから始めていきたいと思います。ご清聴ありがとうございました。",
+    "speedScale": 0.96,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.2
   },
   "l23-scene-i-6": {
     "style": "normal",
@@ -3843,39 +3843,39 @@
     "tempoDynamicsScale": 1.02
   },
   "l24-scene-i-1": {
-    "style": "warm",
-    "phrasedJa": "ありがとうございます。じゃ、すみませんが、9時ごろお願いします。",
+    "style": "calm",
+    "phrasedJa": "はい。御社は、グローバルに事業を展開されています。例えば、最近では私の国でも新しい工場を建設されました。原料である農産物の調達や雇用の確保を現地で行っていらっしゃるという点で、お互いの関係をwin-winなものにしてこられたと思います。私は、ぜひ御社で働きたいと思いました。",
     "speedScale": 0.95,
-    "intonationScale": 1.12,
-    "tempoDynamicsScale": 1.05
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.1
   },
   "l24-scene-i-3": {
-    "style": "normal",
-    "phrasedJa": "山田さんとミラーさんが来てくれます。",
-    "speedScale": 0.98,
-    "intonationScale": 1.05,
-    "tempoDynamicsScale": 1.0
+    "style": "warm",
+    "phrasedJa": "はい。まず、私にとってMKのカップ麺との出会いは、味も香りも衝撃的でした。日本に留学してからは、自炊生活をしておりますが、MKの商品は種類も豊富で、冷凍食品やレトルト食品まで、どこのスーパーでも手軽に手に入ります。お金がないときや時間がないとき、ちょっと贅沢をしたいときにもMKの商品は食生活を豊かにしてくれます。",
+    "speedScale": 0.96,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.15
   },
   "l24-scene-i-5": {
-    "style": "normal",
-    "phrasedJa": "山田さんに貸してもらいます。",
-    "speedScale": 0.98,
-    "intonationScale": 1.05,
-    "tempoDynamicsScale": 1.0
+    "style": "warm",
+    "phrasedJa": "はい。日本のアニメが大好きで、日本のことをもっと知りたくなったんです。来たばかりの頃は授業についていくのが大変でした。そのような時でもテレビのアニメはよく見ていました。その時に流れていた御社のCMはいつも元気いっぱいで、ずいぶん励まされました。",
+    "speedScale": 0.96,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.1
   },
   "l24-scene-i-7": {
     "style": "calm",
-    "phrasedJa": "えーと……。",
-    "speedScale": 0.94,
-    "intonationScale": 0.98,
-    "tempoDynamicsScale": 1.15
+    "phrasedJa": "はい。興味を持ったきっかけはテレビのアニメやCMでした。しかし、それは単なるきっかけです。私が日本に留学した目的は日本の科学技術を学ぶためです。卒業後は、生産関係の仕事に就き、技術を身につけ、将来的には開発の仕事に携われれば、と考えております。",
+    "speedScale": 0.95,
+    "intonationScale": 1.08,
+    "tempoDynamicsScale": 1.1
   },
   "l24-scene-i-9": {
-    "style": "warm",
-    "phrasedJa": "すみません。お願いします。",
-    "speedScale": 0.96,
-    "intonationScale": 1.08,
-    "tempoDynamicsScale": 1.02
+    "style": "cheerful",
+    "phrasedJa": "はい。私は大学では化学を専攻しました。特に食品に含まれるアミノ酸を卒論のテーマにしました。御社は、アミノ酸生産技術を応用した食品製造に実績があるだけでなく、近年は医薬品、化粧品、健康食品の分野にまで進出してらっしゃいます。私はまだ経験不足ですが、好奇心と企画力と忍耐力は誰にも負けないつもりです。もし機会が与えられましたら、現場で経験を積んで、新製品の開発に携わりたいと思っております。",
+    "speedScale": 0.98,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.2
   },
   "l24-scene-ii-0": {
     "style": "cheerful",
@@ -8548,10 +8548,10 @@
   },
   "l7-scene-ii-8": {
     "style": "normal",
-    "phrasedJa": "そう。じゃ、無理かな。",
-    "speedScale": 0.94,
-    "intonationScale": 1.05,
-    "tempoDynamicsScale": 0.95
+    "phrasedJa": "これは日本語で何ですか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.1
   },
   "l8-scene-i-0": {
     "style": "sad",
@@ -9636,14 +9636,14 @@
     "phrasedJa": "すみません。辞書、ありますか。",
     "speedScale": 0.95,
     "intonationScale": 1.2,
-    "tempoDynamicsScale": 1.05
+    "tempoDynamicsScale": 1.08
   },
   "l9-scene-iii-10": {
     "style": "normal",
     "phrasedJa": "ちょっと貸してください。",
-    "speedScale": 0.98,
-    "intonationScale": 1.05,
-    "tempoDynamicsScale": 1.0
+    "speedScale": 0.94,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
   },
   "l10-scene-ii-4": {
     "style": "cheerful",
@@ -9768,50 +9768,50 @@
     "style": "normal",
     "phrasedJa": "あのう、さくら大学の住所を知っていますか。",
     "speedScale": 0.94,
-    "intonationScale": 1.25,
-    "tempoDynamicsScale": 1.15
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
   },
   "l15-scene-iii-6": {
     "style": "warm",
     "phrasedJa": "すみませんが、教えてください。",
     "speedScale": 0.95,
-    "intonationScale": 1.1,
+    "intonationScale": 1.12,
     "tempoDynamicsScale": 1.05
   },
   "l17-scene-i-1": {
-    "style": "sad",
-    "phrasedJa": "きのうからのどが痛くて、熱も少しあります。",
-    "speedScale": 0.94,
-    "intonationScale": 1.02,
-    "tempoDynamicsScale": 0.95
+    "style": "warm",
+    "phrasedJa": "よくいらっしゃいました。お久しぶりですね。",
+    "speedScale": 0.96,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
   },
   "l17-scene-i-4": {
     "style": "normal",
-    "phrasedJa": "あのう、あしたから東京へ出張しなければなりません。",
-    "speedScale": 0.95,
-    "intonationScale": 1.08,
-    "tempoDynamicsScale": 1.0
+    "phrasedJa": "はい。失礼します。今日は急にお邪魔してすみません。",
+    "speedScale": 0.94,
+    "intonationScale": 1.0,
+    "tempoDynamicsScale": 0.95
   },
   "l17-scene-i-6": {
-    "style": "normal",
-    "phrasedJa": "はい。",
+    "style": "warm",
+    "phrasedJa": "ありがとうございます。",
     "speedScale": 0.98,
     "intonationScale": 1.05,
-    "tempoDynamicsScale": 1.02
+    "tempoDynamicsScale": 1.0
   },
   "l17-scene-i-8": {
-    "style": "calm",
-    "phrasedJa": "はい、わかりました。",
-    "speedScale": 0.96,
-    "intonationScale": 1.04,
-    "tempoDynamicsScale": 0.98
-  },
-  "l17-scene-i-10": {
-    "style": "warm",
-    "phrasedJa": "どうもありがとうございました。",
-    "speedScale": 0.98,
+    "style": "cheerful",
+    "phrasedJa": "こんにちは。",
+    "speedScale": 1.0,
     "intonationScale": 1.15,
     "tempoDynamicsScale": 1.05
+  },
+  "l17-scene-i-10": {
+    "style": "cheerful",
+    "phrasedJa": "6歳。",
+    "speedScale": 0.98,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
   },
   "l18-scene-iv-4": {
     "style": "normal",
@@ -9907,23 +9907,23 @@
   "l23-scene-iv-5": {
     "style": "normal",
     "phrasedJa": "ちょっとすみません。近くにコンビニがありますか。",
-    "speedScale": 0.95,
-    "intonationScale": 1.25,
-    "tempoDynamicsScale": 1.1
+    "speedScale": 0.96,
+    "intonationScale": 1.22,
+    "tempoDynamicsScale": 1.08
   },
   "l23-scene-iv-7": {
-    "style": "calm",
+    "style": "normal",
     "phrasedJa": "ええ。",
-    "speedScale": 1.0,
-    "intonationScale": 1.0,
-    "tempoDynamicsScale": 0.95
+    "speedScale": 0.98,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
   },
   "l23-scene-iv-9": {
     "style": "cheerful",
     "phrasedJa": "どうも。",
-    "speedScale": 0.98,
-    "intonationScale": 1.1,
-    "tempoDynamicsScale": 1.0
+    "speedScale": 1.0,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
   },
   "l24-scene-iii-9": {
     "style": "normal",
@@ -9980,5 +9980,1083 @@
     "speedScale": 0.96,
     "intonationScale": 1.0,
     "tempoDynamicsScale": 0.95
+  },
+  "l13-scene-i-4": {
+    "style": "cheerful",
+    "phrasedJa": "でしょ。ところで、サントスさん、いずみさんの結婚式でスピーチをしたんだって？",
+    "speedScale": 1.03,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.2
+  },
+  "l13-scene-i-14": {
+    "style": "cheerful",
+    "phrasedJa": "でも、そのことわざを太郎みたいに親切は人のためにならないから、しないほうがいいって思っている人が結構多いんですよ。",
+    "speedScale": 1.02,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.1
+  },
+  "l13-scene-i-18": {
+    "style": "normal",
+    "phrasedJa": "うん、聞くは一時の恥、聞かぬは一生の恥って言いますからね。",
+    "speedScale": 1.0,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.05
+  },
+  "l14-scene-i-0": {
+    "style": "normal",
+    "phrasedJa": "みどり町までお願いします。",
+    "speedScale": 0.96,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.0
+  },
+  "l14-scene-i-1": {
+    "style": "warm",
+    "phrasedJa": "うん。何気なくテレビをつけたら、銀河鉄道999ってのをやっててね。映像がきれいで音楽も神秘的で。その瞬間、はまっちゃったんだ。",
+    "speedScale": 0.98,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.05
+  },
+  "l14-scene-i-2": {
+    "style": "normal",
+    "phrasedJa": "すみません。あの信号を右へ曲がってください。",
+    "speedScale": 0.95,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.05
+  },
+  "l14-scene-i-3": {
+    "style": "normal",
+    "phrasedJa": "主人公は星野鉄郎。彼が謎の美女メーテルと宇宙の旅に出るっていう話なんだ。",
+    "speedScale": 0.98,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 0.95
+  },
+  "l14-scene-i-4": {
+    "style": "normal",
+    "phrasedJa": "ええ。",
+    "speedScale": 0.98,
+    "intonationScale": 1.0,
+    "tempoDynamicsScale": 0.95
+  },
+  "l14-scene-i-5": {
+    "style": "normal",
+    "phrasedJa": "ただの旅行じゃなくて、死なない体をもらうために、アンドロメダという星に行くんだ。そのとき乗るのが銀河鉄道999って宇宙列車。",
+    "speedScale": 0.96,
+    "intonationScale": 1.08,
+    "tempoDynamicsScale": 1.0
+  },
+  "l14-scene-i-6": {
+    "style": "normal",
+    "phrasedJa": "ええ、まっすぐ行ってください。",
+    "speedScale": 0.96,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
+  },
+  "l14-scene-i-7": {
+    "style": "normal",
+    "phrasedJa": "あの花屋の前で止めてください。",
+    "speedScale": 0.95,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.05
+  },
+  "l14-scene-i-8": {
+    "style": "normal",
+    "phrasedJa": "ふうん。どうして鉄郎は機械化されたいの？",
+    "speedScale": 0.98,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.0
+  },
+  "l14-scene-i-9": {
+    "style": "warm",
+    "phrasedJa": "これでお願いします。",
+    "speedScale": 0.96,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.0
+  },
+  "l14-scene-i-10": {
+    "style": "surprise",
+    "phrasedJa": "永遠の命？",
+    "speedScale": 0.94,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "l14-scene-i-11": {
+    "style": "sad",
+    "phrasedJa": "だけど、機械化から取り残された生身の人間もいたんだ。彼らは差別され、機械人間の狩猟の対象にされてしまうんだ。それで鉄郎のお母さんも殺されちゃうんだ。",
+    "speedScale": 0.93,
+    "intonationScale": 0.98,
+    "tempoDynamicsScale": 0.88
+  },
+  "l14-scene-i-12": {
+    "style": "surprise",
+    "phrasedJa": "ええーっ、お母さんが殺されちゃったの？",
+    "speedScale": 1.05,
+    "intonationScale": 1.32,
+    "tempoDynamicsScale": 1.3
+  },
+  "l14-scene-i-13": {
+    "style": "normal",
+    "phrasedJa": "うん。でね。お母さんの遺言で、鉄郎はアンドロメダを目指すことになるんだけど、その途中いろんな出来事に出遭うんだ。",
+    "speedScale": 0.97,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "l14-scene-i-14": {
+    "style": "normal",
+    "phrasedJa": "たとえば、どんな出来事？",
+    "speedScale": 1.0,
+    "intonationScale": 1.16,
+    "tempoDynamicsScale": 1.05
+  },
+  "l14-scene-i-15": {
+    "style": "sad",
+    "phrasedJa": "土星に向かう途中、食堂車でアルバイトをしているクレアって女の子に出会うんだけど、彼女、ガラスでできてんだ。鉄郎の温かい手に触れて、血の通った体になりたいって悲しげに言うんだ。食事のあと、鉄郎が幻覚に襲われて、もうだめかと思ったそのとき、クレアが身を投げ出して助けるんだ。彼女、粉々のガラス球になって宇宙に散って行っちゃうんだけどもね。",
+    "speedScale": 0.92,
+    "intonationScale": 0.95,
+    "tempoDynamicsScale": 0.85
+  },
+  "l14-scene-i-16": {
+    "style": "sad",
+    "phrasedJa": "かわいそうに。それで？",
+    "speedScale": 0.94,
+    "intonationScale": 0.98,
+    "tempoDynamicsScale": 0.9
+  },
+  "l14-scene-i-17": {
+    "style": "normal",
+    "phrasedJa": "それでね、機械化された体で永遠に生きるってことが本当に幸せなのかどうか、考え始めるんだよ。",
+    "speedScale": 0.96,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 0.95
+  },
+  "l14-scene-i-18": {
+    "style": "warm",
+    "phrasedJa": "そうだよな。死なないとわかったら、一生懸命生きる気がしないよな。で、結局どうなったの？永遠の命はもらったの？",
+    "speedScale": 0.98,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.1
+  },
+  "l14-scene-i-19": {
+    "style": "whisper",
+    "phrasedJa": "それがね、アンドロメダに着いてみると……。",
+    "speedScale": 0.93,
+    "intonationScale": 1.02,
+    "tempoDynamicsScale": 0.92
+  },
+  "l14-scene-i-20": {
+    "style": "cheerful",
+    "phrasedJa": "あ、ちょっと待って。最後まで言わないで。自分で読んでみるから。",
+    "speedScale": 1.02,
+    "intonationScale": 1.22,
+    "tempoDynamicsScale": 1.15
+  },
+  "l15-scene-i-7": {
+    "style": "normal",
+    "phrasedJa": "いやいや、そんな大したものじゃありません。来日して3か月になりますが、なかなか思うような成果はあげられていません。",
+    "speedScale": 0.94,
+    "intonationScale": 1.0,
+    "tempoDynamicsScale": 0.95
+  },
+  "l15-scene-i-9": {
+    "style": "calm",
+    "phrasedJa": "そうだったらいいんですが。",
+    "speedScale": 0.96,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 0.98
+  },
+  "l15-scene-i-10": {
+    "style": "cheerful",
+    "phrasedJa": "そうそう、イルワンさんは太鼓がご趣味でね、なんでも新潟の大学に留学されてたころ、太鼓に魅せられて、地元の太鼓教室で腕を磨かれたそうですよ。",
+    "speedScale": 1.04,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.2
+  },
+  "l15-scene-i-12": {
+    "style": "warm",
+    "phrasedJa": "ええ。佐渡には世界中から太鼓好きが集まってくるんですよ。",
+    "speedScale": 0.98,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
+  },
+  "l15-scene-i-14": {
+    "style": "cheerful",
+    "phrasedJa": "特に佐渡おけさがお得意で、地元の人、顔負けなんですって。",
+    "speedScale": 1.02,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "l15-scene-i-15": {
+    "style": "normal",
+    "phrasedJa": "いえ、それほどでも。ただ、自分で言うのもなんですが、子どものときからリズム感だけはあるって言われてきました。",
+    "speedScale": 0.96,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 0.98
+  },
+  "l15-scene-i-17": {
+    "style": "sweet",
+    "phrasedJa": "よろしかったら、この日曜日、昔の仲間と発表会に出るんですが、いらっしゃいませんか。ご招待いたしますよ。",
+    "speedScale": 1.0,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "l15-scene-i-19": {
+    "style": "surprise",
+    "phrasedJa": "本当にお伺いしてもよろしいんでしょうか。",
+    "speedScale": 0.95,
+    "intonationScale": 1.3,
+    "tempoDynamicsScale": 1.2
+  },
+  "l15-scene-i-20": {
+    "style": "cheerful",
+    "phrasedJa": "もちろんですよ。あ、そろそろ失礼いたします。あちらの方にご挨拶を。",
+    "speedScale": 1.02,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
+  },
+  "l15-scene-i-21": {
+    "style": "warm",
+    "phrasedJa": "どうぞ、どうぞ。また、のちほど。",
+    "speedScale": 0.98,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
+  },
+  "l16-scene-i-11": {
+    "style": "sad",
+    "phrasedJa": "まあ、それはそうだけど……。バイク屋へ持って行ったら、修理に2万円ぐらいかかるって。今月はバイトもしてないし。お金のないときに限って、お金が必要になるんだよなあ。ほんと、泣きたい気分だよ。",
+    "speedScale": 0.94,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.1
+  },
+  "l16-scene-i-12": {
+    "style": "warm",
+    "phrasedJa": "うーん、2万円ぐらいで済んでよかったじゃない。命には代えられないだよ。",
+    "speedScale": 0.98,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.05
+  },
+  "l16-scene-i-13": {
+    "style": "sad",
+    "phrasedJa": "でもなあ……。あーあ。バスで通うしかないなあ。",
+    "speedScale": 0.92,
+    "intonationScale": 0.95,
+    "tempoDynamicsScale": 0.88
+  },
+  "l16-scene-i-14": {
+    "style": "cheerful",
+    "phrasedJa": "元気出してよ。今日、お昼ご飯、いっしょに食べようよ。私がおごるから。",
+    "speedScale": 1.04,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.25
+  },
+  "l16-scene-i-15": {
+    "style": "warm",
+    "phrasedJa": "うん。ありがとう。",
+    "speedScale": 0.96,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "l17-scene-i-3": {
+    "style": "warm",
+    "phrasedJa": "ありがとうございます。じゃ、遠慮なくいただきます。あ、どうぞおかけください。",
+    "speedScale": 0.95,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.02
+  },
+  "l17-scene-i-5": {
+    "style": "warm",
+    "phrasedJa": "いいえ。とんでもないですが、どうぞごゆっくりなさってください。",
+    "speedScale": 0.95,
+    "intonationScale": 1.08,
+    "tempoDynamicsScale": 1.0
+  },
+  "l17-scene-i-7": {
+    "style": "cheerful",
+    "phrasedJa": "あ、優太、こっちにおいで。お父さんの会社のサントスさんだよ。ご挨拶しなさい。",
+    "speedScale": 1.02,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "l17-scene-i-12": {
+    "style": "warm",
+    "phrasedJa": "大きいほうかな。この春から1年生なんだけど。早いもんだよ、子どもが成長するのは。",
+    "speedScale": 0.96,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.08
+  },
+  "l17-scene-i-14": {
+    "style": "cheerful",
+    "phrasedJa": "うん、幼稚園で作ったんだ。",
+    "speedScale": 1.02,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.12
+  },
+  "l17-scene-i-16": {
+    "style": "calm",
+    "phrasedJa": "サントスさんは節分、ご存じなんですか。わたしは優太が幼稚園に行くようになってはじめて……。",
+    "speedScale": 0.94,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
+  },
+  "l17-scene-i-18": {
+    "style": "cheerful",
+    "phrasedJa": "サントスさん、今どきの日本の若者なんかより、よっぽど詳しいんじゃない？",
+    "speedScale": 1.04,
+    "intonationScale": 1.22,
+    "tempoDynamicsScale": 1.15
+  },
+  "l17-scene-i-20": {
+    "style": "cheerful",
+    "phrasedJa": "あのね、あした豆まきするんだ。お父さんが鬼になるんだよ。",
+    "speedScale": 1.05,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.2
+  },
+  "l17-scene-i-22": {
+    "style": "cheerful",
+    "phrasedJa": "ううん。お父さんは優しいよ。お母さんのほうが怖い。",
+    "speedScale": 1.02,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.1
+  },
+  "l17-scene-i-23": {
+    "style": "warm",
+    "phrasedJa": "優太ったら。さあ、サッカーの練習に行くんでしょ。",
+    "speedScale": 0.96,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.05
+  },
+  "l17-scene-i-25": {
+    "style": "surprise",
+    "phrasedJa": "すごい！おじさん、今度いっしょにサッカー、やろうよ！",
+    "speedScale": 1.06,
+    "intonationScale": 1.32,
+    "tempoDynamicsScale": 1.3
+  },
+  "l17-scene-i-27": {
+    "style": "cheerful",
+    "phrasedJa": "うん！",
+    "speedScale": 1.05,
+    "intonationScale": 1.28,
+    "tempoDynamicsScale": 1.25
+  },
+  "l19-scene-i-0": {
+    "style": "cheerful",
+    "phrasedJa": "司会の山口です。今日は皆さんのさくら大学演劇部への入部を歓迎してささやかな会を行いたいと思います。まずは部長の南先輩からご挨拶をお願いします。",
+    "speedScale": 1.02,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "l19-scene-i-1": {
+    "style": "warm",
+    "phrasedJa": "はい。部長の南です。皆さん、入学おめでとうございます。我が演劇部は代々全国大学演劇祭で優秀な成績を収めてきた歴史ある部です。その伝統と誇りをぜひ受け継いでもらいたいと思います。",
+    "speedScale": 0.96,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
+  },
+  "l19-scene-i-2": {
+    "style": "cheerful",
+    "phrasedJa": "では、次に、古田先輩、一言お願いします。続いて、新入生にバトンを回しますので、心の準備をしておいてください。じゃ、古田さん。",
+    "speedScale": 1.0,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "l19-scene-i-3": {
+    "style": "calm",
+    "phrasedJa": "古田です。僕は現在4年生ですが、実は大学7年目です。演劇というと、みんな役者を思い浮かべるでしょう。しかし、演劇が出来上がるには、まず、脚本、舞台装置、衣装作り、それから役者が登場するのです。決して華やかなだけの世界ではないということを覚えておいてほしいです。練習は厳しいですから覚悟してください。",
+    "speedScale": 0.94,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 0.95
+  },
+  "l19-scene-i-4": {
+    "style": "normal",
+    "phrasedJa": "では、これから、新入生に登場願いますが、ただの自己紹介ではなく、何か自分をアピールするようなことを話してください。先輩が聞いて、このキャラクターはこの役割にいいんじゃないかとイメージできるようにお願いします。では、最初の人からどうぞ。マヨラン君。",
+    "speedScale": 0.98,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
+  },
+  "l19-scene-i-5": {
+    "style": "cheerful",
+    "phrasedJa": "はい。工学部のマヨランです。ちょっと自慢話になりますが、僕は高専時代にロボットコンテストで優勝しました。学校の行事だったので、はじめは嫌だなあと思っていました。でも作っていくうちに、僕の足がタイヤに、腕がストッパーに、筋肉がモーターに、そして心がロボットの中に入っていったような気がしました。僕が、僕を作っている、その僕が僕を動かしている、そう思うと何だか楽しくなりました。ロボット作りの経験を生かして舞台装置作りにお役に立てたらいいなと思っています。",
+    "speedScale": 1.04,
+    "intonationScale": 1.3,
+    "tempoDynamicsScale": 1.25
+  },
+  "l19-scene-i-6": {
+    "style": "warm",
+    "phrasedJa": "経済学部の松下です。僕は小学校から高校まで野球部にいました。でも万年補欠、一度もレギュラーになったことがありません。でも、そのおかげで、華やかな世界を支える下積みの人間の心の痛みを知っているつもりです。よろしくお願いします。",
+    "speedScale": 0.95,
+    "intonationScale": 1.08,
+    "tempoDynamicsScale": 0.98
+  },
+  "l19-scene-i-7": {
+    "style": "sweet",
+    "phrasedJa": "医学部のアンヌです。私は高校で落語のサークルに入っていました。得意の小噺をひとつ聞いてください。先生、私、手術初めてなんです。大丈夫でしょうか大丈夫ですよ。私も初めてですから。できれば喜劇のほうをやりたいんですけど、大丈夫でしょうか。",
+    "speedScale": 1.02,
+    "intonationScale": 1.28,
+    "tempoDynamicsScale": 1.2
+  },
+  "l19-scene-i-8": {
+    "style": "cheerful",
+    "phrasedJa": "ユニークなキャラクターが揃ったようで、我が演劇部の伝統も無事引き継がれていきそうです。では、あしたからの練習、気を引き締めてやっていきましょう。",
+    "speedScale": 1.05,
+    "intonationScale": 1.32,
+    "tempoDynamicsScale": 1.3
+  },
+  "l20-scene-i-10": {
+    "style": "surprise",
+    "phrasedJa": "あ、そうですか。それにしても、ががまるという四股名は力強い響きですね。",
+    "speedScale": 1.04,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.1
+  },
+  "l20-scene-i-11": {
+    "style": "warm",
+    "phrasedJa": "ええ、子どものときからのニックネームのガガに師匠が期待をこめて、いい漢字を選んでくれました。",
+    "speedScale": 1.0,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "l20-scene-i-12": {
+    "style": "normal",
+    "phrasedJa": "そうですか。ところで、お国の若者から力士になりたいと言われたら、どんなアドバイスをされますか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.05
+  },
+  "l20-scene-i-13": {
+    "style": "calm",
+    "phrasedJa": "そうですねえ。僕は18歳でグルジアを立ったとき、自分は生まれ変わるんだ、って思いました。どこでも、違ったルールはある。相撲の世界の慣習を理解し、守ること。常に感謝の気持ちを忘れない。努力すれば努力しただけ報いられる世界だと思っています。",
+    "speedScale": 0.96,
+    "intonationScale": 1.02,
+    "tempoDynamicsScale": 1.15
+  },
+  "l20-scene-i-14": {
+    "style": "warm",
+    "phrasedJa": "いいお言葉をいただきました。最後に、応援してくれているご家族、お友達、そしてファンの皆さんに一言、お願いします。",
+    "speedScale": 0.97,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.05
+  },
+  "l20-scene-i-15": {
+    "style": "cheerful",
+    "phrasedJa": "はい。これからも毎日のけいこを一生懸命頑張って、常に今より高いところを目指したいです。応援よろしくお願いします。",
+    "speedScale": 1.03,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.2
+  },
+  "l20-scene-i-16": {
+    "style": "warm",
+    "phrasedJa": "さらなるご活躍をお祈りしております。本日は本当にありがとうございました。",
+    "speedScale": 0.95,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.0
+  },
+  "l20-scene-i-17": {
+    "style": "warm",
+    "phrasedJa": "こちらこそ、ありがとうございました。",
+    "speedScale": 0.96,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "l22-scene-i-0": {
+    "style": "normal",
+    "phrasedJa": "では、次の議題、少子化問題を解決するにはどうすればいいかに移ります。",
+    "speedScale": 0.96,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.02
+  },
+  "l22-scene-i-8": {
+    "style": "cheerful",
+    "phrasedJa": "その通りですね。だから育児休暇が取りやすいように、というより、みんなが取らなければならないように法律で縛ればいいんじゃないでしょうか。",
+    "speedScale": 1.01,
+    "intonationScale": 1.22,
+    "tempoDynamicsScale": 1.12
+  },
+  "l22-scene-i-9": {
+    "style": "cheerful",
+    "phrasedJa": "賛成！実行されるかどうかは疑問ですけど。それより少子化を解消した国の例を見ると、結婚していてもいなくても、生まれた子どもはすべて平等に法律で守られているらしいですね。",
+    "speedScale": 1.04,
+    "intonationScale": 1.28,
+    "tempoDynamicsScale": 1.18
+  },
+  "l22-scene-i-10": {
+    "style": "cheerful",
+    "phrasedJa": "そうそう、2004年だったかな、私の国では生まれた子どもの46.6%が結婚していないカップルから生まれたとか。今だったら50%を超えているかもしれません。",
+    "speedScale": 1.02,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "l22-scene-i-11": {
+    "style": "calm",
+    "phrasedJa": "結婚にこだわらない家庭のかたちを認めるかどうかは、その社会の歴史的背景、価値観によると思う。ただ、そのことが少子化の問題を解決するカギになるかどうかは分かりませんが。",
+    "speedScale": 0.94,
+    "intonationScale": 1.08,
+    "tempoDynamicsScale": 0.96
+  },
+  "l22-scene-i-12": {
+    "style": "normal",
+    "phrasedJa": "確かにそうですね。とは言っても、結婚に対する考え方を変えてみることも必要かもしれませんね。現在の未婚化、晩婚化は、結婚という制度のせいかもしれません。",
+    "speedScale": 0.97,
+    "intonationScale": 1.14,
+    "tempoDynamicsScale": 1.04
+  },
+  "l22-scene-i-13": {
+    "style": "normal",
+    "phrasedJa": "では、そろそろまとめたいと思います。少子化問題を解決するためには、保育施設の充実、教育の無償化、また父親に育児休暇を取りやすくさせる、結婚に対する発想を転換する、などが必要である。これでよろしいでしょうか。",
+    "speedScale": 0.95,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.02
+  },
+  "l23-scene-i-1": {
+    "style": "normal",
+    "phrasedJa": "あのう、そちらまでどうやって行きますか。",
+    "speedScale": 0.95,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.05
+  },
+  "l23-scene-i-3": {
+    "style": "normal",
+    "phrasedJa": "3つ目ですね。",
+    "speedScale": 0.96,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.0
+  },
+  "l24-scene-i-0": {
+    "style": "normal",
+    "phrasedJa": "ジャンさんはなぜ当社を志望されたのですか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.0
+  },
+  "l24-scene-i-2": {
+    "style": "normal",
+    "phrasedJa": "そうですか。で、ジャンさんは当社の商品をお使いになったことはありますか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.0
+  },
+  "l24-scene-i-11": {
+    "style": "warm",
+    "phrasedJa": "ありがとうございました。よろしくお願いいたします。",
+    "speedScale": 0.94,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "l7-scene-iv-0": {
+    "style": "normal",
+    "phrasedJa": "もうあの映画を見ましたか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.1
+  },
+  "l7-scene-iv-2": {
+    "style": "cheerful",
+    "phrasedJa": "じゃ、いっしょに見ませんか。",
+    "speedScale": 1.02,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.2
+  },
+  "l7-scene-iv-8": {
+    "style": "normal",
+    "phrasedJa": "もう宿題をしましたか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.1
+  },
+  "l7-scene-iv-10": {
+    "style": "cheerful",
+    "phrasedJa": "じゃ、いっしょにしませんか。",
+    "speedScale": 1.02,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.2
+  },
+  "l8-scene-ii-9": {
+    "style": "cheerful",
+    "phrasedJa": "はい、元気です。",
+    "speedScale": 1.02,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.1
+  },
+  "l8-scene-ii-11": {
+    "style": "normal",
+    "phrasedJa": "そうですね。古いですが、便利です。",
+    "speedScale": 0.95,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.2
+  },
+  "l8-scene-iii-4": {
+    "style": "normal",
+    "phrasedJa": "すみません。その靴を見せてください。",
+    "speedScale": 0.98,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.05
+  },
+  "l8-scene-iii-6": {
+    "style": "normal",
+    "phrasedJa": "いいえ、その黒い靴です。",
+    "speedScale": 0.96,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.15
+  },
+  "l8-scene-iv-4": {
+    "style": "cheerful",
+    "phrasedJa": "先週長崎へ行きました。",
+    "speedScale": 1.03,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.08
+  },
+  "l8-scene-iv-6": {
+    "style": "cheerful",
+    "phrasedJa": "おもしろい所ですよ。写真を見ますか。",
+    "speedScale": 1.05,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.22
+  },
+  "l9-scene-ii-9": {
+    "style": "cheerful",
+    "phrasedJa": "ええ、好きです。",
+    "speedScale": 1.0,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
+  },
+  "l9-scene-ii-11": {
+    "style": "cheerful",
+    "phrasedJa": "いいですね。",
+    "speedScale": 1.03,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.12
+  },
+  "l9-scene-iii-1": {
+    "style": "normal",
+    "phrasedJa": "ええ、ありますよ。",
+    "speedScale": 0.98,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
+  },
+  "l9-scene-iii-3": {
+    "style": "warm",
+    "phrasedJa": "いいですよ。どうぞ。",
+    "speedScale": 0.97,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.05
+  },
+  "l12-scene-iv-4": {
+    "style": "cheerful",
+    "phrasedJa": "来年北海道へ行きます。いつがいちばんいいですか。",
+    "speedScale": 1.02,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.2
+  },
+  "l12-scene-iv-6": {
+    "style": "surprise",
+    "phrasedJa": "8月ですか。",
+    "speedScale": 0.96,
+    "intonationScale": 1.3,
+    "tempoDynamicsScale": 1.25
+  },
+  "l13-scene-iii-5": {
+    "style": "warm",
+    "phrasedJa": "ええ、何か食べたいですね。",
+    "speedScale": 0.95,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.1
+  },
+  "l13-scene-iv-6": {
+    "style": "normal",
+    "phrasedJa": "京都へお花見に行きました。",
+    "speedScale": 1.0,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "l13-scene-iv-8": {
+    "style": "warm",
+    "phrasedJa": "とてもきれいでした。",
+    "speedScale": 0.98,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.2
+  },
+  "l14-scene-iii-3": {
+    "style": "cheerful",
+    "phrasedJa": "すみません。お願いします。",
+    "speedScale": 1.0,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "l14-scene-iv-4": {
+    "style": "normal",
+    "phrasedJa": "あちらでお土産を買っています。",
+    "speedScale": 0.98,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "l15-scene-ii-5": {
+    "style": "normal",
+    "phrasedJa": "ちょっとすみません。",
+    "speedScale": 0.95,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
+  },
+  "l15-scene-ii-7": {
+    "style": "cheerful",
+    "phrasedJa": "この地図、もらってもいいですか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "l15-scene-ii-9": {
+    "style": "cheerful",
+    "phrasedJa": "どうも。",
+    "speedScale": 1.02,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 0.95
+  },
+  "l15-scene-iv-11": {
+    "style": "cheerful",
+    "phrasedJa": "カリナです。インドネシアから来ました。",
+    "speedScale": 1.0,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "l15-scene-iv-13": {
+    "style": "normal",
+    "phrasedJa": "学生です。富士大学で美術を勉強しています。",
+    "speedScale": 0.98,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.08
+  },
+  "l16-scene-iv-0": {
+    "style": "normal",
+    "phrasedJa": "インドネシアのバンドンから来ました。",
+    "speedScale": 1.0,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
+  },
+  "l17-scene-iii-5": {
+    "style": "calm",
+    "phrasedJa": "そうですか。じゃ、また。",
+    "speedScale": 0.96,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 0.95
+  },
+  "l19-scene-iii-11": {
+    "style": "normal",
+    "phrasedJa": "ええ。",
+    "speedScale": 0.96,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "l20-scene-ii-6": {
+    "style": "surprise",
+    "phrasedJa": "へえ、どこで？",
+    "speedScale": 1.02,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.2
+  },
+  "l20-scene-iii-7": {
+    "style": "cheerful",
+    "phrasedJa": "いいね。",
+    "speedScale": 1.04,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.25
+  },
+  "l23-scene-ii-9": {
+    "style": "calm",
+    "phrasedJa": "そうですか。",
+    "speedScale": 0.95,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 0.95
+  },
+  "l13-scene-i-1": {
+    "style": "normal",
+    "phrasedJa": "はい、大阪に住んでいながら、まだ食べたことがないんです。",
+    "speedScale": 0.98,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "l13-scene-i-3": {
+    "style": "warm",
+    "phrasedJa": "ええ、ホームパーティーにぴったりですね。",
+    "speedScale": 1.0,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.1
+  },
+  "l13-scene-i-5": {
+    "style": "normal",
+    "phrasedJa": "そうなんです。日本の結婚式で日本語でスピーチするなんて、初めてで緊張しましたけど、まあ、ブラジルのことわざなんかを紹介して、どうにか……。",
+    "speedScale": 0.96,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.05
+  },
+  "l13-scene-i-7": {
+    "style": "cheerful",
+    "phrasedJa": "“Quem canta, seus males espanta”、直訳すれば歌う人は災いを遠ざける。つまり、歌って暮らせばいいことがいっぱいあるってことです。",
+    "speedScale": 1.02,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.15
+  },
+  "l13-scene-i-12": {
+    "style": "normal",
+    "phrasedJa": "本当はどういう意味なんですか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.05
+  },
+  "l13-scene-i-13": {
+    "style": "warm",
+    "phrasedJa": "人に親切にしたら、あとでいいことが自分に返ってくる。親切は人のためだけじゃないっていう意味なんです。",
+    "speedScale": 0.98,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.05
+  },
+  "l13-scene-i-15": {
+    "style": "surprise",
+    "phrasedJa": "まあ、言葉って難しいですよね。私は甘いものをあまり食べないので、辛党なんですってよく言ってたんです。それが、先日、ある人にサントスさんは辛党だから、お土産にお酒を買ってきましたって言われて、びっくりしましたよ。",
+    "speedScale": 1.04,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.25
+  },
+  "l13-scene-i-16": {
+    "style": "cheerful",
+    "phrasedJa": "そうそう。辛党は甘党の反対だと思ってたのよね。",
+    "speedScale": 1.02,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.15
+  },
+  "l13-scene-i-17": {
+    "style": "normal",
+    "phrasedJa": "そう。勘違いしてたんです。それからは、知ったかぶりはしないで、分からないことはきちんと聞くようにしてるんです。",
+    "speedScale": 0.97,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.1
+  },
+  "l13-scene-i-19": {
+    "style": "cheerful",
+    "phrasedJa": "さあ、焼けましたよ。どうぞ。",
+    "speedScale": 1.04,
+    "intonationScale": 1.22,
+    "tempoDynamicsScale": 1.2
+  },
+  "l13-scene-i-20": {
+    "style": "warm",
+    "phrasedJa": "はい、いただきます。",
+    "speedScale": 0.95,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.05
+  },
+  "l15-scene-i-8": {
+    "style": "normal",
+    "phrasedJa": "木を植えて、その木が実を結ぶまでには、ある程度時間がかかりますよね。",
+    "speedScale": 0.99,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.12
+  },
+  "l15-scene-i-11": {
+    "style": "normal",
+    "phrasedJa": "太鼓ですか。太鼓といえば、佐渡の鬼太鼓が有名ですよね。",
+    "speedScale": 0.99,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.12
+  },
+  "l15-scene-i-13": {
+    "style": "normal",
+    "phrasedJa": "そうですか。",
+    "speedScale": 0.99,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.12
+  },
+  "l15-scene-i-16": {
+    "style": "normal",
+    "phrasedJa": "そうですか。一度お聞きしてみたいですねえ。",
+    "speedScale": 0.99,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.12
+  },
+  "l15-scene-i-18": {
+    "style": "cheerful",
+    "phrasedJa": "え？よろしいんですか。課長、お言葉に甘えて聞かせていただきましょうよ。",
+    "speedScale": 1.03,
+    "intonationScale": 1.22,
+    "tempoDynamicsScale": 1.25
+  },
+  "l17-scene-i-0": {
+    "style": "cheerful",
+    "phrasedJa": "こんにちは。お邪魔します。",
+    "speedScale": 1.0,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "l17-scene-i-2": {
+    "style": "warm",
+    "phrasedJa": "あの、これ、つまらないものですが、皆さんでどうぞ。",
+    "speedScale": 0.95,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
+  },
+  "l17-scene-i-9": {
+    "style": "cheerful",
+    "phrasedJa": "こんにちは。優太君、いくつ？",
+    "speedScale": 1.02,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "l17-scene-i-11": {
+    "style": "warm",
+    "phrasedJa": "そう。もうお兄ちゃんだね。6歳にしては大きいね。",
+    "speedScale": 0.98,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
+  },
+  "l17-scene-i-13": {
+    "style": "cheerful",
+    "phrasedJa": "優太君、そのお面、節分の鬼だね？",
+    "speedScale": 1.02,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "l17-scene-i-15": {
+    "style": "cheerful",
+    "phrasedJa": "優太君が描いたの？上手だねえ。",
+    "speedScale": 1.04,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.2
+  },
+  "l17-scene-i-17": {
+    "style": "normal",
+    "phrasedJa": "確か、鬼は外って言いながら豆をまいて、病気や悪いことを追い払うんですよね。",
+    "speedScale": 0.98,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
+  },
+  "l17-scene-i-19": {
+    "style": "warm",
+    "phrasedJa": "まあ、日本に住んでるからには、日本の四季折々の行事を知らないといけないと思って、勉強してるんです。娘も日本の小学校に通ってますし、ね。",
+    "speedScale": 1.0,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.1
+  },
+  "l17-scene-i-21": {
+    "style": "surprise",
+    "phrasedJa": "へえ、そうなんだ。お父さんは怖いんだ。",
+    "speedScale": 0.98,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.2
+  },
+  "l17-scene-i-24": {
+    "style": "cheerful",
+    "phrasedJa": "優太君、サッカーしてるの？おじさんも子どものとき、ユースに入ってたんだよ。こう見えても、5人抜きのジョゼって呼ばれてたんだ。ペレほどじゃないけどね。",
+    "speedScale": 1.05,
+    "intonationScale": 1.3,
+    "tempoDynamicsScale": 1.3
+  },
+  "l17-scene-i-26": {
+    "style": "cheerful",
+    "phrasedJa": "よし、やろうか。",
+    "speedScale": 1.04,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.2
+  },
+  "l18-scene-i-0": {
+    "style": "normal",
+    "phrasedJa": "あれっ、この前メキシコで買ってきたワイングラス、どこにしまったかな。確かこの辺に入れたはずだけど。",
+    "speedScale": 0.98,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.0
+  },
+  "l18-scene-i-1": {
+    "style": "normal",
+    "phrasedJa": "また捜し物？いつも物をなくすんだから。",
+    "speedScale": 1.0,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 0.95
+  },
+  "l18-scene-i-3": {
+    "style": "angry",
+    "phrasedJa": "ねえ、いずみ。いつからこんなにお皿が増えたの？こんなにたくさん要らないだろう。あっ、このコーヒーカップなんか、欠けてるじゃないか。捨てたら？",
+    "speedScale": 1.04,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.2
+  },
+  "l18-scene-i-4": {
+    "style": "sweet",
+    "phrasedJa": "ああ、それ？それは結婚してはじめて買ったものなのよ。これを見るたびに、あのころのこと思い出すの…。捨てられないわ……。",
+    "speedScale": 0.95,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.1
+  },
+  "l18-scene-i-5": {
+    "style": "normal",
+    "phrasedJa": "しまい込んだまんま一度も使ってないものもいっぱいあるじゃない。",
+    "speedScale": 1.0,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
+  },
+  "l18-scene-i-7": {
+    "style": "normal",
+    "phrasedJa": "その気持ち、分からないわけじゃないけど…。もうちょっと整理すれば？たとえば、ここにあるスーパーの袋の山、なんとかならない？",
+    "speedScale": 0.98,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
+  },
+  "l18-scene-i-8": {
+    "style": "normal",
+    "phrasedJa": "あら、袋だって必要なのよ。",
+    "speedScale": 1.0,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.0
+  },
+  "l18-scene-i-9": {
+    "style": "angry",
+    "phrasedJa": "うーん。あれも大切、これも必要だからってとっといて、結局捨てちゃうってことになるんじゃないの？だったら、思い切って捨てたほうがいいよ。",
+    "speedScale": 1.03,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.15
+  },
+  "l18-scene-i-10": {
+    "style": "angry",
+    "phrasedJa": "そんな、もったいない。置いとけば、何かのときに役に立つかもしれないし。そんなこと言うなら、あの本の山はいったい何なの！邪魔になるだけじゃない？",
+    "speedScale": 1.04,
+    "intonationScale": 1.28,
+    "tempoDynamicsScale": 1.25
+  },
+  "l18-scene-i-11": {
+    "style": "angry",
+    "phrasedJa": "それとこれとは話が違うだろ！そもそも、ふだん使わないものをしまっといたところで、場所をとるだけだよ。もうちょっと減らしたらどうなのよ。",
+    "speedScale": 1.05,
+    "intonationScale": 1.3,
+    "tempoDynamicsScale": 1.3
+  },
+  "l18-scene-i-12": {
+    "style": "angry",
+    "phrasedJa": "あなたこそ、あの本の山はいったい何なの！！",
+    "speedScale": 1.06,
+    "intonationScale": 1.35,
+    "tempoDynamicsScale": 1.4
+  },
+  "l18-scene-i-13": {
+    "style": "calm",
+    "phrasedJa": "ごめん、ちょっと言い過ぎたね。いずみが物を大事にするってことはよく分かってるよ。",
+    "speedScale": 0.94,
+    "intonationScale": 1.0,
+    "tempoDynamicsScale": 0.9
+  },
+  "l18-scene-i-14": {
+    "style": "warm",
+    "phrasedJa": "ううん、私こそごめん。あなたの言うとおり、上手に捨てるってことも確かに必要かもね。",
+    "speedScale": 0.95,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 0.92
+  },
+  "l18-scene-i-15": {
+    "style": "warm",
+    "phrasedJa": "そうだね。…今度の日曜に、いっしょに整理してみよう。",
+    "speedScale": 0.98,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
+  },
+  "l18-scene-i-16": {
+    "style": "cheerful",
+    "phrasedJa": "うん、そうね。さあ、食事にしましょう。ワインの栓、抜いてくれる？",
+    "speedScale": 1.0,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
   }
 }

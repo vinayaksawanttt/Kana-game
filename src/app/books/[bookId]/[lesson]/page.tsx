@@ -2840,6 +2840,7 @@ export default function BookLessonPage() {
                     key={scene.id}
                     scene={scene}
                     lesson={lesson}
+                    bookId={book.id}
                     level={book.level}
                     showEnglish={showEnglishDialogues}
                     tapLookupEnabled={tapLookupEnabled}

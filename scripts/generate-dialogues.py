@@ -231,6 +231,28 @@ AIVIS_SPEAKERS = {
             "surprise": 1310138982,
         },
     },
+    "honoka": {"name": "ほのか", "styles": {"normal": 808373280}},
+    "wakana": {"name": "わかな", "styles": {"normal": 1138003200}},
+    "rena": {"name": "れな", "styles": {"normal": 1929056672}},
+    "michinoku_airi": {"name": "みちのくあいり", "styles": {"normal": 1717361472}},
+    "rinne_l": {"name": "凛音エル", "styles": {"normal": 1388823424}},
+    "flow": {
+        "name": "Flow",
+        "styles": {
+            "normal": 1467191392,
+            "joy": 1467191393,
+            "cheerful": 1467191393,
+            "angry": 1467191394,
+            "sad": 1467191395,
+            "surprise": 1467191397,
+            "explain": 1467191402,
+        },
+    },
+    "nise": {"name": "にせ", "styles": {"normal": 1937616896}},
+    "lux": {"name": "Lux", "styles": {"normal": 2031733024}},
+    "kokuren_3rd": {"name": "kokuren_3rd", "styles": {"normal": 1069147200}},
+    "markn": {"name": "MarkN", "styles": {"normal": 258599616}},
+    "rakumayue": {"name": "RakumaYue", "styles": {"normal": 819864768}},
 }
 
 
@@ -332,14 +354,14 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
                 "base_intonation": 1.05,
             }
 
-        # 5. Ikeda (池田) -> VOICEVOX (id=11 玄野武宏)
+        # 5. Ikeda (池田) -> AivisSpeech (kokuren_3rd)
         if "池田" in norm_ja or "ikeda" in norm_en:
             return {
                 "character": "Ikeda",
-                "primary": "voicevox",
-                "allowed_engines": ["voicevox"],
+                "primary": "aivis",
+                "allowed_engines": ["aivis"],
                 "gemini_voice": "Charon",
-                "aivis_key": "sawabaru",
+                "aivis_key": "kokuren_3rd",
                 "aivis_style": "normal",
                 "voicevox_id": 11,
                 "base_speed": 1.0,
@@ -392,14 +414,14 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
                 "base_intonation": 1.06,
             }
 
-        # 9. Caretaker (管理人) -> AivisSpeech (aida)
+        # 9. Caretaker (管理人) -> AivisSpeech (ginga)
         if "管理人" in norm_ja or "caretaker" in norm_en or "dorm manager" in norm_en:
             return {
                 "character": "Caretaker",
                 "primary": "aivis",
                 "allowed_engines": ["aivis"],
                 "gemini_voice": "Orus",
-                "aivis_key": "aida",
+                "aivis_key": "ginga",
                 "aivis_style": "normal",
                 "voicevox_id": 13,
                 "base_speed": 1.0,
@@ -407,15 +429,15 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
                 "base_intonation": 1.05,
             }
 
-        # 10. Secretary (秘書) -> Edge TTS (ja-JP-NanamiNeural)
+        # 10. Secretary (秘書) -> AivisSpeech (honoka)
         if "秘書" in norm_ja or "secretary" in norm_en:
             return {
                 "character": "Secretary",
-                "primary": "edge",
-                "allowed_engines": ["edge"],
+                "primary": "aivis",
+                "allowed_engines": ["aivis"],
                 "edge_voice": "ja-JP-NanamiNeural",
                 "gemini_voice": "Achernar",
-                "aivis_key": "morioki",
+                "aivis_key": "honoka",
                 "aivis_style": "normal",
                 "voicevox_id": 2,
                 "base_speed": 1.0,
@@ -453,15 +475,15 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
                 "base_intonation": 1.05,
             }
 
-        # 13. Section Chief (課長) -> Edge TTS (ja-JP-NanamiNeural)
+        # 13. Section Chief (課長) -> AivisSpeech (markn)
         if "課長" in norm_ja or "section chief" in norm_en:
             return {
                 "character": "Section Chief",
-                "primary": "edge",
-                "allowed_engines": ["edge"],
+                "primary": "aivis",
+                "allowed_engines": ["aivis"],
                 "edge_voice": "ja-JP-NanamiNeural",
                 "gemini_voice": "Laomedeia",
-                "aivis_key": "f1",
+                "aivis_key": "markn",
                 "aivis_style": "normal",
                 "voicevox_id": 2,
                 "base_speed": 1.0,
@@ -484,14 +506,14 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
                 "base_intonation": 1.05,
             }
 
-        # 15. Speaker B (Practice Roleplay Female) -> AivisSpeech (mai)
+        # 15. Speaker B (Practice Roleplay Female) -> AivisSpeech (rinne_l)
         if norm_en in ("b", "colleague", "friend", "senior", "manager") or norm_ja in ("b", "同僚", "友人", "先輩", "店長"):
             return {
                 "character": "Speaker B",
                 "primary": "aivis",
                 "allowed_engines": ["aivis"],
                 "gemini_voice": "Zephyr",
-                "aivis_key": "mai",
+                "aivis_key": "rinne_l",
                 "aivis_style": "normal",
                 "voicevox_id": 8,
                 "base_speed": 1.0,
@@ -524,6 +546,44 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
                 "base_pitch": 0.0,
                 "base_intonation": 1.05,
             }
+
+    # -----------------------------------------------------------------------
+    # Minna no Nihongo IV (mnn-4) Specific New Cast & Side Roles (User-Locked)
+    # -----------------------------------------------------------------------
+    if book_id == "mnn-4":
+        mnn4_roles = [
+            (["イルワン", "ilwan"], "Ilwan", "aida"),
+            (["ジャン", "jean"], "Jean", "nise"),
+            (["小川", "ogawa"], "Ogawa (Student)", "kokuren_3rd"),
+            (["山口", "yamaguchi"], "Yamaguchi", "honoka"),
+            (["張", "zhang"], "Zhang", "wakana"),
+            (["優太", "yuta"], "Yuta", "lux"),
+            (["ミランダ", "miranda"], "Miranda", "rena"),
+            (["青木", "aoki"], "Aoki", "yukyu"),
+            (["南", "minami"], "Minami", "kokuren_3rd"),
+            (["古田", "furuta"], "Furuta", "sawabaru"),
+            (["マヨラン", "mayolan"], "Mayolan", "m2"),
+            (["松下", "matsushita"], "Matsushita", "rakumayue"),
+            (["アンヌ", "anne"], "Anne", "michinoku_airi"),
+            (["臥牙丸", "gagamaru"], "Gagamaru", "flow"),
+            (["面接担当者", "担当者", "interviewer"], "Interviewer", "aida"),
+            (["池田", "ikeda"], "Ikeda", "kokuren_3rd"),
+            (["中村", "nakamura"], "Nakamura", "shinjou"),
+            (["森", "mori"], "Prof. Mori", "shoujou"),
+        ]
+        for keys, cname, akey in mnn4_roles:
+            if any(k == norm_ja or k == norm_en or (len(k) > 1 and (k in norm_ja or k in norm_en)) for k in keys):
+                return {
+                    "character": cname,
+                    "primary": "aivis",
+                    "allowed_engines": ["aivis"],
+                    "aivis_key": akey,
+                    "aivis_style": "normal",
+                    "voicevox_id": 11,
+                    "base_speed": 1.0,
+                    "base_pitch": 0.0,
+                    "base_intonation": 1.05,
+                }
 
     # -----------------------------------------------------------------------
     # Minna no Nihongo II (mnn-2) Specific New Cast & Side Roles (User-Locked)
@@ -706,7 +766,7 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
                 "base_intonation": 1.10,
             }
 
-        # 12. University Staff (大学職員) -> AivisSpeech (aida)
+        # 12. University Staff (大学職員) -> AivisSpeech (markn)
         if "大学職員" in norm_ja or "university staff" in norm_en:
             return {
                 "character": "University Staff",
@@ -714,7 +774,7 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
                 "allowed_engines": ["aivis"],
                 "gemini_voice": "Sadaltager",
                 "kenpath_voice": KENPATH_VOICES["kenta"],
-                "aivis_key": "aida",
+                "aivis_key": "markn",
                 "aivis_style": "normal",
                 "voicevox_id": 53,
                 "base_speed": 1.0,
@@ -738,7 +798,7 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
                 "base_intonation": 1.08,
             }
 
-        # 14. Tour Guide (ガイド) -> AivisSpeech (f1)
+        # 14. Tour Guide (ガイド) -> AivisSpeech (rena)
         if "ガイド" in norm_ja or "guide" in norm_en:
             return {
                 "character": "Tour Guide",
@@ -746,7 +806,7 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
                 "allowed_engines": ["aivis"],
                 "gemini_voice": "Sadachbia",
                 "kenpath_voice": KENPATH_VOICES["mio"],
-                "aivis_key": "f1",
+                "aivis_key": "rena",
                 "aivis_style": "normal",
                 "voicevox_id": 30,
                 "base_speed": 1.0,
@@ -935,7 +995,7 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
             "allowed_engines": ["aivis"],
             "gemini_voice": "Achird",
             "kenpath_voice": KENPATH_VOICES["ren"],
-            "aivis_key": "kohaku",
+            "aivis_key": "lux",
             "aivis_style": "normal",
             "voicevox_id": 73,  # 満別花丸 (ボーイ)
             "base_speed": 1.03,
@@ -1015,7 +1075,7 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
             "allowed_engines": ["aivis"],
             "gemini_voice": "Aoede",
             "kenpath_voice": KENPATH_VOICES["mio"],
-            "aivis_key": "mai",
+            "aivis_key": "honoka",
             "aivis_style": "normal",
             "voicevox_id": 8,  # 春日部つむぎ
             "base_speed": 1.0,
@@ -1059,11 +1119,11 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
     if "松本" in norm_ja or "まつもと" in norm_ja or "matsumoto" in norm_en:
         return {
             "character": "Tadashi Matsumoto",
-            "primary": "voicevox",
-            "allowed_engines": ["voicevox"],
+            "primary": "aivis",
+            "allowed_engines": ["aivis"],
             "gemini_voice": "Fenrir",
             "kenpath_voice": KENPATH_VOICES["kenta"],
-            "aivis_key": "aida",
+            "aivis_key": "tanaka",
             "aivis_style": "normal",
             "voicevox_id": 53,  # 麒ヶ島宗麟
             "base_speed": 0.96,
@@ -1120,14 +1180,14 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
         }
 
     # 16. Lee Jin-ju (イー・ジンジュ) - AKC Researcher, South Korea (35, Female)
-    if "イー" in norm_ja or "ジンジュ" in norm_ja or norm_en in ("lee", "ii", "lee jin-ju", "jin-ju"):
+    if "イー" in norm_ja or "ジンジュ" in norm_ja or norm_en in ("lee", "ii", "lee jin-ju", "jin-ju", "lee jin-joo"):
         return {
             "character": "Lee Jin-ju",
-            "primary": "voicevox",
-            "allowed_engines": ["voicevox"],
+            "primary": "aivis",
+            "allowed_engines": ["aivis"],
             "gemini_voice": "Erinome",
             "kenpath_voice": KENPATH_VOICES["aoi"],
-            "aivis_key": "morioki",
+            "aivis_key": "wakana",
             "aivis_style": "normal",
             "voicevox_id": 14,  # 冥鳴ひまり
             "base_speed": 1.0,
@@ -1155,11 +1215,11 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
     if "タワポン" in norm_ja or "thawaphon" in norm_en or "tawapon" in norm_en:
         return {
             "character": "Thawaphon",
-            "primary": "voicevox",
-            "allowed_engines": ["voicevox"],
+            "primary": "aivis",
+            "allowed_engines": ["aivis"],
             "gemini_voice": "Algieba",
             "kenpath_voice": KENPATH_VOICES["ren"],
-            "aivis_key": "m1",
+            "aivis_key": "nise",
             "aivis_style": "normal",
             "voicevox_id": 12,  # 白上虎太郎
             "base_speed": 1.0,
@@ -1203,6 +1263,7 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
     if any(w in norm_ja or w in norm_en for w in ["鈴木", "suzuki", "中村", "nakamura", "ロペス", "lopez"]):
         c_name = speaker_en or "Colleague"
         is_suzuki = "鈴木" in norm_ja or "suzuki" in norm_en
+        is_nakamura = "中村" in norm_ja or "nakamura" in norm_en
         is_lopez = "ロペス" in norm_ja or "lopez" in norm_en
         eng = "gemini" if is_lopez else "aivis"
         return {
@@ -1211,7 +1272,7 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
             "allowed_engines": [eng],
             "gemini_voice": "Sadachbia",
             "kenpath_voice": KENPATH_VOICES["ren"],
-            "aivis_key": "sawabaru",
+            "aivis_key": "shinjou" if is_nakamura else "sawabaru",
             "aivis_style": "normal",
             "voicevox_id": 11,
             "base_speed": 1.0,
@@ -1253,6 +1314,22 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
             "base_speed": 0.94,
             "base_pitch": 0.0,
             "base_intonation": 1.0,
+        }
+
+    # Host Father (Genki 1-2) -> AivisSpeech (tanaka)
+    if "host father" in norm_en or "ホストファーザー" in norm_ja:
+        return {
+            "character": "Host Father",
+            "primary": "aivis",
+            "allowed_engines": ["aivis"],
+            "gemini_voice": "Orus",
+            "kenpath_voice": KENPATH_VOICES["kenta"],
+            "aivis_key": "tanaka",
+            "aivis_style": "normal",
+            "voicevox_id": 11,
+            "base_speed": 1.0,
+            "base_pitch": 0.0,
+            "base_intonation": 1.05,
         }
 
     # 24. Elderly / Mature Female
@@ -1808,6 +1885,77 @@ def unload_aivis_models():
         pass
 
 
+def _synth_aivis_chunk(text_chunk, style_id, profile, emotion_meta):
+    q_url = f"{AIVIS_URL}/audio_query?text={urllib.parse.quote(text_chunk)}&speaker={style_id}"
+    req1 = urllib.request.Request(q_url, method="POST")
+    with urllib.request.urlopen(req1, timeout=20) as resp1:
+        query_data = json.loads(resp1.read().decode("utf-8"))
+
+    query_data["speedScale"] = round(
+        profile["base_speed"] * float(emotion_meta.get("speedScale", 1.0)), 3
+    )
+    query_data["pitchScale"] = profile["base_pitch"]
+    query_data["intonationScale"] = round(
+        float(emotion_meta.get("intonationScale", profile["base_intonation"])), 3
+    )
+    if "tempoDynamicsScale" in query_data:
+        query_data["tempoDynamicsScale"] = round(
+            float(emotion_meta.get("tempoDynamicsScale", 1.05)), 3
+        )
+    if "volume_scale" in profile:
+        query_data["volumeScale"] = float(profile["volume_scale"])
+
+    s_url = f"{AIVIS_URL}/synthesis?speaker={style_id}"
+    req2 = urllib.request.Request(
+        s_url,
+        data=json.dumps(query_data).encode("utf-8"),
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+    with urllib.request.urlopen(req2, timeout=90) as resp2:
+        return resp2.read()
+
+
+def _split_ja_chunks(text, max_len=150):
+    if len(text) <= max_len:
+        return [text]
+    parts = re.split(r"(?<=[。！？])", text)
+    chunks = []
+    cur = ""
+    for p in parts:
+        if not p:
+            continue
+        if cur and len(cur) + len(p) > max_len:
+            chunks.append(cur)
+            cur = p
+        else:
+            cur += p
+    if cur:
+        chunks.append(cur)
+    return chunks or [text]
+
+
+def _concat_wav_bytes(wav_list):
+    if len(wav_list) == 1:
+        return wav_list[0]
+    import io
+    import wave
+
+    params = None
+    frames = []
+    for wb in wav_list:
+        with wave.open(io.BytesIO(wb), "rb") as w:
+            if params is None:
+                params = w.getparams()
+            frames.append(w.readframes(w.getnframes()))
+    out_buf = io.BytesIO()
+    with wave.open(out_buf, "wb") as out_w:
+        out_w.setparams(params)
+        for fr in frames:
+            out_w.writeframes(fr)
+    return out_buf.getvalue()
+
+
 def synthesize_with_aivis(spoken_ja, profile, emotion_meta, out_opus_path):
     with aivis_lock:
         if profile["aivis_key"] not in seen_aivis_speakers:
@@ -1822,34 +1970,9 @@ def synthesize_with_aivis(spoken_ja, profile, emotion_meta, out_opus_path):
             emotion_meta.get("style", "normal"),
         )
         try:
-            q_url = f"{AIVIS_URL}/audio_query?text={urllib.parse.quote(spoken_ja)}&speaker={style_id}"
-            req1 = urllib.request.Request(q_url, method="POST")
-            with urllib.request.urlopen(req1, timeout=20) as resp1:
-                query_data = json.loads(resp1.read().decode("utf-8"))
-
-            query_data["speedScale"] = round(
-                profile["base_speed"] * float(emotion_meta.get("speedScale", 1.0)), 3
-            )
-            query_data["pitchScale"] = profile["base_pitch"]
-            query_data["intonationScale"] = round(
-                float(emotion_meta.get("intonationScale", profile["base_intonation"])), 3
-            )
-            if "tempoDynamicsScale" in query_data:
-                query_data["tempoDynamicsScale"] = round(
-                    float(emotion_meta.get("tempoDynamicsScale", 1.05)), 3
-                )
-            if "volume_scale" in profile:
-                query_data["volumeScale"] = float(profile["volume_scale"])
-
-            s_url = f"{AIVIS_URL}/synthesis?speaker={style_id}"
-            req2 = urllib.request.Request(
-                s_url,
-                data=json.dumps(query_data).encode("utf-8"),
-                headers={"Content-Type": "application/json"},
-                method="POST",
-            )
-            with urllib.request.urlopen(req2, timeout=45) as resp2:
-                wav_bytes = resp2.read()
+            chunks = _split_ja_chunks(spoken_ja)
+            wav_parts = [_synth_aivis_chunk(c, style_id, profile, emotion_meta) for c in chunks]
+            wav_bytes = _concat_wav_bytes(wav_parts)
 
             ok = transcode_and_normalize_opus(
                 wav_bytes, "wav", out_opus_path, extra_filter=profile.get("extra_filter")
@@ -1857,8 +1980,8 @@ def synthesize_with_aivis(spoken_ja, profile, emotion_meta, out_opus_path):
             if ok:
                 sp_name = AIVIS_SPEAKERS[profile["aivis_key"]]["name"]
                 return True, f"Aivis({sp_name}:{style_id})"
-        except Exception:
-            pass
+        except Exception as exc:
+            print(f"  [Aivis ERR] {exc}")
         return False, "aivis-failed"
 
 
@@ -1985,19 +2108,24 @@ def main():
     only_mnn = "--mnn" in sys.argv
     only_mnn2 = "--mnn2" in sys.argv
     only_mnn3 = "--mnn3" in sys.argv
+    only_mnn4 = "--mnn4" in sys.argv
     force = "--force" in sys.argv
     lesson_filter = None
     engine_filter = None
+    speaker_filter = None
     for arg in sys.argv[1:]:
         if arg.startswith("--lesson="):
             lesson_filter = int(arg.split("=", 1)[1])
         elif arg.startswith("--engine="):
             engine_filter = [e.strip().lower() for e in arg.split("=", 1)[1].split(",") if e.strip()]
+        elif arg.startswith("--speakers="):
+            speaker_filter = [s.strip().lower() for s in arg.split("=", 1)[1].split(",") if s.strip()]
 
     books = [
         {"id": "mnn-1", "file": "public/data/v1/books/mnn-1.json"},
         {"id": "mnn-2", "file": "public/data/v1/books/mnn-2.json"},
         {"id": "mnn-3", "file": "public/data/v1/books/mnn-3.json"},
+        {"id": "mnn-4", "file": "public/data/v1/books/mnn-4.json"},
         {"id": "genki-1", "file": "public/data/v1/books/genki-1.json"},
         {"id": "genki-2", "file": "public/data/v1/books/genki-2.json"},
     ]
@@ -2007,6 +2135,8 @@ def main():
         books = [b for b in books if b["id"] == "mnn-2"]
     elif only_mnn3:
         books = [b for b in books if b["id"] == "mnn-3"]
+    elif only_mnn4:
+        books = [b for b in books if b["id"] == "mnn-4"]
 
     tasks_by_lesson = {}
     total_queued = 0
@@ -2033,6 +2163,12 @@ def main():
                     prof = map_character_profile(line.get("speaker", ""), line.get("speakerJa", ""), b["id"])
                     if engine_filter and prof.get("primary") not in engine_filter:
                         continue
+                    if speaker_filter:
+                        sp_en = (line.get("speaker") or "").lower()
+                        sp_ja = (line.get("speakerJa") or "").lower()
+                        sp_ch = (prof.get("character") or "").lower()
+                        if not any(f in sp_en or f in sp_ja or f in sp_ch for f in speaker_filter):
+                            continue
                     t = {
                         "bookId": b["id"],
                         "bookFile": b["file"],

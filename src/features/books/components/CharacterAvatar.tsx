@@ -13,6 +13,8 @@ export interface CharacterAvatarProps {
   speaker?: string | null;
   /** Japanese speaker name (e.g. "メアリー", "たけし", "お父さん") */
   speakerJa: string;
+  /** Optional book ID for disambiguating recurring surnames (e.g. "mnn-4") */
+  bookId?: string;
   /** Whether this character is actively speaking audio right now */
   isSpeaking?: boolean;
   /** Size preset */
@@ -58,6 +60,7 @@ const ROUNDED_CLASSES = {
 export function CharacterAvatar({
   speaker,
   speakerJa,
+  bookId,
   isSpeaking = false,
   size = "md",
   shape = "rounded",
@@ -67,7 +70,7 @@ export function CharacterAvatar({
 }: CharacterAvatarProps) {
   const [hasImageError, setHasImageError] = useState(false);
 
-  const avatar: CharacterAvatarData | null = getCharacterAvatar(speaker, speakerJa);
+  const avatar: CharacterAvatarData | null = getCharacterAvatar(speaker, speakerJa, bookId);
 
   // Preload both expressions into memory so switching has zero flicker
   useEffect(() => {

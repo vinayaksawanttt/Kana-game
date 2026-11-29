@@ -1,10 +1,10 @@
-export type BookId = "genki-1" | "genki-2" | "mnn-1" | "mnn-2" | "mnn-3";
+export type BookId = "genki-1" | "genki-2" | "mnn-1" | "mnn-2" | "mnn-3" | "mnn-4" | "try-n1";
 
 export interface BookCatalogEntry {
   id: BookId;
   title: string;
   japaneseTitle: string;
-  level: "N5" | "N4" | "N3";
+  level: "N5" | "N4" | "N3" | "N2" | "N1";
   series: string;
   description: string;
   coverImage?: string;
@@ -88,6 +88,14 @@ export interface BookPracticeItem {
   hint?: string;
   audioTrack?: string;
   audioSrc?: string;
+  /** Ordered chunk labels or choices for JLPT Star-Scramble (問題2 ★) */
+  segments?: string[];
+  /** 0-based slot index of ★ among the 4 scramble slots */
+  starIndex?: number;
+  /** Correct ordered indices (1-based or 0-based) or ordered text for Star-Scramble */
+  orderedAnswer?: string[];
+  /** Listening transcript for 問題4 〈聴解〉 */
+  transcript?: string;
 }
 
 export interface BookPracticeSection {
@@ -98,8 +106,10 @@ export interface BookPracticeSection {
   subTitle?: string;
   grammarIndex?: number;
   grammarTitle?: string;
-  type: "transformation" | "cloze" | "qa" | "chart" | "pair_work" | "reading";
+  type: "transformation" | "cloze" | "qa" | "chart" | "pair_work" | "reading" | "star_scramble" | "paragraph_cloze" | "listening";
   instructions?: string;
+  /** Shared passage text for Paragraph Cloze (問題3) or Reading Comprehension */
+  passage?: string;
   referenceTable?: {
     headers: string[];
     rows: string[][];

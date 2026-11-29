@@ -132,6 +132,7 @@ export type PlaybackStatus = "idle" | "playing" | "paused" | "completed" | "erro
 export interface DialogueCardProps {
   scene: BookDialogueScene;
   lesson: BookLesson;
+  bookId?: string;
   level: string;
   showEnglish: boolean;
   tapLookupEnabled: boolean;
@@ -159,6 +160,7 @@ export interface DialogueCardProps {
 export function DialogueCard({
   scene,
   lesson,
+  bookId,
   level,
   showEnglish,
   tapLookupEnabled,
@@ -213,7 +215,7 @@ export function DialogueCard({
   const playbackRunIdRef = useRef<number>(0);
   const playLineStepRef = useRef<(index: number, currentRunId: number) => Promise<void>>(async () => {});
   const containerRef = useRef<HTMLDivElement | null>(null);
-  const sceneBackgroundUrl = getDialogueBackground(scene.id);
+  const sceneBackgroundUrl = getDialogueBackground(scene.id, bookId);
 
   // Unified playback state
   const isPlaying = Boolean(isPlayingScene) || localIsPlaying;
@@ -384,6 +386,7 @@ export function DialogueCard({
                     <CharacterAvatar
                       speaker={matchingLine?.speaker}
                       speakerJa={spk}
+                      bookId={bookId}
                       size="xs"
                       shape="circle"
                       fallbackTheme={theme}
@@ -622,6 +625,7 @@ export function DialogueCard({
                 <CharacterAvatar
                   speaker={line.speaker}
                   speakerJa={line.speakerJa}
+                  bookId={bookId}
                   isSpeaking={isLineActiveSpeaking}
                   size="lg"
                   shape="circle"

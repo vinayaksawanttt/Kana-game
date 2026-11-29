@@ -390,11 +390,27 @@ export const MNN3_DIALOGUE_BACKGROUND_IDS: Record<string, string> = {
   "mnn3-l12-scene-ii": "77-apartment-corridor-night",
 };
 
+export const MNN4_DIALOGUE_BACKGROUND_IDS: Record<string, string> = {
+  "mnn4-l13-scene-i": "yamada-living-room-day",
+  "mnn4-l14-scene-i": "25-neighborhood-cafe",
+  "mnn4-l15-scene-i": "company-buffet-party",
+  "mnn4-l16-scene-i": "02-university-classroom",
+  "mnn4-l17-scene-i": "78-ikeda-living-room",
+  "mnn4-l18-scene-i": "79-watt-dining-kitchen",
+  "mnn4-l19-scene-i": "80-drama-club-welcome-party",
+  "mnn4-l20-scene-i": "81-sumo-stable-interview",
+  "mnn4-l21-scene-i": "71-speech-contest-auditorium",
+  "mnn4-l22-scene-i": "83-university-seminar-room",
+  "mnn4-l23-scene-i": "71-speech-contest-auditorium",
+  "mnn4-l24-scene-i": "84-job-interview-room",
+};
+
 export const ALL_DIALOGUE_BACKGROUNDS = Array.from(
   new Set([
     ...Object.values(GENKI_DIALOGUE_BACKGROUND_IDS),
     ...Object.values(MNN_DIALOGUE_BACKGROUND_IDS),
     ...Object.values(MNN3_DIALOGUE_BACKGROUND_IDS),
+    ...Object.values(MNN4_DIALOGUE_BACKGROUND_IDS),
   ])
 );
 
@@ -411,7 +427,13 @@ export function getDialogueBackground(sceneId: string, bookId?: string): string 
     return `${BG_BASE}/${normalized}.webp`;
   }
 
-  // 2. Explicit MNN III lookup
+  // 2. Explicit MNN III & IV lookup
+  if (bookId === "mnn-4" || normalized.startsWith("mnn4-")) {
+    const mnn4Key = normalized.startsWith("mnn4-") ? normalized : `mnn4-${normalized}`;
+    const mnn4Bg = MNN4_DIALOGUE_BACKGROUND_IDS[mnn4Key] || MNN4_DIALOGUE_BACKGROUND_IDS[normalized];
+    if (mnn4Bg) return `${BG_BASE}/${mnn4Bg}.webp`;
+  }
+
   if (bookId === "mnn-3" || normalized.startsWith("mnn3-")) {
     const mnn3Key = normalized.startsWith("mnn3-") ? normalized : `mnn3-${normalized}`;
     const mnn3Bg = MNN3_DIALOGUE_BACKGROUND_IDS[mnn3Key] || MNN3_DIALOGUE_BACKGROUND_IDS[normalized];
