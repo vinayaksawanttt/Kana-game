@@ -1,0 +1,792 @@
+[
+  {
+    "name": "F1",
+    "uuid": "d60b4ea8-dc91-4b9f-99df-2a9fd480db6c",
+    "slug": "d60b4ea8-dc91-4b9f-99df-2a9fd480db6c",
+    "defaultStyleId": 1236214272,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 1236214272,
+        "name": "ノーマル"
+      },
+      {
+        "id": 1236214273,
+        "name": "怒り"
+      },
+      {
+        "id": 1236214274,
+        "name": "嫌悪"
+      },
+      {
+        "id": 1236214275,
+        "name": "恐れ"
+      },
+      {
+        "id": 1236214276,
+        "name": "幸せ"
+      },
+      {
+        "id": 1236214277,
+        "name": "悲しみ"
+      },
+      {
+        "id": 1236214278,
+        "name": "驚き"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/d60b4ea8-dc91-4b9f-99df-2a9fd480db6c.opus"
+  },
+  {
+    "name": "F2",
+    "uuid": "a8e3a11e-82ee-4ad9-925d-bdf6c2c2e43c",
+    "slug": "a8e3a11e-82ee-4ad9-925d-bdf6c2c2e43c",
+    "defaultStyleId": 1670137088,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 1670137088,
+        "name": "ノーマル"
+      },
+      {
+        "id": 1670137089,
+        "name": "怒り"
+      },
+      {
+        "id": 1670137090,
+        "name": "嫌悪"
+      },
+      {
+        "id": 1670137091,
+        "name": "恐れ"
+      },
+      {
+        "id": 1670137092,
+        "name": "幸せ"
+      },
+      {
+        "id": 1670137093,
+        "name": "悲しみ"
+      },
+      {
+        "id": 1670137094,
+        "name": "驚き"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/a8e3a11e-82ee-4ad9-925d-bdf6c2c2e43c.opus"
+  },
+  {
+    "name": "Flow",
+    "uuid": "7bf1264c-7e3d-4b51-bfb5-1272bb55527e",
+    "slug": "7bf1264c-7e3d-4b51-bfb5-1272bb55527e",
+    "defaultStyleId": 1467191392,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 1467191392,
+        "name": "ノーマル"
+      },
+      {
+        "id": 1467191393,
+        "name": "01_JOY"
+      },
+      {
+        "id": 1467191394,
+        "name": "02_ANGRY"
+      },
+      {
+        "id": 1467191395,
+        "name": "03_SAD"
+      },
+      {
+        "id": 1467191396,
+        "name": "04_FUN"
+      },
+      {
+        "id": 1467191397,
+        "name": "05_SURPRISE"
+      },
+      {
+        "id": 1467191398,
+        "name": "06_CONTEMPT"
+      },
+      {
+        "id": 1467191399,
+        "name": "07_FEAR"
+      },
+      {
+        "id": 1467191400,
+        "name": "08_CONFUSE"
+      },
+      {
+        "id": 1467191401,
+        "name": "09_NORMAL"
+      },
+      {
+        "id": 1467191402,
+        "name": "10_EXPLAIN"
+      },
+      {
+        "id": 1467191403,
+        "name": "11_ANNOUNCE"
+      },
+      {
+        "id": 1467191404,
+        "name": "12_WHISPER_ANGRY"
+      },
+      {
+        "id": 1467191405,
+        "name": "12_WHISPER_CONTEMPT"
+      },
+      {
+        "id": 1467191406,
+        "name": "12_WHISPER_FEAR"
+      },
+      {
+        "id": 1467191407,
+        "name": "12_WHISPER_FUN"
+      },
+      {
+        "id": 1467191408,
+        "name": "12_WHISPER_JOY"
+      },
+      {
+        "id": 1467191409,
+        "name": "12_WHISPER_SAD"
+      },
+      {
+        "id": 1467191410,
+        "name": "13_LAZY_ANGRY"
+      },
+      {
+        "id": 1467191411,
+        "name": "13_LAZY_NORMAL"
+      },
+      {
+        "id": 1467191412,
+        "name": "13_LAZY_SAD"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/7bf1264c-7e3d-4b51-bfb5-1272bb55527e.opus"
+  },
+  {
+    "name": "Lux",
+    "uuid": "d1597f96-c12c-4349-9c0e-2342559f30a7",
+    "slug": "d1597f96-c12c-4349-9c0e-2342559f30a7",
+    "defaultStyleId": 2031733024,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 2031733024,
+        "name": "ノーマル"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/d1597f96-c12c-4349-9c0e-2342559f30a7.opus"
+  },
+  {
+    "name": "M1",
+    "uuid": "e824adad-993c-4d2f-8415-0f551ccbe548",
+    "slug": "e824adad-993c-4d2f-8415-0f551ccbe548",
+    "defaultStyleId": 2051283136,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 2051283136,
+        "name": "ノーマル"
+      },
+      {
+        "id": 2051283137,
+        "name": "怒り"
+      },
+      {
+        "id": 2051283138,
+        "name": "嫌悪"
+      },
+      {
+        "id": 2051283139,
+        "name": "恐れ"
+      },
+      {
+        "id": 2051283140,
+        "name": "幸せ"
+      },
+      {
+        "id": 2051283141,
+        "name": "悲しみ"
+      },
+      {
+        "id": 2051283142,
+        "name": "驚き"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/e824adad-993c-4d2f-8415-0f551ccbe548.opus"
+  },
+  {
+    "name": "M2",
+    "uuid": "6c831a4b-a90c-4a88-9083-b473c25f69ec",
+    "slug": "6c831a4b-a90c-4a88-9083-b473c25f69ec",
+    "defaultStyleId": 1368642336,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 1368642336,
+        "name": "ノーマル"
+      },
+      {
+        "id": 1368642337,
+        "name": "怒り"
+      },
+      {
+        "id": 1368642338,
+        "name": "嫌悪"
+      },
+      {
+        "id": 1368642339,
+        "name": "恐れ"
+      },
+      {
+        "id": 1368642340,
+        "name": "幸せ"
+      },
+      {
+        "id": 1368642341,
+        "name": "悲しみ"
+      },
+      {
+        "id": 1368642342,
+        "name": "驚き"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/6c831a4b-a90c-4a88-9083-b473c25f69ec.opus"
+  },
+  {
+    "name": "MarkN",
+    "uuid": "a54fff2e-9a33-466b-b56b-526089d5ab2f",
+    "slug": "a54fff2e-9a33-466b-b56b-526089d5ab2f",
+    "defaultStyleId": 258599616,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 258599616,
+        "name": "ノーマル"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/a54fff2e-9a33-466b-b56b-526089d5ab2f.opus"
+  },
+  {
+    "name": "RakumaYue",
+    "uuid": "d9d78be2-f536-41c9-be87-413aca12ba36",
+    "slug": "d9d78be2-f536-41c9-be87-413aca12ba36",
+    "defaultStyleId": 819864768,
+    "defaultStyleName": "Standard",
+    "styles": [
+      {
+        "id": 819864768,
+        "name": "Standard"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/d9d78be2-f536-41c9-be87-413aca12ba36.opus"
+  },
+  {
+    "name": "Shinjou Tomoharu",
+    "uuid": "85b2a5f7-ef71-4c4c-846d-71fe8d7b6fa9",
+    "slug": "85b2a5f7-ef71-4c4c-846d-71fe8d7b6fa9",
+    "defaultStyleId": 562825248,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 562825248,
+        "name": "ノーマル"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/85b2a5f7-ef71-4c4c-846d-71fe8d7b6fa9.opus"
+  },
+  {
+    "name": "TANAKA",
+    "uuid": "e7b467ab-3947-4876-892f-fea9a75fd9e4",
+    "slug": "e7b467ab-3947-4876-892f-fea9a75fd9e4",
+    "defaultStyleId": 1628969216,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 1628969216,
+        "name": "ノーマル"
+      },
+      {
+        "id": 1628969217,
+        "name": "Anger"
+      },
+      {
+        "id": 1628969218,
+        "name": "Happy"
+      },
+      {
+        "id": 1628969219,
+        "name": "Silly"
+      },
+      {
+        "id": 1628969220,
+        "name": "surprise"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/e7b467ab-3947-4876-892f-fea9a75fd9e4.opus"
+  },
+  {
+    "name": "fumifumi",
+    "uuid": "754d769b-7128-4172-964e-b10945d55e39",
+    "slug": "754d769b-7128-4172-964e-b10945d55e39",
+    "defaultStyleId": 606865152,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 606865152,
+        "name": "ノーマル"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/754d769b-7128-4172-964e-b10945d55e39.opus"
+  },
+  {
+    "name": "kokuren_3rd",
+    "uuid": "38d7216c-e595-4d8f-b06c-1fc376e47c0a",
+    "slug": "38d7216c-e595-4d8f-b06c-1fc376e47c0a",
+    "defaultStyleId": 1069147200,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 1069147200,
+        "name": "ノーマル"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/38d7216c-e595-4d8f-b06c-1fc376e47c0a.opus"
+  },
+  {
+    "name": "morioki",
+    "uuid": "396a746d-742f-4e43-b722-1182a7fab9af",
+    "slug": "396a746d-742f-4e43-b722-1182a7fab9af",
+    "defaultStyleId": 497929760,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 497929760,
+        "name": "ノーマル"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/396a746d-742f-4e43-b722-1182a7fab9af.opus"
+  },
+  {
+    "name": "yukyu",
+    "uuid": "0bdd27c6-4b80-4f0f-a8b3-7a603e317f45",
+    "slug": "0bdd27c6-4b80-4f0f-a8b3-7a603e317f45",
+    "defaultStyleId": 1099751712,
+    "defaultStyleName": "デフォルト",
+    "styles": [
+      {
+        "id": 1099751712,
+        "name": "デフォルト"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/0bdd27c6-4b80-4f0f-a8b3-7a603e317f45.opus"
+  },
+  {
+    "name": "にせ",
+    "uuid": "bf56410a-d8e6-430d-a477-f789e16206d3",
+    "slug": "bf56410a-d8e6-430d-a477-f789e16206d3",
+    "defaultStyleId": 1937616896,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 1937616896,
+        "name": "ノーマル"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/bf56410a-d8e6-430d-a477-f789e16206d3.opus"
+  },
+  {
+    "name": "ほのか(~現実20代女子AIボイチェン~リアボVC公式モデル)",
+    "uuid": "05df32d1-1c20-48d3-860d-83310004e046",
+    "slug": "05df32d1-1c20-48d3-860d-83310004e046",
+    "defaultStyleId": 808373280,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 808373280,
+        "name": "ノーマル"
+      },
+      {
+        "id": 808373281,
+        "name": "kanasimi_kanasimi"
+      },
+      {
+        "id": 808373282,
+        "name": "uresii_uresii"
+      },
+      {
+        "id": 808373283,
+        "name": "hutuu_hutuu"
+      },
+      {
+        "id": 808373284,
+        "name": "odoroki_odoroki"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/05df32d1-1c20-48d3-860d-83310004e046.opus"
+  },
+  {
+    "name": "まい",
+    "uuid": "41b7785f-35cc-4089-a360-dd8a63da5e75",
+    "slug": "41b7785f-35cc-4089-a360-dd8a63da5e75",
+    "defaultStyleId": 1431611904,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 1431611904,
+        "name": "ノーマル"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/41b7785f-35cc-4089-a360-dd8a63da5e75.opus"
+  },
+  {
+    "name": "まお",
+    "uuid": "e756b8e4-b606-4e15-99b1-3f9c6a1b2317",
+    "slug": "e756b8e4-b606-4e15-99b1-3f9c6a1b2317",
+    "defaultStyleId": 888753760,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 888753760,
+        "name": "ノーマル"
+      },
+      {
+        "id": 888753761,
+        "name": "ふつー"
+      },
+      {
+        "id": 888753762,
+        "name": "あまあま"
+      },
+      {
+        "id": 888753763,
+        "name": "おちつき"
+      },
+      {
+        "id": 888753764,
+        "name": "からかい"
+      },
+      {
+        "id": 888753765,
+        "name": "せつなめ"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/e756b8e4-b606-4e15-99b1-3f9c6a1b2317.opus"
+  },
+  {
+    "name": "みちのくあいり",
+    "uuid": "b01070b1-7243-4d5b-825f-a56ab2eb2bc2",
+    "slug": "b01070b1-7243-4d5b-825f-a56ab2eb2bc2",
+    "defaultStyleId": 1717361472,
+    "defaultStyleName": "標準",
+    "styles": [
+      {
+        "id": 1717361472,
+        "name": "標準"
+      },
+      {
+        "id": 1717361478,
+        "name": "喜び"
+      },
+      {
+        "id": 1717361473,
+        "name": "悲しみ"
+      },
+      {
+        "id": 1717361474,
+        "name": "怒り"
+      },
+      {
+        "id": 1717361476,
+        "name": "驚き"
+      },
+      {
+        "id": 1717361475,
+        "name": "嫌悪"
+      },
+      {
+        "id": 1717361477,
+        "name": "恐怖"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/b01070b1-7243-4d5b-825f-a56ab2eb2bc2.opus"
+  },
+  {
+    "name": "れな(現実20代女子AIボイチェン@リアボVC公式モデル)",
+    "uuid": "4a43610f-8ace-4fe2-9541-eb26255f1927",
+    "slug": "4a43610f-8ace-4fe2-9541-eb26255f1927",
+    "defaultStyleId": 1929056672,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 1929056672,
+        "name": "ノーマル"
+      },
+      {
+        "id": 1929056673,
+        "name": "kanasimi_kanasimi"
+      },
+      {
+        "id": 1929056674,
+        "name": "uresii_uresii"
+      },
+      {
+        "id": 1929056675,
+        "name": "hutuu_hutuu"
+      },
+      {
+        "id": 1929056676,
+        "name": "odoroki_odoroki"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/4a43610f-8ace-4fe2-9541-eb26255f1927.opus"
+  },
+  {
+    "name": "ろてじん（長老ボイス）",
+    "uuid": "452fee2b-d102-4053-bccd-c0f8c265c147",
+    "slug": "452fee2b-d102-4053-bccd-c0f8c265c147",
+    "defaultStyleId": 391794336,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 391794336,
+        "name": "ノーマル"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/452fee2b-d102-4053-bccd-c0f8c265c147.opus"
+  },
+  {
+    "name": "わかな(現実20代女子AIボイチェン@リアボVC公式モデル)",
+    "uuid": "ef92118d-eda3-49d9-858d-1e9ae4dae714",
+    "slug": "ef92118d-eda3-49d9-858d-1e9ae4dae714",
+    "defaultStyleId": 1138003200,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 1138003200,
+        "name": "ノーマル"
+      },
+      {
+        "id": 1138003201,
+        "name": "悲しい"
+      },
+      {
+        "id": 1138003202,
+        "name": "嬉しい"
+      },
+      {
+        "id": 1138003203,
+        "name": "普通"
+      },
+      {
+        "id": 1138003204,
+        "name": "驚き"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/ef92118d-eda3-49d9-858d-1e9ae4dae714.opus"
+  },
+  {
+    "name": "コハク",
+    "uuid": "5680ac39-43c9-487a-bc3e-018c0d29cc38",
+    "slug": "5680ac39-43c9-487a-bc3e-018c0d29cc38",
+    "defaultStyleId": 1878365376,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 1878365376,
+        "name": "ノーマル"
+      },
+      {
+        "id": 1878365377,
+        "name": "あまあま"
+      },
+      {
+        "id": 1878365378,
+        "name": "せつなめ"
+      },
+      {
+        "id": 1878365379,
+        "name": "ねむたい"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/5680ac39-43c9-487a-bc3e-018c0d29cc38.opus"
+  },
+  {
+    "name": "凛音エル",
+    "uuid": "d2c99ca6-73e5-486c-994e-ee0ce2d74928",
+    "slug": "d2c99ca6-73e5-486c-994e-ee0ce2d74928",
+    "defaultStyleId": 1388823424,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 1388823424,
+        "name": "ノーマル"
+      },
+      {
+        "id": 1388823425,
+        "name": "Angry"
+      },
+      {
+        "id": 1388823426,
+        "name": "Fear"
+      },
+      {
+        "id": 1388823427,
+        "name": "Happy"
+      },
+      {
+        "id": 1388823428,
+        "name": "Sad"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/d2c99ca6-73e5-486c-994e-ee0ce2d74928.opus"
+  },
+  {
+    "name": "澤原 玄二郎",
+    "uuid": "accf08c8-0237-485f-98af-20b71cf2121b",
+    "slug": "accf08c8-0237-485f-98af-20b71cf2121b",
+    "defaultStyleId": 2029042368,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 2029042368,
+        "name": "ノーマル"
+      },
+      {
+        "id": 2029042369,
+        "name": "close"
+      },
+      {
+        "id": 2029042370,
+        "name": "close-shout"
+      },
+      {
+        "id": 2029042371,
+        "name": "far"
+      },
+      {
+        "id": 2029042372,
+        "name": "far-shout"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/accf08c8-0237-485f-98af-20b71cf2121b.opus"
+  },
+  {
+    "name": "猩々博士 (雑談ボイス)",
+    "uuid": "6dd8366d-b928-4d60-ac41-b3010c85c08e",
+    "slug": "6dd8366d-b928-4d60-ac41-b3010c85c08e",
+    "defaultStyleId": 5306848,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 5306848,
+        "name": "ノーマル"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/6dd8366d-b928-4d60-ac41-b3010c85c08e.opus"
+  },
+  {
+    "name": "金苗(かなえ)",
+    "uuid": "08845b19-25d5-4f7e-b88f-b04acc80320d",
+    "slug": "08845b19-25d5-4f7e-b88f-b04acc80320d",
+    "defaultStyleId": 1238228481,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 1238228480,
+        "name": "ニュートラル"
+      },
+      {
+        "id": 1238228481,
+        "name": "ノーマル"
+      },
+      {
+        "id": 1238228482,
+        "name": "うきうき"
+      },
+      {
+        "id": 1238228483,
+        "name": "ほのぼの"
+      },
+      {
+        "id": 1238228484,
+        "name": "ぷんぷん"
+      },
+      {
+        "id": 1238228485,
+        "name": "愉悦"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/08845b19-25d5-4f7e-b88f-b04acc80320d.opus"
+  },
+  {
+    "name": "銀芽(ぎんが)",
+    "uuid": "90b0a81e-8da4-4a42-93b7-71f675722be9",
+    "slug": "90b0a81e-8da4-4a42-93b7-71f675722be9",
+    "defaultStyleId": 38453057,
+    "defaultStyleName": "通常",
+    "styles": [
+      {
+        "id": 38453056,
+        "name": "ニュートラル"
+      },
+      {
+        "id": 38453057,
+        "name": "通常"
+      },
+      {
+        "id": 38453058,
+        "name": "呆れ"
+      },
+      {
+        "id": 38453059,
+        "name": "感情的"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/90b0a81e-8da4-4a42-93b7-71f675722be9.opus"
+  },
+  {
+    "name": "阿井田 茂",
+    "uuid": "561e4e59-3bc9-4726-9028-44a3c12a6f1d",
+    "slug": "561e4e59-3bc9-4726-9028-44a3c12a6f1d",
+    "defaultStyleId": 1310138976,
+    "defaultStyleName": "ノーマル",
+    "styles": [
+      {
+        "id": 1310138976,
+        "name": "ノーマル"
+      },
+      {
+        "id": 1310138977,
+        "name": "Calm"
+      },
+      {
+        "id": 1310138978,
+        "name": "Far"
+      },
+      {
+        "id": 1310138979,
+        "name": "Heavy"
+      },
+      {
+        "id": 1310138980,
+        "name": "Mid"
+      },
+      {
+        "id": 1310138981,
+        "name": "Shout"
+      },
+      {
+        "id": 1310138982,
+        "name": "Surprise"
+      }
+    ],
+    "audioUrl": "/audio/tmp/aivis-model-samples/561e4e59-3bc9-4726-9028-44a3c12a6f1d.opus"
+  }
+]

@@ -1,4 +1,4 @@
-export type BookId = "genki-1" | "genki-2" | "mnn-1" | "mnn-2" | "mnn-3" | "mnn-4" | "try-n1";
+export type BookId = "genki-1" | "genki-2" | "mnn-1" | "mnn-2" | "mnn-3" | "mnn-4" | "quartet-1" | "quartet-2";
 
 export interface BookCatalogEntry {
   id: BookId;
@@ -118,10 +118,24 @@ export interface BookPracticeSection {
   items: BookPracticeItem[];
 }
 
+export type BookReadingFormat =
+  | "article"
+  | "email"
+  | "letter"
+  | "newspaper"
+  | "roundtable"
+  | "story"
+  | "guide"
+  | "survey"
+  | "ad"
+  | "tweet"
+  | "notice";
+
 export interface BookReadingParagraph {
   ja: string;
   en?: string;
   audioSrc?: string;
+  format?: BookReadingFormat;
 }
 
 export interface BookReadingVocabCheckItem {
@@ -143,6 +157,7 @@ export interface BookReadingQuestion {
 export interface BookReadingSection {
   title: string;
   titleReading?: string;
+  format?: BookReadingFormat;
   readingPoints: string[];
   warmupQuestions: string[];
   vocabWordBank: string[];

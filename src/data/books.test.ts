@@ -12,7 +12,7 @@ describe("Textbooks Data Pipeline (Genki I & II)", () => {
   it("loads the textbook catalog correctly", async () => {
     const catalog = await getBooksCatalog();
     expect(catalog).toBeDefined();
-    expect(catalog.length).toBe(7);
+    expect(catalog.length).toBe(8);
 
     const genki1 = catalog.find((b) => b.id === "genki-1");
     const genki2 = catalog.find((b) => b.id === "genki-2");
@@ -20,13 +20,20 @@ describe("Textbooks Data Pipeline (Genki I & II)", () => {
     const mnn2 = catalog.find((b) => b.id === "mnn-2");
     const mnn3 = catalog.find((b) => b.id === "mnn-3");
     const mnn4 = catalog.find((b) => b.id === "mnn-4");
-    const tryN1 = catalog.find((b) => b.id === "try-n1");
+    const quartet1 = catalog.find((b) => b.id === "quartet-1");
+    const quartet2 = catalog.find((b) => b.id === "quartet-2");
 
-    expect(tryN1).toBeDefined();
-    expect(tryN1?.level).toBe("N1");
-    expect(tryN1?.totalLessons).toBe(16);
-    expect(tryN1?.lessonRange).toEqual([1, 16]);
-    expect(tryN1?.coverImage).toBe("/images/books/try-n1.webp");
+    expect(quartet2).toBeDefined();
+    expect(quartet2?.level).toBe("N2");
+    expect(quartet2?.totalLessons).toBe(6);
+    expect(quartet2?.lessonRange).toEqual([7, 12]);
+    expect(quartet2?.coverImage).toBe("/images/books/quartet-2.webp");
+
+    expect(quartet1).toBeDefined();
+    expect(quartet1?.level).toBe("N3");
+    expect(quartet1?.totalLessons).toBe(6);
+    expect(quartet1?.lessonRange).toEqual([1, 6]);
+    expect(quartet1?.coverImage).toBe("/images/books/quartet-1.webp");
 
     expect(mnn1).toBeDefined();
     expect(mnn1?.level).toBe("N5");
@@ -276,22 +283,41 @@ describe("Textbooks Data Pipeline (Genki I & II)", () => {
     expect(l24?.reading?.title).toBe("型にはまる");
   });
 
-  it("loads TRY! JLPT N1 (try-n1) all 16 sub-units with 123 grammar points and N1 practice sections", async () => {
-    const book = await getBookById("try-n1");
+  it("loads QUARTET I (quartet-1) all 6 chapters with vocab, kanji, grammar, dialogues, reading, and practice", async () => {
+    const book = await getBookById("quartet-1");
     expect(book).toBeDefined();
-    expect(book?.lessons.length).toBe(16);
-    expect(book?.stats.grammarCount).toBe(123);
-    expect(book?.stats.practiceCount).toBeGreaterThanOrEqual(200);
+    expect(book?.lessons.length).toBe(6);
+    expect(book?.stats.vocabularyCount).toBe(624);
+    expect(book?.stats.kanjiCount).toBe(267);
+    expect(book?.stats.grammarCount).toBeGreaterThanOrEqual(50);
 
-    const u1 = await getBookLesson("try-n1", 1);
-    expect(u1?.reading?.title).toContain("オクトーバーフェスト");
-    expect(u1?.grammar.length).toBe(6);
-    expect(u1?.practice?.some((s) => s.type === "star_scramble")).toBe(true);
-    expect(u1?.practice?.some((s) => s.type === "paragraph_cloze")).toBe(true);
-    expect(u1?.practice?.some((s) => s.type === "listening")).toBe(true);
+    for (const lesson of book!.lessons) {
+      expect(lesson.vocabulary.length).toBeGreaterThan(70);
+      expect(lesson.kanji.length).toBeGreaterThanOrEqual(42);
+      expect(lesson.grammar.length).toBeGreaterThanOrEqual(8);
+      expect(lesson.dialogues?.length).toBe(2);
+      expect(lesson.reading).toBeDefined();
+      expect(lesson.reading!.paragraphs.length).toBeGreaterThan(5);
+      expect(lesson.practice?.length).toBeGreaterThan(0);
+    }
+  });
 
-    const u16 = await getBookLesson("try-n1", 16);
-    expect(u16?.reading?.title).toContain("前衛書道");
-    expect(u16?.grammar.length).toBe(13);
+  it("loads QUARTET II (quartet-2) all 6 chapters (Lessons 7-12) with vocab, kanji, grammar, dialogues, reading, and practice", async () => {
+    const book = await getBookById("quartet-2");
+    expect(book).toBeDefined();
+    expect(book?.lessons.length).toBe(6);
+    expect(book?.stats.vocabularyCount).toBe(926);
+    expect(book?.stats.kanjiCount).toBe(270);
+    expect(book?.stats.grammarCount).toBeGreaterThanOrEqual(60);
+
+    for (const lesson of book!.lessons) {
+      expect(lesson.vocabulary.length).toBeGreaterThan(120);
+      expect(lesson.kanji.length).toBe(45);
+      expect(lesson.grammar.length).toBeGreaterThanOrEqual(10);
+      expect(lesson.dialogues?.length).toBe(2);
+      expect(lesson.reading).toBeDefined();
+      expect(lesson.reading!.paragraphs.length).toBeGreaterThan(10);
+      expect(lesson.practice?.length).toBeGreaterThan(0);
+    }
   });
 });

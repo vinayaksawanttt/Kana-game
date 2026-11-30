@@ -405,12 +405,44 @@ export const MNN4_DIALOGUE_BACKGROUND_IDS: Record<string, string> = {
   "mnn4-l24-scene-i": "84-job-interview-room",
 };
 
+export const QUARTET1_DIALOGUE_BACKGROUND_IDS: Record<string, string> = {
+  "quartet1-l1-scene-i": "85-university-dorm-room",
+  "quartet1-l1-scene-ii": "02-university-classroom",
+  "quartet1-l2-scene-i": "86-professor-office-desk",
+  "quartet1-l2-scene-ii": "86-professor-office-desk",
+  "quartet1-l3-scene-i": "85-university-dorm-room",
+  "quartet1-l3-scene-ii": "87-izakaya-hanabi-interior",
+  "quartet1-l4-scene-i": "88-campus-lounge-corner",
+  "quartet1-l4-scene-ii": "20-student-lounge",
+  "quartet1-l5-scene-i": "20-student-lounge",
+  "quartet1-l5-scene-ii": "90-station-north-gate",
+  "quartet1-l6-scene-i": "85-university-dorm-room",
+  "quartet1-l6-scene-ii": "91-dorm-garbage-collection-site",
+};
+
+export const QUARTET2_DIALOGUE_BACKGROUND_IDS: Record<string, string> = {
+  "quartet2-l7-scene-i": "20-student-lounge",
+  "quartet2-l7-scene-ii": "92-club-meeting-room",
+  "quartet2-l8-scene-i": "93-ryokan-reception-desk",
+  "quartet2-l8-scene-ii": "02-university-classroom",
+  "quartet2-l9-scene-i": "94-part-time-workplace-counter",
+  "quartet2-l9-scene-ii": "94-part-time-workplace-counter",
+  "quartet2-l10-scene-i": "84-job-interview-room",
+  "quartet2-l10-scene-ii": "95-student-council-room",
+  "quartet2-l11-scene-i": "02-university-classroom",
+  "quartet2-l11-scene-ii": "02-university-classroom",
+  "quartet2-l12-scene-i": "86-professor-office-desk",
+  "quartet2-l12-scene-ii": "02-university-classroom",
+};
+
 export const ALL_DIALOGUE_BACKGROUNDS = Array.from(
   new Set([
     ...Object.values(GENKI_DIALOGUE_BACKGROUND_IDS),
     ...Object.values(MNN_DIALOGUE_BACKGROUND_IDS),
     ...Object.values(MNN3_DIALOGUE_BACKGROUND_IDS),
     ...Object.values(MNN4_DIALOGUE_BACKGROUND_IDS),
+    ...Object.values(QUARTET1_DIALOGUE_BACKGROUND_IDS),
+    ...Object.values(QUARTET2_DIALOGUE_BACKGROUND_IDS),
   ])
 );
 
@@ -427,7 +459,19 @@ export function getDialogueBackground(sceneId: string, bookId?: string): string 
     return `${BG_BASE}/${normalized}.webp`;
   }
 
-  // 2. Explicit MNN III & IV lookup
+  // 2. Explicit QUARTET I & II, MNN III & IV lookup
+  if (bookId === "quartet-2" || normalized.startsWith("quartet2-")) {
+    const q2Key = normalized.startsWith("quartet2-") ? normalized : `quartet2-${normalized}`;
+    const q2Bg = QUARTET2_DIALOGUE_BACKGROUND_IDS[q2Key] || QUARTET2_DIALOGUE_BACKGROUND_IDS[normalized];
+    if (q2Bg) return `${BG_BASE}/${q2Bg}.webp`;
+  }
+
+  if (bookId === "quartet-1" || normalized.startsWith("quartet1-")) {
+    const q1Key = normalized.startsWith("quartet1-") ? normalized : `quartet1-${normalized}`;
+    const q1Bg = QUARTET1_DIALOGUE_BACKGROUND_IDS[q1Key] || QUARTET1_DIALOGUE_BACKGROUND_IDS[normalized];
+    if (q1Bg) return `${BG_BASE}/${q1Bg}.webp`;
+  }
+
   if (bookId === "mnn-4" || normalized.startsWith("mnn4-")) {
     const mnn4Key = normalized.startsWith("mnn4-") ? normalized : `mnn4-${normalized}`;
     const mnn4Bg = MNN4_DIALOGUE_BACKGROUND_IDS[mnn4Key] || MNN4_DIALOGUE_BACKGROUND_IDS[normalized];

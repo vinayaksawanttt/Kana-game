@@ -14,17 +14,19 @@ describe("collectTextbookOfflineAssetUrls", () => {
     expect(urlSet.has("/data/v1/books/genki-2.json")).toBe(true);
     expect(urlSet.has("/data/v1/books/mnn-1.json")).toBe(true);
     expect(urlSet.has("/data/v1/books/mnn-2.json")).toBe(true);
-    expect(urlSet.has("/data/v1/books/try-n1.json")).toBe(true);
+    expect(urlSet.has("/data/v1/books/quartet-1.json")).toBe(true);
+    expect(urlSet.has("/data/v1/books/quartet-2.json")).toBe(true);
     expect(urlSet.has("/images/books/genki-1.webp")).toBe(true);
-    expect(urlSet.has("/images/books/try-n1.webp")).toBe(true);
+    expect(urlSet.has("/images/books/quartet-1.webp")).toBe(true);
+    expect(urlSet.has("/images/books/quartet-2.webp")).toBe(true);
 
     // Backgrounds & character avatars
     expect(urls.some((u) => u.startsWith("/images/books/backgrounds/"))).toBe(true);
     expect(urls.some((u) => u.startsWith("/images/characters/") && u.endsWith("/neutral.webp"))).toBe(true);
     expect(urls.some((u) => u.startsWith("/images/characters/") && u.endsWith("/talking.webp"))).toBe(true);
 
-    // Dialogue audio clips across Genki 1-2, MNN 1-4 & TRY! N1 (2567 total)
+    // Dialogue audio clips across Genki 1-2, MNN 1-4 & QUARTET I-II (2756 total)
     const audioUrls = urls.filter((u) => u.startsWith("/audio/books/dialogues/"));
-    expect(audioUrls.length).toBe(2567);
+    expect(audioUrls.length).toBe(2756);
   });
 });

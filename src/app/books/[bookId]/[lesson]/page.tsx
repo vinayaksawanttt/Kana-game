@@ -2601,10 +2601,15 @@ export default function BookLessonPage() {
         </section>
       )}
 
-      {/* TAB: READING (MNN III 読む・書く) */}
+      {/* TAB: READING (読む・書く) */}
       {activeTab === "reading" && lesson.reading && (
         <section aria-label="Reading section">
-          <ReadingWorkspace lessonNumber={lesson.lessonNumber} reading={lesson.reading} />
+          <ReadingWorkspace
+            lessonNumber={lesson.lessonNumber}
+            reading={lesson.reading}
+            vocabulary={lesson.vocabulary}
+            onSelectVocab={(vocabItem) => setSelectedDetailVocab(vocabItem)}
+          />
         </section>
       )}
 

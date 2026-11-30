@@ -1,0 +1,76 @@
+{
+  "speakers": {
+    "ジョージ": {
+      "slug": "george",
+      "engine": "gemini",
+      "voice": "Rasalgethi"
+    },
+    "研": {
+      "slug": "ken",
+      "engine": "aivis",
+      "speakerId": 5306848,
+      "voice": "猩々博士 (5306848)"
+    },
+    "メイリン": {
+      "slug": "meiling",
+      "engine": "voicevox",
+      "speakerId": 74,
+      "voice": "74: 琴詠ニア"
+    },
+    "中村先生": {
+      "slug": "prof-nakamura",
+      "engine": "voicevox",
+      "speakerId": 53,
+      "voice": "53: 麒ヶ島宗麟"
+    },
+    "絵理": {
+      "slug": "eri",
+      "engine": "aivis",
+      "speakerId": 808373280,
+      "voice": "ほのか (808373280)"
+    },
+    "店員": {
+      "slug": "izakaya-staff",
+      "engine": "voicevox",
+      "speakerId": 51,
+      "voice": "51: †聖騎士 紅桜†"
+    },
+    "グエン": {
+      "slug": "nguyen",
+      "engine": "aivis",
+      "speakerId": 1069147200,
+      "voice": "kokuren_3rd (1069147200)"
+    },
+    "グエン・ヴァン・タン": {
+      "slug": "nguyen",
+      "engine": "aivis",
+      "speakerId": 1069147200,
+      "voice": "kokuren_3rd (1069147200)"
+    },
+    "サラ": {
+      "slug": "sarah",
+      "engine": "voicevox",
+      "speakerId": 23,
+      "voice": "23: WhiteCUL"
+    },
+    "駅員": {
+      "slug": "station-attendant",
+      "engine": "voicevox",
+      "speakerId": 67,
+      "voice": "67: 栗田まろん"
+    },
+    "通行人": {
+      "slug": "passerby",
+      "engine": "aivis",
+      "speakerId": 1236214272,
+      "voice": "F1 (1236214272)"
+    },
+    "管理人": {
+      "slug": "dorm-caretaker",
+      "engine": "aivis",
+      "speakerId": 391794336,
+      "voice": "ろてじん（長老ボイス） (391794336)",
+      "dereverb": true
+    }
+  }
+}

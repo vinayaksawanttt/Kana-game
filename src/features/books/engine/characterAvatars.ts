@@ -1304,6 +1304,103 @@ export const GENKI_CHARACTER_AVATARS: Record<string, CharacterAvatar> = {
   },
 };
 
+export const QUARTET1_CHARACTER_AVATARS: Record<string, CharacterAvatar> = {
+  "george-taylor": {
+    id: "george-taylor",
+    name: "George Taylor",
+    nameJa: "ジョージ",
+    neutral: "/images/characters/george-taylor/neutral.webp",
+    talking: "/images/characters/george-taylor/talking.webp",
+  },
+  "ken-honda": {
+    id: "ken-honda",
+    name: "Ken Honda",
+    nameJa: "研",
+    neutral: "/images/characters/ken-honda/neutral.webp",
+    talking: "/images/characters/ken-honda/talking.webp",
+  },
+  "meiling": {
+    id: "meiling",
+    name: "Wang Meiling",
+    nameJa: "メイリン",
+    neutral: "/images/characters/meiling/neutral.webp",
+    talking: "/images/characters/meiling/talking.webp",
+  },
+  "prof-nakamura": {
+    id: "prof-nakamura",
+    name: "Prof. Nakamura",
+    nameJa: "中村先生",
+    neutral: "/images/characters/prof-nakamura/neutral.webp",
+    talking: "/images/characters/prof-nakamura/talking.webp",
+  },
+  "eri": {
+    id: "eri",
+    name: "Eri",
+    nameJa: "絵理",
+    neutral: "/images/characters/eri/neutral.webp",
+    talking: "/images/characters/eri/talking.webp",
+  },
+  "izakaya-staff": {
+    id: "izakaya-staff",
+    name: "Izakaya Staff",
+    nameJa: "店員",
+    neutral: "/images/characters/izakaya-staff/neutral.webp",
+    talking: "/images/characters/izakaya-staff/talking.webp",
+  },
+  "nguyen": {
+    id: "nguyen",
+    name: "Nguyen Van Tan",
+    nameJa: "グエン・ヴァン・タン",
+    neutral: "/images/characters/nguyen/neutral.webp",
+    talking: "/images/characters/nguyen/talking.webp",
+  },
+  "sarah": {
+    id: "sarah",
+    name: "Sarah",
+    nameJa: "サラ",
+    neutral: "/images/characters/sarah/neutral.webp",
+    talking: "/images/characters/sarah/talking.webp",
+  },
+  "station-attendant": {
+    id: "station-attendant",
+    name: "Station Attendant",
+    nameJa: "駅員",
+    neutral: "/images/characters/station-attendant/neutral.webp",
+    talking: "/images/characters/station-attendant/talking.webp",
+  },
+  "passerby": {
+    id: "passerby",
+    name: "Passer-by",
+    nameJa: "通行人",
+    neutral: "/images/characters/passerby/neutral.webp",
+    talking: "/images/characters/passerby/talking.webp",
+  },
+  "dorm-caretaker": {
+    id: "dorm-caretaker",
+    name: "Dorm Caretaker",
+    nameJa: "管理人",
+    neutral: "/images/characters/dorm-caretaker/neutral.webp",
+    talking: "/images/characters/dorm-caretaker/talking.webp",
+  },
+};
+
+export const QUARTET2_CHARACTER_AVATARS: Record<string, CharacterAvatar> = {
+  "ryokan-staff": {
+    id: "ryokan-staff",
+    name: "Ryokan Staff",
+    nameJa: "スタッフ",
+    neutral: "/images/characters/ryokan-staff/neutral.webp",
+    talking: "/images/characters/ryokan-staff/talking.webp",
+  },
+  "scholarship-interviewer": {
+    id: "scholarship-interviewer",
+    name: "Scholarship Interviewer",
+    nameJa: "面接官",
+    neutral: "/images/characters/scholarship-interviewer/neutral.webp",
+    talking: "/images/characters/scholarship-interviewer/talking.webp",
+  },
+};
+
 /**
  * Returns a list of all registered character avatars.
  */
@@ -1312,6 +1409,8 @@ export function getAllCharacterAvatars(): CharacterAvatar[] {
     ...Object.values(GENKI_CHARACTER_AVATARS),
     ...Object.values(MNN_CHARACTER_CAST),
     ...Object.values(MNN_SERVICE_ROLES),
+    ...Object.values(QUARTET1_CHARACTER_AVATARS),
+    ...Object.values(QUARTET2_CHARACTER_AVATARS),
   ];
 }
 
@@ -1330,6 +1429,23 @@ export function getCharacterAvatar(
 
   if (!normEn && !normJa) return null;
 
+  // QUARTET I & II cast match (scoped first when bookId is quartet-1/quartet-2 so shared role names resolve to Quartet art)
+  if (bookId === "quartet-1" || bookId === "quartet-2") {
+    if (normJa.includes("ジョージ") || normEn.includes("george")) return QUARTET1_CHARACTER_AVATARS["george-taylor"];
+    if (normJa === "研" || normJa.includes("本田研") || normEn === "ken" || normEn.includes("ken honda")) return QUARTET1_CHARACTER_AVATARS["ken-honda"];
+    if (normJa.includes("メイリン") || normEn.includes("meiling")) return QUARTET1_CHARACTER_AVATARS["meiling"];
+    if (normJa.includes("中村") || normEn.includes("nakamura")) return QUARTET1_CHARACTER_AVATARS["prof-nakamura"];
+    if (normJa.includes("絵理") || normEn === "eri") return QUARTET1_CHARACTER_AVATARS["eri"];
+    if (normJa.includes("店員") || normEn === "izakaya" || (bookId === "quartet-1" && normEn === "staff")) return QUARTET1_CHARACTER_AVATARS["izakaya-staff"];
+    if (normJa.includes("スタッフ") || (bookId === "quartet-2" && normEn === "staff")) return QUARTET2_CHARACTER_AVATARS["ryokan-staff"];
+    if (normJa.includes("グエン") || normEn.includes("nguyen")) return QUARTET1_CHARACTER_AVATARS["nguyen"];
+    if (normJa.includes("サラ") || normEn.includes("sarah")) return QUARTET1_CHARACTER_AVATARS["sarah"];
+    if (normJa.includes("駅員") || normEn.includes("station")) return QUARTET1_CHARACTER_AVATARS["station-attendant"];
+    if (normJa.includes("通行人") || normEn.includes("passer")) return QUARTET1_CHARACTER_AVATARS["passerby"];
+    if (normJa.includes("管理人") || normEn.includes("caretaker")) return QUARTET1_CHARACTER_AVATARS["dorm-caretaker"];
+    if (normJa.includes("面接官") || (bookId === "quartet-2" && normEn.includes("interviewer"))) return QUARTET2_CHARACTER_AVATARS["scholarship-interviewer"];
+  }
+
   // Direct ID match
   if (normEn && GENKI_CHARACTER_AVATARS[normEn]) {
     return GENKI_CHARACTER_AVATARS[normEn];
@@ -1340,6 +1456,17 @@ export function getCharacterAvatar(
   if (normEn && MNN_SERVICE_ROLES[normEn]) {
     return MNN_SERVICE_ROLES[normEn];
   }
+  if (normEn && QUARTET1_CHARACTER_AVATARS[normEn]) {
+    return QUARTET1_CHARACTER_AVATARS[normEn];
+  }
+  if (normEn && QUARTET2_CHARACTER_AVATARS[normEn]) {
+    return QUARTET2_CHARACTER_AVATARS[normEn];
+  }
+  if (normJa.includes("ジョージ") || normEn.includes("george")) return QUARTET1_CHARACTER_AVATARS["george-taylor"];
+  if (normJa.includes("メイリン") || normEn.includes("meiling")) return QUARTET1_CHARACTER_AVATARS["meiling"];
+  if (normJa.includes("絵理") || normEn === "eri") return QUARTET1_CHARACTER_AVATARS["eri"];
+  if (normJa.includes("グエン") || normEn.includes("nguyen")) return QUARTET1_CHARACTER_AVATARS["nguyen"];
+  if (normJa.includes("サラ") || normEn.includes("sarah")) return QUARTET1_CHARACTER_AVATARS["sarah"];
 
   // Minna no Nihongo I–IV cast match (check specific MNN characters before general Genki surname rules)
   const mnnProfile = getMnnCharacterProfile(speaker, speakerJa, bookId);

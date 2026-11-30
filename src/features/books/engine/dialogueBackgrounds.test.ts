@@ -5,6 +5,7 @@ import {
   ALL_DIALOGUE_BACKGROUNDS,
   GENKI_DIALOGUE_BACKGROUND_IDS,
   MNN_DIALOGUE_BACKGROUND_IDS,
+  QUARTET2_DIALOGUE_BACKGROUND_IDS,
   getDialogueBackground,
 } from "./dialogueBackgrounds";
 
@@ -50,7 +51,7 @@ describe("dialogueBackgrounds registry", () => {
   });
 
   it("verifies all unique background assets in ALL_DIALOGUE_BACKGROUNDS exist on disk", () => {
-    expect(ALL_DIALOGUE_BACKGROUNDS.length).toBe(83); // 40 Genki + 20 MNN 1 + 11 MNN 2 + 6 MNN 3 + 6 MNN 4
+    expect(ALL_DIALOGUE_BACKGROUNDS.length).toBe(93); // 89 previous + 4 QUARTET II (92-95)
 
     for (const bgId of ALL_DIALOGUE_BACKGROUNDS) {
       const diskPath = path.join(
@@ -62,6 +63,16 @@ describe("dialogueBackgrounds registry", () => {
         `${bgId}.webp`
       );
       expect(fs.existsSync(diskPath), `Missing background: ${diskPath}`).toBe(true);
+    }
+  });
+
+  it("maps all 12 QUARTET II dialogue scenes to existing WebP files", () => {
+    const entries = Object.entries(QUARTET2_DIALOGUE_BACKGROUND_IDS);
+    expect(entries).toHaveLength(12);
+    for (const [sceneId, bgId] of entries) {
+      expect(getDialogueBackground(sceneId, "quartet-2")).toBe(
+        `/images/books/backgrounds/${bgId}.webp`
+      );
     }
   });
 

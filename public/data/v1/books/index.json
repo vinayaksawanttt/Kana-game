@@ -120,23 +120,43 @@
     }
   },
   {
-    "id": "try-n1",
-    "title": "TRY! JLPT N1: Grammar from Context",
-    "japaneseTitle": "TRY! 日本語能力試験 N1",
-    "level": "N1",
-    "series": "TRY! JLPT",
-    "description": "Advanced JLPT N1 textbook organized into 16 genre-based sub-units (news, speeches, folktales, business, drama, novel, lecture, essay) covering 123 N1 grammar points, Check cloze drills, Star-Scramble (問題2), Paragraph Cloze (問題3), and Listening (問題4).",
-    "coverImage": "/images/books/try-n1.webp",
-    "totalLessons": 16,
+    "id": "quartet-1",
+    "title": "QUARTET I: Intermediate Japanese Across the Four Language Skills",
+    "japaneseTitle": "4技能でひろがる 中級日本語 カルテット I",
+    "level": "N3",
+    "series": "QUARTET",
+    "description": "Official intermediate sequel to Genki I & II across all 4 language skills (Reading, Writing, Speaking, Listening): 6 thematic chapters with dual reading passages, reading strategies, grammar notes, character dialogues, 624 vocabulary items, and 267 kanji.",
+    "coverImage": "/images/books/quartet-1.webp",
+    "totalLessons": 6,
     "lessonRange": [
       1,
-      16
+      6
     ],
     "stats": {
-      "vocabularyCount": 0,
-      "kanjiCount": 0,
-      "grammarCount": 123,
-      "practiceCount": 235
+      "vocabularyCount": 624,
+      "kanjiCount": 267,
+      "grammarCount": 55,
+      "practiceCount": 212
+    }
+  },
+  {
+    "id": "quartet-2",
+    "title": "QUARTET II: Intermediate Japanese Across the Four Language Skills",
+    "japaneseTitle": "4技能でひろがる 中級日本語 カルテット II",
+    "level": "N2",
+    "series": "QUARTET",
+    "description": "Continuation of QUARTET I targeting JLPT N2 proficiency across Reading, Writing, Speaking, and Listening: Lessons 7–12 with essays, interviews, literature (Haruki Murakami, Shinichi Hoshi), survey analysis, 926 vocabulary items, and 270 kanji.",
+    "coverImage": "/images/books/quartet-2.webp",
+    "totalLessons": 6,
+    "lessonRange": [
+      7,
+      12
+    ],
+    "stats": {
+      "vocabularyCount": 926,
+      "kanjiCount": 270,
+      "grammarCount": 65,
+      "practiceCount": 203
     }
   }
 ]

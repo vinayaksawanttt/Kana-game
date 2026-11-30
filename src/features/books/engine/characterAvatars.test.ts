@@ -10,9 +10,9 @@ import {
 } from "./characterAvatars";
 
 describe("characterAvatars registry", () => {
-  it("registers all 103 character avatars across Genki and Minna no Nihongo", () => {
+  it("registers all 116 character avatars across Genki, Minna no Nihongo, and QUARTET I & II", () => {
     const all = getAllCharacterAvatars();
-    expect(all).toHaveLength(103);
+    expect(all).toHaveLength(116);
 
     const expectedGenkiIds = [
       "mary-hart",
@@ -244,5 +244,11 @@ describe("characterAvatars registry", () => {
     expect(getCharacterAvatar(undefined, "不動産")?.id).toBe("real-estate-agent");
     expect(getCharacterAvatar("Taxi Driver", "運転手")?.id).toBe("taxi-driver");
     expect(getCharacterAvatar(undefined, "タクシーの運転手")?.id).toBe("taxi-driver");
+
+    // QUARTET II new characters
+    expect(getCharacterAvatar("Staff", "スタッフ", "quartet-2")?.id).toBe("ryokan-staff");
+    expect(getCharacterAvatar("Interviewer", "面接官", "quartet-2")?.id).toBe(
+      "scholarship-interviewer"
+    );
   });
 });

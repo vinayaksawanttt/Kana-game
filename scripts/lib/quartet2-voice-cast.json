@@ -1,0 +1,57 @@
+{
+  "speakers": {
+    "ジョージ": {
+      "slug": "george",
+      "engine": "gemini",
+      "voice": "Rasalgethi"
+    },
+    "研": {
+      "slug": "ken",
+      "engine": "aivis",
+      "speakerId": 5306848,
+      "voice": "猩々博士 (5306848)"
+    },
+    "メイリン": {
+      "slug": "meiling",
+      "engine": "voicevox",
+      "speakerId": 74,
+      "voice": "74: 琴詠ニア"
+    },
+    "中村先生": {
+      "slug": "prof-nakamura",
+      "engine": "voicevox",
+      "speakerId": 53,
+      "voice": "53: 麒ヶ島宗麟"
+    },
+    "絵理": {
+      "slug": "eri",
+      "engine": "aivis",
+      "speakerId": 808373280,
+      "voice": "ほのか (808373280)"
+    },
+    "グエン": {
+      "slug": "nguyen",
+      "engine": "aivis",
+      "speakerId": 1069147200,
+      "voice": "kokuren_3rd (1069147200)"
+    },
+    "サラ": {
+      "slug": "sarah",
+      "engine": "voicevox",
+      "speakerId": 23,
+      "voice": "23: WhiteCUL"
+    },
+    "スタッフ": {
+      "slug": "ryokan-staff",
+      "engine": "aivis",
+      "speakerId": 1238228481,
+      "voice": "金苗(かなえ) (1238228481)"
+    },
+    "面接官": {
+      "slug": "scholarship-interviewer",
+      "engine": "voicevox",
+      "speakerId": 21,
+      "voice": "21: 剣崎雌雄"
+    }
+  }
+}

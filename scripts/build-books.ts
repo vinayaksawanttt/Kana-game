@@ -10,19 +10,13 @@ import type {
   BookLesson,
   BookPracticeItem,
   BookPracticeSection,
+  BookReadingFormat,
   BookReadingParagraph,
   BookReadingQuestion,
   BookReadingSection,
   BookReadingVocabCheckItem,
   BookVocabItem,
 } from "../src/data/books";
-import {
-  TRY_N1_LESSON_METAS,
-  parseTryN1Dialogues,
-  parseTryN1Grammar,
-  parseTryN1Practice,
-  parseTryN1Reading,
-} from "./lib/parse-try-n1";
 
 // --- File Paths ---
 const ROOT_DIR = process.cwd();
@@ -701,6 +695,10 @@ async function main() {
         if (!result.has(currentLesson)) result.set(currentLesson, []);
         continue;
       }
+      if (/^###\s+(?!Lesson)/i.test(line)) {
+        currentLesson = 0;
+        continue;
+      }
       if (!line.startsWith("|") || line.includes("---") || line.includes("Kanji") || line.includes("Part")) {
         continue;
       }
@@ -1176,20 +1174,69 @@ async function main() {
 
       const compSec = extractSection("Comprehension");
       const comprehensionQuestions: BookReadingQuestion[] = [];
-      const compRegex = /^-\s*\[(true-false|mcq|open)\]\s*(\d+)\.\s*(.+?)\s*=>\s*(.+)$/gm;
+      const compRegex = /^-\s*\[(true-false|mcq|open)\]\s*(?:(\d+)\.\s*)?(.+?)\s*=>\s*(.+)$/gm;
       let cm: RegExpExecArray | null;
+      let compIdx = 0;
       while ((cm = compRegex.exec(compSec)) !== null) {
+        compIdx++;
         comprehensionQuestions.push({
-          id: `${prefix}-l${lessonNum}-rq-${cm[2]}`,
+          id: `${prefix}-l${lessonNum}-rq-${cm[2] || compIdx}`,
           type: cm[1] as BookReadingQuestion["type"],
           prompt: cm[3].trim(),
           answer: cm[4].trim(),
         });
       }
 
+      const FORMAT_BY_BOOK_LESSON: Record<string, BookReadingFormat> = {
+        "mnn3:3": "survey",
+        "mnn3:7": "story",
+        "mnn3:8": "newspaper",
+        "mnn3:11": "story",
+        "mnn3:12": "roundtable",
+        "mnn4:16": "newspaper",
+        "mnn4:18": "story",
+        "mnn4:20": "newspaper",
+        "mnn4:22": "letter",
+        "mnn4:24": "story",
+        "quartet1:1": "article",
+        "quartet1:2": "email",
+        "quartet1:3": "guide",
+        "quartet1:4": "roundtable",
+        "quartet1:5": "guide",
+        "quartet1:6": "newspaper",
+        "quartet2:7": "article",
+        "quartet2:8": "roundtable",
+        "quartet2:9": "story",
+        "quartet2:10": "survey",
+        "quartet2:11": "article",
+        "quartet2:12": "article",
+      };
+      const sectionFormat: BookReadingFormat =
+        FORMAT_BY_BOOK_LESSON[`${prefix}:${lessonNum}`] || "article";
+
+      // Tag individual paragraphs in dual-format chapters
+      if (prefix === "quartet1" && lessonNum === 2) {
+        let inLetter = false;
+        for (const p of paragraphs) {
+          if (p.ja.includes("読み物2") || p.ja.includes("先生への手紙") || p.ja.includes("拝啓")) {
+            inLetter = true;
+          }
+          p.format = inLetter ? "letter" : "email";
+        }
+      } else if (prefix === "quartet2" && lessonNum === 12) {
+        let inStory = false;
+        for (const p of paragraphs) {
+          if (p.ja.includes("読み物2") || p.ja.includes("あらしのよるに")) {
+            inStory = true;
+          }
+          p.format = inStory ? "story" : "article";
+        }
+      }
+
       map.set(lessonNum, {
         title: rawTitle,
         titleReading,
+        format: sectionFormat,
         readingPoints,
         warmupQuestions,
         vocabWordBank,
@@ -1215,11 +1262,19 @@ async function main() {
   const mnn4Practice = parsePracticeFile(path.join(BOOKS_MDX_DIR, "mnn4-charts-practice.mdx"));
   const mnn4Reading = parseReadingFile(path.join(BOOKS_MDX_DIR, "mnn4-reading.mdx"), "mnn4");
 
-  const tryN1Vocab = new Map<number, BookVocabItem[]>();
-  const tryN1Grammar = parseTryN1Grammar(path.join(BOOKS_MDX_DIR, "try-n1-grammar.mdx"));
-  const tryN1Dialogues = parseTryN1Dialogues(path.join(BOOKS_MDX_DIR, "try-n1-dialogues.mdx"));
-  const tryN1Practice = parseTryN1Practice(path.join(BOOKS_MDX_DIR, "try-n1-practice.mdx"));
-  const tryN1Reading = parseTryN1Reading(path.join(BOOKS_MDX_DIR, "try-n1-reading.mdx"));
+  const quartet1Vocab = parseVocabFile(path.join(BOOKS_MDX_DIR, "quartet1-vocabulary.mdx"));
+  const quartet1Kanji = parseKanjiFile(path.join(BOOKS_MDX_DIR, "quartet1-kanji.mdx"));
+  const quartet1Grammar = parseGrammarFile(path.join(BOOKS_MDX_DIR, "quartet1-grammar.mdx"));
+  const quartet1Dialogues = parseDialoguesFile(path.join(BOOKS_MDX_DIR, "quartet1-dialogues.mdx"));
+  const quartet1Practice = parsePracticeFile(path.join(BOOKS_MDX_DIR, "quartet1-practice.mdx"));
+  const quartet1Reading = parseReadingFile(path.join(BOOKS_MDX_DIR, "quartet1-reading.mdx"), "quartet1");
+
+  const quartet2Vocab = parseVocabFile(path.join(BOOKS_MDX_DIR, "quartet2-vocabulary.mdx"));
+  const quartet2Kanji = parseKanjiFile(path.join(BOOKS_MDX_DIR, "quartet2-kanji.mdx"));
+  const quartet2Grammar = parseGrammarFile(path.join(BOOKS_MDX_DIR, "quartet2-grammar.mdx"));
+  const quartet2Dialogues = parseDialoguesFile(path.join(BOOKS_MDX_DIR, "quartet2-dialogues.mdx"));
+  const quartet2Practice = parsePracticeFile(path.join(BOOKS_MDX_DIR, "quartet2-practice.mdx"));
+  const quartet2Reading = parseReadingFile(path.join(BOOKS_MDX_DIR, "quartet2-reading.mdx"), "quartet2");
 
   // Parse authentic 文型・例文 file and prepend as Core Patterns & Examples card per lesson
   function attachBunkeiFile(
@@ -1519,9 +1574,27 @@ async function main() {
     24: { title: "Fitting into a Form & Curiosity and Perseverance", japaneseTitle: "第24課 型にはまる・好奇心と忍耐力は誰にも負けないつもりです", subtitle: "〜ざる · 〜から〜に至るまで · 〜きる · 〜ならぬ · 〜さえ〜ば · 一つとして〜ない · 〜以上は · 〜かぎり · 〜わけにはいかない · 〜あまりに" },
   };
 
+  const QUARTET1_LESSON_METAS: Record<number, { title: string; japaneseTitle: string; subtitle: string }> = {
+    1: { title: "Famous People Representing Japan & New Encounters", japaneseTitle: "第1課 日本を代表する有名人・新しい出会い", subtitle: "Nといえば · 〜なら · 〜とおり（に） · 〜らしい · 〜ために · 〜がきっかけで · 〜ようになる · 〜ようにする · Nによると" },
+    2: { title: "Emails, Letters & Talking with a Teacher", japaneseTitle: "第2課 メールと手紙・先生とのやりとり", subtitle: "〜ては〜／〜では〜 · 〜について · 〜てみる · 〜てもらう・いただく · 〜てくださる · 〜お〜する · 謙譲語・尊敬語" },
+    3: { title: "Enjoying Japan & Getting Together with Friends", japaneseTitle: "第3課 日本を楽しむ・友人との集まり", subtitle: "〜うちに · 〜ばよかった · 〜てしまう · 〜ものだ · 〜わけだ · 〜わけではない · 〜だけでなく · 〜のに" },
+    4: { title: "Experiences Abroad & When in Trouble", japaneseTitle: "第4課 外国での経験・困った時には", subtitle: "〜以来 · 〜によって · 〜ほど · 〜ば〜ほど · 〜たらどうか · 〜たほうがいい · 〜べきだ · 〜ば〜のに" },
+    5: { title: "Recommending Japanese Food & Weekend Plans", japaneseTitle: "第5課 和食のすすめ・週末の予定", subtitle: "〜ておく · 〜てある · 〜まま · 〜かける · 〜きる · 〜ぬく · 〜おわる · 〜つづける · 〜はじめる" },
+    6: { title: "Voices to Japanese Society & Dorm Troubles", japaneseTitle: "第6課 日本社会への声・寮生活でのトラブル", subtitle: "〜に関して · 〜に対して · 〜について · 〜において · 〜にとって · 〜によると · 〜といえる · 〜ではないだろうか" },
+  };
+
+  const QUARTET2_LESSON_METAS: Record<number, { title: string; japaneseTitle: string; subtitle: string }> = {
+    7: { title: "Insights in a Different Culture & International Exchange", japaneseTitle: "第7課 異文化での気づき・国際交流", subtitle: "〜つつある · 〜際（に） · 〜てしょうがない · 〜こそ · むしろ · 〜にもかかわらず · 〜ばかり · 〜と同時に · 〜ことに · Nにおける · まさに" },
+    8: { title: "Professionalism Seen in Interviews & Precious Things", japaneseTitle: "第8課 インタビューに見るプロ意識・大切な物", subtitle: "〜どころか · 〜ない限り · Nならでは · 〜ないまでも · 〜とともに · 〜たものだ · かえって · 〜うちに · Nなりに · Nにこだわる" },
+    9: { title: "Love Through Fiction and Essays & Something That Happened", japaneseTitle: "第9課 小説・エッセイを通じて考える愛・ある日のできごと", subtitle: "〜くらい · 〜に違いない · 〜としても · 〜なんて · 〜というものは · 〜わけがない · 〜ものがある · 〜ないではいられない · 〜きり · 〜もしない" },
+    10: { title: "Thinking About Society Through Data & Student Life", japaneseTitle: "第10課 データから考える社会・学生生活", subtitle: "Nにとどまる · 一方（で） · Nに達する · Nを超える · Nを占める · 〜ながら · Nほど · Nにのぼる · 〜つつ · 〜たところ · 〜ものの" },
+    11: { title: "What Lies Behind Words & Communication Styles", japaneseTitle: "第11課 言葉の裏にあるもの・コミュニケーションスタイル", subtitle: "〜なり〜なり · Nにあたって · 〜というものだ · 〜にすぎない · 〜せいで · 〜ざるを得ない／〜かねる · 〜というより · 〜っけ · 〜ことだ · 〜ともなく · Nでも" },
+    12: { title: "Shifting One's Perspective & Connections with Society", japaneseTitle: "第12課 発想の転換・人や社会とのつながり", subtitle: "〜といっても · 〜にあたらない · 〜に応じて · 〜を問わず · 〜に限らず · 〜ならでは · 〜てはじめて · 〜ばかりに · 〜とはいえ · 〜得る · 〜なり" },
+  };
+
   // 5. Build Lessons & Books
   function buildBook(
-    id: "genki-1" | "genki-2" | "mnn-1" | "mnn-2" | "mnn-3" | "mnn-4" | "try-n1",
+    id: "genki-1" | "genki-2" | "mnn-1" | "mnn-2" | "mnn-3" | "mnn-4" | "quartet-1" | "quartet-2",
     title: string,
     japaneseTitle: string,
     level: "N5" | "N4" | "N3" | "N2" | "N1",
@@ -1730,23 +1803,43 @@ async function main() {
     }
   );
 
-  const tryN1Detail = buildBook(
-    "try-n1",
-    "TRY! JLPT N1: Grammar from Context",
-    "TRY! 日本語能力試験 N1",
-    "N1",
+  const quartet1Detail = buildBook(
+    "quartet-1",
+    "QUARTET I: Intermediate Japanese Across the Four Language Skills",
+    "4技能でひろがる 中級日本語 カルテット I",
+    "N3",
     1,
-    16,
-    "Advanced JLPT N1 textbook organized into 16 genre-based sub-units (news, speeches, folktales, business, drama, novel, lecture, essay) covering 123 N1 grammar points, Check cloze drills, Star-Scramble (問題2), Paragraph Cloze (問題3), and Listening (問題4).",
-    tryN1Vocab,
-    tryN1Grammar,
-    tryN1Dialogues,
-    tryN1Practice,
+    6,
+    "Official intermediate sequel to Genki I & II across all 4 language skills (Reading, Writing, Speaking, Listening): 6 thematic chapters with dual reading passages, reading strategies, grammar notes, character dialogues, 624 vocabulary items, and 267 kanji.",
+    quartet1Vocab,
+    quartet1Grammar,
+    quartet1Dialogues,
+    quartet1Practice,
     {
-      series: "TRY! JLPT",
-      kanjiMap: new Map(),
-      readingMap: tryN1Reading,
-      lessonMetas: TRY_N1_LESSON_METAS,
+      series: "QUARTET",
+      kanjiMap: quartet1Kanji,
+      readingMap: quartet1Reading,
+      lessonMetas: QUARTET1_LESSON_METAS,
+    }
+  );
+
+  const quartet2Detail = buildBook(
+    "quartet-2",
+    "QUARTET II: Intermediate Japanese Across the Four Language Skills",
+    "4技能でひろがる 中級日本語 カルテット II",
+    "N2",
+    7,
+    12,
+    "Continuation of QUARTET I targeting JLPT N2 proficiency across Reading, Writing, Speaking, and Listening: Lessons 7–12 with essays, interviews, literature (Haruki Murakami, Shinichi Hoshi), survey analysis, 926 vocabulary items, and 270 kanji.",
+    quartet2Vocab,
+    quartet2Grammar,
+    quartet2Dialogues,
+    quartet2Practice,
+    {
+      series: "QUARTET",
+      kanjiMap: quartet2Kanji,
+      readingMap: quartet2Reading,
+      lessonMetas: QUARTET2_LESSON_METAS,
     }
   );
 
@@ -1824,16 +1917,28 @@ async function main() {
       stats: mnn4Detail.stats,
     },
     {
-      id: tryN1Detail.id,
-      title: tryN1Detail.title,
-      japaneseTitle: tryN1Detail.japaneseTitle,
-      level: tryN1Detail.level,
-      series: tryN1Detail.series,
-      description: tryN1Detail.description,
-      coverImage: tryN1Detail.coverImage,
-      totalLessons: tryN1Detail.totalLessons,
-      lessonRange: tryN1Detail.lessonRange,
-      stats: tryN1Detail.stats,
+      id: quartet1Detail.id,
+      title: quartet1Detail.title,
+      japaneseTitle: quartet1Detail.japaneseTitle,
+      level: quartet1Detail.level,
+      series: quartet1Detail.series,
+      description: quartet1Detail.description,
+      coverImage: quartet1Detail.coverImage,
+      totalLessons: quartet1Detail.totalLessons,
+      lessonRange: quartet1Detail.lessonRange,
+      stats: quartet1Detail.stats,
+    },
+    {
+      id: quartet2Detail.id,
+      title: quartet2Detail.title,
+      japaneseTitle: quartet2Detail.japaneseTitle,
+      level: quartet2Detail.level,
+      series: quartet2Detail.series,
+      description: quartet2Detail.description,
+      coverImage: quartet2Detail.coverImage,
+      totalLessons: quartet2Detail.totalLessons,
+      lessonRange: quartet2Detail.lessonRange,
+      stats: quartet2Detail.stats,
     },
   ];
 
@@ -1878,8 +1983,13 @@ async function main() {
     "utf8"
   );
   fs.writeFileSync(
-    path.join(PUBLIC_BOOKS_DIR, "try-n1.json"),
-    JSON.stringify(tryN1Detail, null, 2),
+    path.join(PUBLIC_BOOKS_DIR, "quartet-1.json"),
+    JSON.stringify(quartet1Detail, null, 2),
+    "utf8"
+  );
+  fs.writeFileSync(
+    path.join(PUBLIC_BOOKS_DIR, "quartet-2.json"),
+    JSON.stringify(quartet2Detail, null, 2),
     "utf8"
   );
 

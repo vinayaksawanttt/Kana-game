@@ -9,7 +9,8 @@ const TEXTBOOK_DATA_URLS = [
   "/data/v1/books/mnn-2.json",
   "/data/v1/books/mnn-3.json",
   "/data/v1/books/mnn-4.json",
-  "/data/v1/books/try-n1.json",
+  "/data/v1/books/quartet-1.json",
+  "/data/v1/books/quartet-2.json",
 ] as const;
 
 const TEXTBOOK_COVER_URLS = [
@@ -19,7 +20,8 @@ const TEXTBOOK_COVER_URLS = [
   "/images/books/mnn-2.webp",
   "/images/books/mnn-3.webp",
   "/images/books/mnn-4.webp",
-  "/images/books/try-n1.webp",
+  "/images/books/quartet-1.webp",
+  "/images/books/quartet-2.webp",
 ] as const;
 
 /**

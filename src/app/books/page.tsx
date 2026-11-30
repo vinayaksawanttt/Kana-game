@@ -1065,10 +1065,10 @@ export default function BooksShelfPage() {
               bookIds: ["mnn-3", "mnn-4"],
             },
             {
-              setId: "try-n1",
-              setTitle: "TRY! JLPT",
-              setSubtitle: "Advanced (N1)",
-              bookIds: ["try-n1"],
+              setId: "quartet",
+              setTitle: "QUARTET · Intermediate",
+              setSubtitle: "4 Language Skills (JLPT N3 → N2)",
+              bookIds: ["quartet-1", "quartet-2"],
             },
           ].map((group) => {
             const groupBooks = group.bookIds
@@ -1084,7 +1084,8 @@ export default function BooksShelfPage() {
               "mnn-2": "Shokyū II · Lessons 26–50 (~JLPT N4)",
               "mnn-3": "Chūkyū I · Lessons 1–12 (toward JLPT N3)",
               "mnn-4": "Chūkyū II · Lessons 13–24 (N3 toward JLPT N2)",
-              "try-n1": "TRY! N1 · 16 Units · 123 Grammar (JLPT N1)",
+              "quartet-1": "Quartet I · Lessons 1–6 (JLPT N3)",
+              "quartet-2": "Quartet II · Lessons 7–12 (JLPT N2)",
             };
 
             return (

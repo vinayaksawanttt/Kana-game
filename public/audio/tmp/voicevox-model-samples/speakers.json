@@ -1,0 +1,354 @@
+[
+  {
+    "id": "2: 四国めたん",
+    "label": "2: 四国めたん (ノーマル)",
+    "styleId": 2,
+    "name": "四国めたん",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/mnn2-voice-demos/akiko-nakamura-voicevox.opus"
+  },
+  {
+    "id": "3: ずんだもん",
+    "label": "3: ずんだもん (ノーマル)",
+    "styleId": 3,
+    "name": "ずんだもん",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/mnn3-voice-demos/linlin-voicevox.opus"
+  },
+  {
+    "id": "8: 春日部つむぎ",
+    "label": "8: 春日部つむぎ (ノーマル)",
+    "styleId": 8,
+    "name": "春日部つむぎ",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/mnn2-voice-demos/akemi-watanabe-voicevox.opus"
+  },
+  {
+    "id": "10: 雨晴はう",
+    "label": "10: 雨晴はう (ノーマル)",
+    "styleId": 10,
+    "name": "雨晴はう",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/10.opus"
+  },
+  {
+    "id": "9: 波音リツ",
+    "label": "9: 波音リツ (ノーマル)",
+    "styleId": 9,
+    "name": "波音リツ",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/9.opus"
+  },
+  {
+    "id": "11: 玄野武宏",
+    "label": "11: 玄野武宏 (ノーマル)",
+    "styleId": 11,
+    "name": "玄野武宏",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/mnn2-voice-demos/yasuo-suzuki-voicevox.opus"
+  },
+  {
+    "id": "12: 白上虎太郎",
+    "label": "12: 白上虎太郎 (ふつう)",
+    "styleId": 12,
+    "name": "白上虎太郎",
+    "styleName": "ふつう",
+    "demoUrl": "/audio/tmp/mnn2-voice-demos/toru-takahashi-voicevox.opus"
+  },
+  {
+    "id": "13: 青山龍星",
+    "label": "13: 青山龍星 (ノーマル)",
+    "styleId": 13,
+    "name": "青山龍星",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/mnn2-voice-demos/hiroshi-ogawa-voicevox.opus"
+  },
+  {
+    "id": "14: 冥鳴ひまり",
+    "label": "14: 冥鳴ひまり (ノーマル)",
+    "styleId": 14,
+    "name": "冥鳴ひまり",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/mnn2-voice-demos/klara-schmidt-voicevox.opus"
+  },
+  {
+    "id": "16: 九州そら",
+    "label": "16: 九州そら (ノーマル)",
+    "styleId": 16,
+    "name": "九州そら",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/mnn2-voice-demos/sachiko-ogawa-voicevox.opus"
+  },
+  {
+    "id": "20: もち子さん",
+    "label": "20: もち子さん (ノーマル)",
+    "styleId": 20,
+    "name": "もち子さん",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/mnn2-voice-demos/yone-ogawa-voicevox.opus"
+  },
+  {
+    "id": "21: 剣崎雌雄",
+    "label": "21: 剣崎雌雄 (ノーマル)",
+    "styleId": 21,
+    "name": "剣崎雌雄",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/mnn1-fallback-demos/ichiro-yamada-voicevox.opus"
+  },
+  {
+    "id": "23: WhiteCUL",
+    "label": "23: WhiteCUL (ノーマル)",
+    "styleId": 23,
+    "name": "WhiteCUL",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/23.opus"
+  },
+  {
+    "id": "27: 後鬼",
+    "label": "27: 後鬼 (人間ver.)",
+    "styleId": 27,
+    "name": "後鬼",
+    "styleName": "人間ver.",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/27.opus"
+  },
+  {
+    "id": "29: No.7",
+    "label": "29: No.7 (ノーマル)",
+    "styleId": 29,
+    "name": "No.7",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/29.opus"
+  },
+  {
+    "id": "42: ちび式じい",
+    "label": "42: ちび式じい (ノーマル)",
+    "styleId": 42,
+    "name": "ちび式じい",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/42.opus"
+  },
+  {
+    "id": "43: 櫻歌ミコ",
+    "label": "43: 櫻歌ミコ (ノーマル)",
+    "styleId": 43,
+    "name": "櫻歌ミコ",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/43.opus"
+  },
+  {
+    "id": "46: 小夜/SAYO",
+    "label": "46: 小夜/SAYO (ノーマル)",
+    "styleId": 46,
+    "name": "小夜/SAYO",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/46.opus"
+  },
+  {
+    "id": "47: ナースロボ＿タイプＴ",
+    "label": "47: ナースロボ＿タイプＴ (ノーマル)",
+    "styleId": 47,
+    "name": "ナースロボ＿タイプＴ",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/47.opus"
+  },
+  {
+    "id": "51: †聖騎士 紅桜†",
+    "label": "51: †聖騎士 紅桜† (ノーマル)",
+    "styleId": 51,
+    "name": "†聖騎士 紅桜†",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/mnn1-fallback-demos/karl-schmidt-voicevox.opus"
+  },
+  {
+    "id": "52: 雀松朱司",
+    "label": "52: 雀松朱司 (ノーマル)",
+    "styleId": 52,
+    "name": "雀松朱司",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/mnn1-fallback-demos/prof-john-watt-voicevox.opus"
+  },
+  {
+    "id": "53: 麒ヶ島宗麟",
+    "label": "53: 麒ヶ島宗麟 (ノーマル)",
+    "styleId": 53,
+    "name": "麒ヶ島宗麟",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/mnn2-voice-demos/university-staff-voicevox.opus"
+  },
+  {
+    "id": "54: 春歌ナナ",
+    "label": "54: 春歌ナナ (ノーマル)",
+    "styleId": 54,
+    "name": "春歌ナナ",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/54.opus"
+  },
+  {
+    "id": "55: 猫使アル",
+    "label": "55: 猫使アル (ノーマル)",
+    "styleId": 55,
+    "name": "猫使アル",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/55.opus"
+  },
+  {
+    "id": "58: 猫使ビィ",
+    "label": "58: 猫使ビィ (ノーマル)",
+    "styleId": 58,
+    "name": "猫使ビィ",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/58.opus"
+  },
+  {
+    "id": "61: 中国うさぎ",
+    "label": "61: 中国うさぎ (ノーマル)",
+    "styleId": 61,
+    "name": "中国うさぎ",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/61.opus"
+  },
+  {
+    "id": "67: 栗田まろん",
+    "label": "67: 栗田まろん (ノーマル)",
+    "styleId": 67,
+    "name": "栗田まろん",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/67.opus"
+  },
+  {
+    "id": "68: あいえるたん",
+    "label": "68: あいえるたん (ノーマル)",
+    "styleId": 68,
+    "name": "あいえるたん",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/68.opus"
+  },
+  {
+    "id": "69: 満別花丸",
+    "label": "69: 満別花丸 (ノーマル)",
+    "styleId": 69,
+    "name": "満別花丸",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/69.opus"
+  },
+  {
+    "id": "74: 琴詠ニア",
+    "label": "74: 琴詠ニア (ノーマル)",
+    "styleId": 74,
+    "name": "琴詠ニア",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/74.opus"
+  },
+  {
+    "id": "89: Voidoll",
+    "label": "89: Voidoll (ノーマル)",
+    "styleId": 89,
+    "name": "Voidoll",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/89.opus"
+  },
+  {
+    "id": "90: ぞん子",
+    "label": "90: ぞん子 (ノーマル)",
+    "styleId": 90,
+    "name": "ぞん子",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/90.opus"
+  },
+  {
+    "id": "94: 中部つるぎ",
+    "label": "94: 中部つるぎ (ノーマル)",
+    "styleId": 94,
+    "name": "中部つるぎ",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/94.opus"
+  },
+  {
+    "id": "99: 離途",
+    "label": "99: 離途 (ノーマル)",
+    "styleId": 99,
+    "name": "離途",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/99.opus"
+  },
+  {
+    "id": "100: 黒沢冴白",
+    "label": "100: 黒沢冴白 (ノーマル)",
+    "styleId": 100,
+    "name": "黒沢冴白",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/mnn1-fallback-demos/gupta-voicevox.opus"
+  },
+  {
+    "id": "102: ユーレイちゃん",
+    "label": "102: ユーレイちゃん (ノーマル)",
+    "styleId": 102,
+    "name": "ユーレイちゃん",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/102.opus"
+  },
+  {
+    "id": "107: 東北ずん子",
+    "label": "107: 東北ずん子 (ノーマル)",
+    "styleId": 107,
+    "name": "東北ずん子",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/107.opus"
+  },
+  {
+    "id": "108: 東北きりたん",
+    "label": "108: 東北きりたん (ノーマル)",
+    "styleId": 108,
+    "name": "東北きりたん",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/108.opus"
+  },
+  {
+    "id": "109: 東北イタコ",
+    "label": "109: 東北イタコ (ノーマル)",
+    "styleId": 109,
+    "name": "東北イタコ",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/mnn1-fallback-demos/yoshiko-matsumoto-voicevox.opus"
+  },
+  {
+    "id": "113: あんこもん",
+    "label": "113: あんこもん (ノーマル)",
+    "styleId": 113,
+    "name": "あんこもん",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/113.opus"
+  },
+  {
+    "id": "118: 夜語トバリ",
+    "label": "118: 夜語トバリ (ノーマル)",
+    "styleId": 118,
+    "name": "夜語トバリ",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/118.opus"
+  },
+  {
+    "id": "122: 暁記ミタマ",
+    "label": "122: 暁記ミタマ (ノーマル)",
+    "styleId": 122,
+    "name": "暁記ミタマ",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/122.opus"
+  },
+  {
+    "id": "126: 里石ユカ",
+    "label": "126: 里石ユカ (つぼみ)",
+    "styleId": 126,
+    "name": "里石ユカ",
+    "styleName": "つぼみ",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/126.opus"
+  },
+  {
+    "id": "127: ブイブイ・コバコ",
+    "label": "127: ブイブイ・コバコ (ノーマル)",
+    "styleId": 127,
+    "name": "ブイブイ・コバコ",
+    "styleName": "ノーマル",
+    "demoUrl": "/audio/tmp/voicevox-model-samples/127.opus"
+  }
+]
