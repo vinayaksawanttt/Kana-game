@@ -1050,7 +1050,16 @@ export function getMnnCharacterProfile(
   if (normJa.includes("ワン・シュエ") || (normJa.includes("ワン") && !normJa.includes("ジョン")) || normEn.includes("wang xue")) return MNN_CHARACTER_CAST["wang-xue"];
   if (normJa.includes("松本良子") || normJa.includes("良子") || normEn.includes("yoshiko")) return MNN_CHARACTER_CAST["yoshiko-matsumoto"];
   if (normJa.includes("松本") || normJa.includes("まつもと") || normEn.includes("matsumoto")) return MNN_CHARACTER_CAST["tadashi-matsumoto"];
-  if (normJa.includes("木村いずみ") || normJa.includes("いずみ") || normJa.includes("アナウンサー") || normEn.includes("izumi") || normEn === "announcer") return MNN_CHARACTER_CAST["izumi-kimura"];
+  if (
+    normJa.includes("木村いずみ") ||
+    normJa.includes("いずみ") ||
+    normJa.includes("アナウンサー") ||
+    normEn.includes("izumi") ||
+    normEn === "announcer" ||
+    (bookId?.startsWith("mnn-") && (normJa === "木村" || normEn === "kimura"))
+  ) {
+    return MNN_CHARACTER_CAST["izumi-kimura"];
+  }
   if (normJa.includes("ワット") || normEn.includes("watt")) return MNN_CHARACTER_CAST["john-watt"];
   if (normJa.includes("クララ") || normEn.includes("klara") || normEn.includes("clara")) return MNN_CHARACTER_CAST["klara-schmidt"];
   if (normJa.includes("ハンス") || normEn.includes("hans")) return MNN_CHARACTER_CAST["hans-schmidt"];

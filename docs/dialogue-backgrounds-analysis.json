@@ -1,0 +1,2675 @@
+{
+  "existingCount": 93,
+  "totalScenes": 264,
+  "analysisByUid": {
+    "mnn-1:l3-scene-iii": {
+      "uid": "mnn-1:l3-scene-iii",
+      "physicalSetting": "Colleagues in an office setting conversing about their home countries and hometowns.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The IMC office environment naturally fits colleagues casually inquiring about each other's native countries.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l3-scene-iv": {
+      "uid": "mnn-1:l3-scene-iv",
+      "physicalSetting": "A department store sales counter where customers inquire about product origins and prices.",
+      "decision": "NEW_NEEDED",
+      "bestExistingBgId": "department-store-wine",
+      "currentBgFits": false,
+      "idealNewLocation": "Department Store Merchandise Counter",
+      "reason": "While department-store-wine exists, asking about neckties, watches, and coffee is mismatched in a wine section.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l4-scene-i": {
+      "uid": "mnn-1:l4-scene-i",
+      "physicalSetting": "An office breakroom where a worker asks a colleague for a restaurant's phone number before placing a phone call.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The office breakroom fits Miller asking his colleague Sato for phone information before making his call.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l4-scene-ii": {
+      "uid": "mnn-1:l4-scene-ii",
+      "physicalSetting": "A public facility service counter where visitors inquire about opening hours and days off.",
+      "decision": "MATCH",
+      "bestExistingBgId": "public-library-counter",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "public-library-counter directly matches the indoor service counter setting described across the dialogue exchanges.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l4-scene-iii": {
+      "uid": "mnn-1:l4-scene-iii",
+      "physicalSetting": "An office breakroom where colleagues discuss start and finish times for exams, meetings, and movies.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The office lounge is a suitable physical setting for casual conversations comparing daily schedules.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l4-scene-iv": {
+      "uid": "mnn-1:l4-scene-iv",
+      "physicalSetting": "An office breakroom where coworkers talk about staying up late studying the night before.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The breakroom environment fits colleagues chatting about their late-night study sessions.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l5-scene-i": {
+      "uid": "mnn-1:l5-scene-i",
+      "physicalSetting": "A commuter train station platform where a passenger checks train fares and destination platforms.",
+      "decision": "MATCH",
+      "bestExistingBgId": "koshien-train-platform",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "koshien-train-platform directly represents the station platform where Santos asks about trains to Koshien.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l5-scene-ii": {
+      "uid": "mnn-1:l5-scene-ii",
+      "physicalSetting": "An office breakroom where colleagues discuss their upcoming Sunday weekend plans.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "The speakers are physically together at work chatting about future Sunday plans rather than standing at Osaka Castle.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l5-scene-iii": {
+      "uid": "mnn-1:l5-scene-iii",
+      "physicalSetting": "An office breakroom where employees hand out souvenirs from recent trips and discuss travel details.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Handing out souvenirs to coworkers is a classic workplace breakroom interaction.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l5-scene-iv": {
+      "uid": "mnn-1:l5-scene-iv",
+      "physicalSetting": "An office workplace where colleagues ask international staff when they arrived in Japan.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The IMC office environment fits workplace conversations with international staff regarding their arrival dates.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l1-scene-i": {
+      "uid": "mnn-1:l1-scene-i",
+      "physicalSetting": "An office floor inside IMC, a software development company.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The scene depicts an employee introduction taking place inside the IMC office during work hours.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l1-scene-ii": {
+      "uid": "mnn-1:l1-scene-ii",
+      "physicalSetting": "An office setting where people introduce themselves by name and nationality.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Self-introductions among new workplace contacts fit naturally within the IMC office setting.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l1-scene-iii": {
+      "uid": "mnn-1:l1-scene-iii",
+      "physicalSetting": "An office environment where coworkers ask for and clarify names.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Asking for and clarifying foreign name pronunciations occurs naturally in an office context.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l1-scene-iv": {
+      "uid": "mnn-1:l1-scene-iv",
+      "physicalSetting": "An office workspace where colleagues introduce partners and external engineers.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Introducing visitors and new company employees takes place inside the IMC office.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l2-scene-i": {
+      "uid": "mnn-1:l2-scene-i",
+      "physicalSetting": "The apartment hallway and entrance doorway on a moving day.",
+      "decision": "MATCH",
+      "bestExistingBgId": "apartment-moving-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Santos is visiting his new apartment neighbor Yamada right after moving in.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l2-scene-ii": {
+      "uid": "mnn-1:l2-scene-ii",
+      "physicalSetting": "An apartment entrance genkan or hallway area.",
+      "decision": "MATCH",
+      "bestExistingBgId": "apartment-hallway-genkan",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Handing over small gifts at the front door matches the apartment hallway genkan background.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l2-scene-iii": {
+      "uid": "mnn-1:l2-scene-iii",
+      "physicalSetting": "An office workspace desk where personal items are being examined.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Inquiring about personal items like CDs, cards, and keys takes place around office desks.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l2-scene-iv": {
+      "uid": "mnn-1:l2-scene-iv",
+      "physicalSetting": "An office room where employees check for misplaced personal belongings.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Asking who owns left-behind items such as umbrellas and notebooks fits the IMC office space.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l3-scene-i": {
+      "uid": "mnn-1:l3-scene-i",
+      "physicalSetting": "A department store wine section on the basement level.",
+      "decision": "MATCH",
+      "bestExistingBgId": "department-store-wine",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The dialogue explicitly takes place in a department store wine section.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l3-scene-ii": {
+      "uid": "mnn-1:l3-scene-ii",
+      "physicalSetting": "Inside a department store near floor sales counters.",
+      "decision": "MATCH",
+      "bestExistingBgId": "department-store-wine",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Asking store staff for directions to various floors fits the department store environment.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l8-scene-iii": {
+      "uid": "mnn-1:l8-scene-iii",
+      "physicalSetting": "A department store sales counter where customers ask clerks to show specific items like bags, shoes, and shirts in different colors.",
+      "decision": "MATCH",
+      "bestExistingBgId": "department-store-wine",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "department-store-wine accurately depicts a retail merchandise counter setting.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l8-scene-iv": {
+      "uid": "mnn-1:l8-scene-iv",
+      "physicalSetting": "A living room or office setting where colleagues chat about sightseeing trips to Kinkakuji, Nagasaki, and Nara Park and offer to show photographs.",
+      "decision": "MATCH",
+      "bestExistingBgId": "yamada-living-room-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "yamada-living-room-day is a great fit for friends or colleagues sharing vacation photos.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l9-scene-i": {
+      "uid": "mnn-1:l9-scene-i",
+      "physicalSetting": "An apartment or office where a phone call takes place to invite a colleague to a classical music concert next Friday.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "imc-office-day or apartment interiors fit phone conversations better than a concert hall lobby since they are not at the concert yet.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l9-scene-ii": {
+      "uid": "mnn-1:l9-scene-ii",
+      "physicalSetting": "A casual lounge or office breakroom where colleagues discuss their favorite foods, sports, and arts and invite each other out for Sunday.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "office-breakroom-lounge matches a casual workplace conversation between colleagues.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l9-scene-iii": {
+      "uid": "mnn-1:l9-scene-iii",
+      "physicalSetting": "An office or classroom where colleagues or students ask to borrow everyday items like an eraser, small change, or a dictionary.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "office-breakroom-lounge is ideal for informal workplace requests like borrowing change or a pen.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l9-scene-iv": {
+      "uid": "mnn-1:l9-scene-iv",
+      "physicalSetting": "A workplace office or common lounge where friends discuss recently acquired event tickets and decline invitations due to prior commitments.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "office-breakroom-lounge fits casual dialogue between colleagues or acquaintances.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l10-scene-i": {
+      "uid": "mnn-1:l10-scene-i",
+      "physicalSetting": "A downtown shopping street near an import food shop where a customer asks for directions and then shops inside for items like fish sauce.",
+      "decision": "MATCH",
+      "bestExistingBgId": "supermarket-spice-aisle",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "supermarket-spice-aisle perfectly represents the grocery store interior where fish sauce is stocked.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l10-scene-ii": {
+      "uid": "mnn-1:l10-scene-ii",
+      "physicalSetting": "A downtown street corner where pedestrians ask passersby for directions to nearby local facilities like a bank, convenience store, or postbox.",
+      "decision": "MATCH",
+      "bestExistingBgId": "07-downtown-street",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "07-downtown-street is the correct outdoor setting for asking strangers on the street for directions.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l10-scene-iii": {
+      "uid": "mnn-1:l10-scene-iii",
+      "physicalSetting": "Inside a retail store or supermarket where customers ask a store clerk for the location of items like batteries, umbrellas, or an ATM.",
+      "decision": "MATCH",
+      "bestExistingBgId": "supermarket-spice-aisle",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "supermarket-spice-aisle accurately depicts a large store or supermarket aisle interior.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l10-scene-iv": {
+      "uid": "mnn-1:l10-scene-iv",
+      "physicalSetting": "A reception party venue or buffet hall where guests check on the whereabouts of their friends and colleagues.",
+      "decision": "MATCH",
+      "bestExistingBgId": "company-buffet-party",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "company-buffet-party is specifically tailored to a social reception party setting.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l11-scene-i": {
+      "uid": "mnn-1:l11-scene-i",
+      "physicalSetting": "A Japanese post office counter where a customer inquires about sending a parcel to Australia.",
+      "decision": "MATCH",
+      "bestExistingBgId": "japan-post-office",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The existing japan-post-office background fits the post office clerk conversation and parcel transaction perfectly.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l11-scene-ii": {
+      "uid": "mnn-1:l11-scene-ii",
+      "physicalSetting": "Inside a neighborhood café where customers order food items from a waiter.",
+      "decision": "MATCH",
+      "bestExistingBgId": "25-neighborhood-cafe",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "25-neighborhood-cafe provides a proper cafe setting for ordering sandwiches and ice cream rather than an apartment hallway.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l11-scene-iii": {
+      "uid": "mnn-1:l11-scene-iii",
+      "physicalSetting": "An office breakroom or lounge where colleagues are casually conversing about family members.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "office-breakroom-lounge serves as a natural conversational backdrop for discussing family background instead of a post office.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l11-scene-iv": {
+      "uid": "mnn-1:l11-scene-iv",
+      "physicalSetting": "An office lounge where colleagues discuss summer vacation travel plans and travel times.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "office-breakroom-lounge is a fitting location for coworkers chatting about upcoming holiday travel to Kagoshima.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l12-scene-i": {
+      "uid": "mnn-1:l12-scene-i",
+      "physicalSetting": "The genkan entrance hallway of an apartment building where a tenant hands a souvenir to the caretaker.",
+      "decision": "MATCH",
+      "bestExistingBgId": "apartment-hallway-genkan",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "apartment-hallway-genkan accurately depicts Mr. Miller returning home to his apartment building entrance.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l12-scene-ii": {
+      "uid": "mnn-1:l12-scene-ii",
+      "physicalSetting": "A common lounge area where people exchange past experiences and first impressions.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "office-breakroom-lounge fits a conversation sharing cultural activity impressions much better than a crowded festival street.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l12-scene-iii": {
+      "uid": "mnn-1:l12-scene-iii",
+      "physicalSetting": "A home living room where the host offers tea or refreshments to guests.",
+      "decision": "MATCH",
+      "bestExistingBgId": "yamada-living-room-day",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "yamada-living-room-day directly matches Tomoko Yamada entertaining visitors at home and serving drinks.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l12-scene-iv": {
+      "uid": "mnn-1:l12-scene-iv",
+      "physicalSetting": "An office breakroom where colleagues discuss travel recommendations and best seasons for Hokkaido.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "office-breakroom-lounge is ideal for a discussion recommending travel destinations to friends.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l13-scene-i": {
+      "uid": "mnn-1:l13-scene-i",
+      "physicalSetting": "Inside a Japanese teishoku restaurant dining area and cashier counter.",
+      "decision": "MATCH",
+      "bestExistingBgId": "teishoku-lunch-cashier",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "teishoku-lunch-cashier matches ordering Japanese set meals and settling the bill separately with the cashier.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l13-scene-ii": {
+      "uid": "mnn-1:l13-scene-ii",
+      "physicalSetting": "A busy city street sidewalk where a TV reporter interviews passersby.",
+      "decision": "MATCH",
+      "bestExistingBgId": "07-downtown-street",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "07-downtown-street accurately represents an outdoor street location for a TV news crew conducting public interviews.",
+      "modelUsed": "gemini-3.5-flash"
+    },
+    "mnn-1:l6-scene-i": {
+      "uid": "mnn-1:l6-scene-i",
+      "physicalSetting": "Osaka Station concourse or outside Osaka Castle where Keiko and Mike meet.",
+      "decision": "MATCH",
+      "bestExistingBgId": "osaka-castle-sakura",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The dialogue explicitly centers on visiting Osaka Castle and meeting at Osaka Station.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l6-scene-ii": {
+      "uid": "mnn-1:l6-scene-ii",
+      "physicalSetting": "A university campus lounge or classroom where friends chat about weekend activities.",
+      "decision": "MATCH",
+      "bestExistingBgId": "20-student-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Student lounge fits casual classmate conversation about weekend activities much better than an Osaka Castle visual.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l6-scene-iii": {
+      "uid": "mnn-1:l6-scene-iii",
+      "physicalSetting": "A company breakroom or student lounge where colleagues discuss shopping habits.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Office breakroom or lounge fits everyday chatting about where to buy groceries and lunch.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l6-scene-iv": {
+      "uid": "mnn-1:l6-scene-iv",
+      "physicalSetting": "A campus courtyard or student lounge where friends make weekend and daily plans.",
+      "decision": "MATCH",
+      "bestExistingBgId": "20-student-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Student lounge provides a natural setting for classmates inviting each other to play tennis or watch movies.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l7-scene-i": {
+      "uid": "mnn-1:l7-scene-i",
+      "physicalSetting": "The living room of the Yamada residence welcoming guests.",
+      "decision": "MATCH",
+      "bestExistingBgId": "yamada-living-room-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The scene takes place inside the Yamadas' living room over coffee and Mexican souvenirs.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l7-scene-ii": {
+      "uid": "mnn-1:l7-scene-ii",
+      "physicalSetting": "A classroom or student lounge where stationery vocabulary is practiced.",
+      "decision": "MATCH",
+      "bestExistingBgId": "02-university-classroom",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "A university classroom is the ideal setting for naming everyday stationery items like scissors and staplers.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l7-scene-iii": {
+      "uid": "mnn-1:l7-scene-iii",
+      "physicalSetting": "A living room or student lounge where friends discuss birthday gifts.",
+      "decision": "MATCH",
+      "bestExistingBgId": "yamada-living-room-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The Yamada living room setting works well for casual gift and birthday discussions among friends.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l7-scene-iv": {
+      "uid": "mnn-1:l7-scene-iv",
+      "physicalSetting": "A university lounge or classroom checking if tasks are done.",
+      "decision": "MATCH",
+      "bestExistingBgId": "20-student-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Student lounge is a natural environment for classmates checking on homework and movie plans.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l8-scene-i": {
+      "uid": "mnn-1:l8-scene-i",
+      "physicalSetting": "The Yamada family living room during a dinner party ending at 6 PM.",
+      "decision": "MATCH",
+      "bestExistingBgId": "yamada-living-room-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The conversation is the continuation of the home visit in the Yamada living room.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l8-scene-ii": {
+      "uid": "mnn-1:l8-scene-ii",
+      "physicalSetting": "An office breakroom or lounge discussing work and study impressions.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Office breakroom fits professional and student inquiries about how life and work are going.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l13-scene-iii": {
+      "uid": "mnn-1:l13-scene-iii",
+      "physicalSetting": "A neighborhood street or café terrace when feeling thirsty or tired.",
+      "decision": "MATCH",
+      "bestExistingBgId": "25-neighborhood-cafe",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "A neighborhood café or street corner matches stopping for a drink when thirsty or tired.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l13-scene-iv": {
+      "uid": "mnn-1:l13-scene-iv",
+      "physicalSetting": "An office breakroom or lounge talking about weekend and holiday trips.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Office breakroom is well-suited for colleagues chatting about weekend trips to Nara or Hokkaido.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l14-scene-i": {
+      "uid": "mnn-1:l14-scene-i",
+      "physicalSetting": "The interior of a moving taxi giving directions to the driver.",
+      "decision": "MATCH",
+      "bestExistingBgId": "japanese-taxi-interior",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "The dialogue explicitly happens inside a taxi with Karina giving directions and paying the driver.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l14-scene-ii": {
+      "uid": "mnn-1:l14-scene-ii",
+      "physicalSetting": "A campus lounge or office breakroom borrowing pens and asking favors.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Office breakroom or lounge matches colleagues or friends asking for small favors like borrowing pens.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l14-scene-iii": {
+      "uid": "mnn-1:l14-scene-iii",
+      "physicalSetting": "A tour bus stop or street corner offering help with luggage or umbrellas.",
+      "decision": "MATCH",
+      "bestExistingBgId": "07-downtown-street",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "A downtown street or transit area fits offering help with heavy luggage or calling a taxi in the rain.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l14-scene-iv": {
+      "uid": "mnn-1:l14-scene-iv",
+      "physicalSetting": "A tour group gathering spot outdoors or outside a landmark.",
+      "decision": "MATCH",
+      "bestExistingBgId": "05-campus-courtyard",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "An outdoor courtyard or plaza fits a tour group waiting and checking on members taking photos or buying souvenirs.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l15-scene-i": {
+      "uid": "mnn-1:l15-scene-i",
+      "physicalSetting": "Outside a cinema or a quiet campus walkway after watching a movie.",
+      "decision": "MATCH",
+      "bestExistingBgId": "05-campus-courtyard",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "A pleasant outdoor campus courtyard or pathway fits a post-movie conversation about family.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l15-scene-ii": {
+      "uid": "mnn-1:l15-scene-ii",
+      "physicalSetting": "An information counter or tourist office picking up brochures.",
+      "decision": "MATCH",
+      "bestExistingBgId": "28-travel-info-office",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "A travel info office or reception counter is the correct setting for asking to take catalogs, maps, and timetables.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l15-scene-iii": {
+      "uid": "mnn-1:l15-scene-iii",
+      "physicalSetting": "A student lounge or office inquiring about dentists and contact information.",
+      "decision": "MATCH",
+      "bestExistingBgId": "20-student-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Student lounge fits peers asking each other for recommendations like good dentists or city hall phone numbers.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l15-scene-iv": {
+      "uid": "mnn-1:l15-scene-iv",
+      "physicalSetting": "A television broadcast studio set for an interview show.",
+      "decision": "MATCH",
+      "bestExistingBgId": "63-tv-studio-interview-set",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "The script explicitly features a TV interview program ('Minna no Interview') hosted on a studio set.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l16-scene-i": {
+      "uid": "mnn-1:l16-scene-i",
+      "physicalSetting": "Inside a Japanese bank branch at an ATM with a clerk assisting.",
+      "decision": "MATCH",
+      "bestExistingBgId": "japanese-bank-atm",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The scene takes place at a bank ATM with a clerk helping Maria withdraw 50,000 yen.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l16-scene-ii": {
+      "uid": "mnn-1:l16-scene-ii",
+      "physicalSetting": "An office breakroom or university lounge discussing a recent day trip to Kyoto.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Office breakroom is ideal for colleagues recounting a sequence of activities done during a day trip.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l16-scene-iii": {
+      "uid": "mnn-1:l16-scene-iii",
+      "physicalSetting": "An office breakroom or lounge where colleagues are chatting about studying Japanese.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Office breakroom-lounge is a perfect match for colleagues chatting informally during a break.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l16-scene-iv": {
+      "uid": "mnn-1:l16-scene-iv",
+      "physicalSetting": "A company buffet party or social gathering where international colleagues talk about their hometowns.",
+      "decision": "MATCH",
+      "bestExistingBgId": "company-buffet-party",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Company buffet party provides the ideal social party atmosphere for colleagues introducing their backgrounds.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l17-scene-i": {
+      "uid": "mnn-1:l17-scene-i",
+      "physicalSetting": "A hospital or clinic examination room where a doctor treats a patient with a sore throat.",
+      "decision": "MATCH",
+      "bestExistingBgId": "21-hospital-clinic-room",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Hospital clinic room is the exact correct setting for a medical consultation.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l17-scene-ii": {
+      "uid": "mnn-1:l17-scene-ii",
+      "physicalSetting": "A hospital clinic room where a doctor or dentist gives post-treatment instructions.",
+      "decision": "MATCH",
+      "bestExistingBgId": "21-hospital-clinic-room",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Hospital clinic room correctly depicts the medical/dental treatment follow-up setting.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l17-scene-iii": {
+      "uid": "mnn-1:l17-scene-iii",
+      "physicalSetting": "An office hallway or breakout area where colleagues decline lunch or outings due to obligations.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Office breakroom or lounge fits casual workplace interactions when making or declining plans.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l17-scene-iv": {
+      "uid": "mnn-1:l17-scene-iv",
+      "physicalSetting": "A hospital reception counter where patients receive instructions on paperwork and procedures.",
+      "decision": "MATCH",
+      "bestExistingBgId": "public-library-counter",
+      "currentBgFits": false,
+      "idealNewLocation": "Hospital Reception Desk",
+      "reason": "Public library counter serves as a close structural substitute for a clinic reception counter.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l18-scene-i": {
+      "uid": "mnn-1:l18-scene-i",
+      "physicalSetting": "An office lounge where colleagues discuss hobbies like photography.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Office breakroom-lounge is a great fit for casual workplace conversations about personal hobbies.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l18-scene-ii": {
+      "uid": "mnn-1:l18-scene-ii",
+      "physicalSetting": "A restaurant counter or interior where customers inquire about dining rules.",
+      "decision": "MATCH",
+      "bestExistingBgId": "04-tonkatsu-restaurant",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Tonkatsu restaurant provides an authentic dining establishment backdrop for restaurant rule inquiries.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l18-scene-iii": {
+      "uid": "mnn-1:l18-scene-iii",
+      "physicalSetting": "An office lounge area where coworkers discuss their hobbies.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Office breakroom-lounge matches colleagues discussing hobbies during a break.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l18-scene-iv": {
+      "uid": "mnn-1:l18-scene-iv",
+      "physicalSetting": "An office workspace where colleagues review and coordinate document copying and reporting tasks.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "IMC office day provides the correct professional workplace environment for handling office documents.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l19-scene-i": {
+      "uid": "mnn-1:l19-scene-i",
+      "physicalSetting": "A party venue or buffet banquet where people are eating, drinking, and discussing diets.",
+      "decision": "MATCH",
+      "bestExistingBgId": "company-buffet-party",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Company buffet party correctly matches the party setting where guests are discussing food and diets.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l19-scene-ii": {
+      "uid": "mnn-1:l19-scene-ii",
+      "physicalSetting": "An office lounge where colleagues talk about past travel and life experiences.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Office breakroom-lounge fits casual conversational exchanges among coworkers.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l19-scene-iii": {
+      "uid": "mnn-1:l19-scene-iii",
+      "physicalSetting": "A residential living room where family members or friends discuss upcoming vacation plans.",
+      "decision": "MATCH",
+      "bestExistingBgId": "yamada-living-room-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Yamada living room day accurately portrays a comfortable domestic setting for planning vacations.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l19-scene-iv": {
+      "uid": "mnn-1:l19-scene-iv",
+      "physicalSetting": "A restaurant or dining establishment where colleagues notice seasonal weather changes.",
+      "decision": "MATCH",
+      "bestExistingBgId": "04-tonkatsu-restaurant",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Tonkatsu restaurant serves as a pleasant indoor gathering spot for casual seasonal chatter.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l20-scene-i": {
+      "uid": "mnn-1:l20-scene-i",
+      "physicalSetting": "A university student lounge or casual common area where students make vacation plans.",
+      "decision": "MATCH",
+      "bestExistingBgId": "20-student-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Student lounge is the ideal casual setting for student friends chatting about holiday plans.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l20-scene-ii": {
+      "uid": "mnn-1:l20-scene-ii",
+      "physicalSetting": "A student lounge or casual hangout spot where friends share first-time cultural impressions.",
+      "decision": "MATCH",
+      "bestExistingBgId": "20-student-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Student lounge fits young adults sharing casual stories and experiences.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l20-scene-iii": {
+      "uid": "mnn-1:l20-scene-iii",
+      "physicalSetting": "A student lounge where friends casually invite each other to share snacks or events.",
+      "decision": "MATCH",
+      "bestExistingBgId": "20-student-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Student lounge fits casual peer invitations and friendly chats.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l20-scene-iv": {
+      "uid": "mnn-1:l20-scene-iv",
+      "physicalSetting": "A student lounge where friends help each other with addresses and kanji readings.",
+      "decision": "MATCH",
+      "bestExistingBgId": "20-student-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Student lounge matches friendly peer assistance and casual study discussions.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l21-scene-i": {
+      "uid": "mnn-1:l21-scene-i",
+      "physicalSetting": "A downtown street corner or outdoor evening venue where old acquaintances bump into each other.",
+      "decision": "MATCH",
+      "bestExistingBgId": "07-downtown-street",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Downtown street perfectly captures bumping into someone unexpectedly while out and heading for a beer.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l21-scene-ii": {
+      "uid": "mnn-1:l21-scene-ii",
+      "physicalSetting": "An office breakroom or outdoor terrace where colleagues exchange opinions on current topics.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Office breakroom-lounge is fitting for colleagues discussing current events and opinions.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l21-scene-iii": {
+      "uid": "mnn-1:l21-scene-iii",
+      "physicalSetting": "An amusement park or public outdoor event area where public announcements are broadcast.",
+      "decision": "MATCH",
+      "bestExistingBgId": "art-museum-plaza",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Art museum plaza provides a suitable open-air public venue backdrop for hearing park announcements.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l21-scene-iv": {
+      "uid": "mnn-1:l21-scene-iv",
+      "physicalSetting": "A scenic outdoor riverbank or festival area recalling festive holiday excursions.",
+      "decision": "MATCH",
+      "bestExistingBgId": "summer-hanabi-riverside",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Summer hanabi riverside perfectly matches conversations about attending lively traditional festivals.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-1:l22-scene-i": {
+      "uid": "mnn-1:l22-scene-i",
+      "physicalSetting": "A real estate agency office where an agent is showing a customer apartment floor plans.",
+      "decision": "MATCH",
+      "bestExistingBgId": "real-estate-office",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The scene takes place at a real estate agency discussing apartment rentals and floor plans.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l22-scene-ii": {
+      "uid": "mnn-1:l22-scene-ii",
+      "physicalSetting": "An office workplace where colleagues are identifying people by what they are wearing.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "The characters work at IMC discussing colleagues in the office, making an office background appropriate.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l22-scene-iii": {
+      "uid": "mnn-1:l22-scene-iii",
+      "physicalSetting": "An office desk area where coworkers are checking the locations of catalogs and reports.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "The conversation revolves around office catalogs, copied materials, and reports on desks.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l22-scene-iv": {
+      "uid": "mnn-1:l22-scene-iv",
+      "physicalSetting": "An office or social lounge setting where coworkers congratulate each other and discuss career and life aspirations.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Coworkers celebrating a milestone and chatting about job and life goals fits a social office or lounge space.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l23-scene-i": {
+      "uid": "mnn-1:l23-scene-i",
+      "physicalSetting": "A public library counter or information desk where a visitor is asking for directions and borrowing policies.",
+      "decision": "MATCH",
+      "bestExistingBgId": "public-library-counter",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The dialogue is a direct phone call/inquiry with the Midori Library staff.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l23-scene-ii": {
+      "uid": "mnn-1:l23-scene-ii",
+      "physicalSetting": "An office breakroom or lounge where coworkers discuss gift customs for life milestones.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "The casual conversation between coworkers about gifting customs fits a relaxed office lounge setting.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l23-scene-iii": {
+      "uid": "mnn-1:l23-scene-iii",
+      "physicalSetting": "An office copier room or administrative area where employees discuss office machine troubleshooting.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Employees are discussing copy machine paper size and jams in the workplace.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l23-scene-iv": {
+      "uid": "mnn-1:l23-scene-iv",
+      "physicalSetting": "A downtown street corner where someone is asking a passerby for directions to a nearby bank or convenience store.",
+      "decision": "MATCH",
+      "bestExistingBgId": "07-downtown-street",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Asking strangers on the street for directions to nearby local shops and banks requires a street background.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l24-scene-i": {
+      "uid": "mnn-1:l24-scene-i",
+      "physicalSetting": "A residential apartment interior or living room where friends coordinate moving day logistics.",
+      "decision": "MATCH",
+      "bestExistingBgId": "yamada-living-room-day",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Planning a moving day and bento lunch fits a casual indoor residential living space.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l24-scene-ii": {
+      "uid": "mnn-1:l24-scene-ii",
+      "physicalSetting": "An office lounge or reception area where colleagues compliment each other's personal items.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Coworkers chatting casually about gifts received from family members fits a relaxed office lounge or break area.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l24-scene-iii": {
+      "uid": "mnn-1:l24-scene-iii",
+      "physicalSetting": "An office workplace where colleagues check party preparation tasks.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Coordinating party preparations like name cards and food among office workers happens in the office.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l24-scene-iv": {
+      "uid": "mnn-1:l24-scene-iv",
+      "physicalSetting": "An office lounge or breakroom where coworkers discuss their homestay experiences.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Sharing personal homestay memories and host family stories fits a casual breakroom setting.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l25-scene-i": {
+      "uid": "mnn-1:l25-scene-i",
+      "physicalSetting": "A company party venue or buffet room where colleagues are holding a farewell party.",
+      "decision": "MATCH",
+      "bestExistingBgId": "company-buffet-party",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "The scene is explicitly a farewell party for a departing colleague being transferred.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l25-scene-ii": {
+      "uid": "mnn-1:l25-scene-ii",
+      "physicalSetting": "An office or lounge area where colleagues casually invite each other to weekend jazz or golf.",
+      "decision": "MATCH",
+      "bestExistingBgId": "company-buffet-party",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Colleagues making weekend plans together fits a social buffet or office party atmosphere.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l25-scene-iii": {
+      "uid": "mnn-1:l25-scene-iii",
+      "physicalSetting": "A corporate meeting room or office desk where someone is making a phone call about incoming visitors.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Making phone calls from a meeting room to coordinate arriving clients and documents fits an office environment.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-1:l25-scene-iv": {
+      "uid": "mnn-1:l25-scene-iv",
+      "physicalSetting": "An office party or social lounge where colleagues discuss weather conditions for upcoming outdoor events.",
+      "decision": "MATCH",
+      "bestExistingBgId": "company-buffet-party",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Discussing company sports and cherry blossom viewing events fits a social gathering or party venue.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l26-scene-i": {
+      "uid": "mnn-2:l26-scene-i",
+      "physicalSetting": "An apartment building management office or genkan where a tenant asks the caretaker about trash disposal rules.",
+      "decision": "MATCH",
+      "bestExistingBgId": "apartment-hallway-genkan",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "A newly moved-in tenant talking to the apartment caretaker about garbage rules and hot water.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l26-scene-ii": {
+      "uid": "mnn-2:l26-scene-ii",
+      "physicalSetting": "An office or apartment hallway where friends discuss missing past events.",
+      "decision": "MATCH",
+      "bestExistingBgId": "apartment-hallway-genkan",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Casual conversation between acquaintances about local festivals and school events.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l26-scene-iii": {
+      "uid": "mnn-2:l26-scene-iii",
+      "physicalSetting": "A downtown shopping street where friends admire purchased items and ask for store locations.",
+      "decision": "MATCH",
+      "bestExistingBgId": "07-downtown-street",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Discussing items bought at local stores and asking for shop maps fits a downtown shopping street.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l26-scene-iv": {
+      "uid": "mnn-2:l26-scene-iv",
+      "physicalSetting": "An apartment hallway or entrance where neighbors seek advice on practical living matters.",
+      "decision": "MATCH",
+      "bestExistingBgId": "apartment-hallway-genkan",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Neighbors discussing practical inquiries like garbage days and volunteer work.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l27-scene-i": {
+      "uid": "mnn-2:l27-scene-i",
+      "physicalSetting": "A woodshop or handmade furniture workshop where a craftsman shows off his creations.",
+      "decision": "MATCH",
+      "bestExistingBgId": "61-suzuki-woodshop-room",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Suzuki and Miller are discussing handmade furniture and woodcraft in Suzuki's room.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l27-scene-ii": {
+      "uid": "mnn-2:l27-scene-ii",
+      "physicalSetting": "A community center or multi-purpose room where cooking classes and rental equipment are discussed.",
+      "decision": "MATCH",
+      "bestExistingBgId": "61-suzuki-woodshop-room",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Inquiries regarding opening a cooking class and borrowing equipment in a facility room.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l27-scene-iii": {
+      "uid": "mnn-2:l27-scene-iii",
+      "physicalSetting": "Inside a university classroom or lecture hall during a presentation.",
+      "decision": "MATCH",
+      "bestExistingBgId": "02-university-classroom",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "The scene takes place during a presentation and class lecture in a room with students and an instructor.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l27-scene-iv": {
+      "uid": "mnn-2:l27-scene-iv",
+      "physicalSetting": "Inside a woodshop or repair/craft workshop where items are made and repaired.",
+      "decision": "MATCH",
+      "bestExistingBgId": "61-suzuki-woodshop-room",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The woodshop room asset perfectly fits a workshop where items are made or handled quickly.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l28-scene-i": {
+      "uid": "mnn-2:l28-scene-i",
+      "physicalSetting": "At an office workplace where colleagues are discussing business and personal matters.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "An office environment is the natural setting for colleagues discussing business trips, work, and study.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l28-scene-ii": {
+      "uid": "mnn-2:l28-scene-ii",
+      "physicalSetting": "Inside an office breakroom or lounge during a casual workplace conversation.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The office breakroom/lounge is appropriate for colleagues chatting casually about future dreams.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l28-scene-iii": {
+      "uid": "mnn-2:l28-scene-iii",
+      "physicalSetting": "Inside a popular neighborhood cafe or coffee shop.",
+      "decision": "MATCH",
+      "bestExistingBgId": "25-neighborhood-cafe",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The dialogue explicitly discusses coffee and meals at a popular cafe.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l28-scene-iv": {
+      "uid": "mnn-2:l28-scene-iv",
+      "physicalSetting": "Inside an office breakroom or lounge while colleagues chat after work.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "An office breakroom is ideal for colleagues inviting each other out for after-work drinks.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l29-scene-i": {
+      "uid": "mnn-2:l29-scene-i",
+      "physicalSetting": "At a train station lost and found / ticket counter.",
+      "decision": "MATCH",
+      "bestExistingBgId": "30-station-ticket-gate",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The dialogue takes place at a train station counter dealing with lost items.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l29-scene-ii": {
+      "uid": "mnn-2:l29-scene-ii",
+      "physicalSetting": "Inside an office where colleagues point out an open bag.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "An office environment fits everyday polite interactions between colleagues.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l29-scene-iii": {
+      "uid": "mnn-2:l29-scene-iii",
+      "physicalSetting": "Inside an office or workplace where office supplies are used.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Borrowing an office hole punch naturally takes place in an office setting.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l29-scene-iv": {
+      "uid": "mnn-2:l29-scene-iv",
+      "physicalSetting": "On a downtown street or near a police box after losing a wallet.",
+      "decision": "MATCH",
+      "bestExistingBgId": "07-downtown-street",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Discussing lost property and heading to a police box fits a street or neighborhood outdoor setting.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l30-scene-i": {
+      "uid": "mnn-2:l30-scene-i",
+      "physicalSetting": "Inside Mr. Suzuki's house during a home visit.",
+      "decision": "MATCH",
+      "bestExistingBgId": "61-suzuki-woodshop-room",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Suzuki's room/house asset serves as the designated home setting for Suzuki.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l30-scene-ii": {
+      "uid": "mnn-2:l30-scene-ii",
+      "physicalSetting": "Inside an apartment or building hallway looking at a posted notice.",
+      "decision": "MATCH",
+      "bestExistingBgId": "apartment-hallway-genkan",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Notices and posters are typically displayed in hallways, entryways, or bulletin board areas.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l30-scene-iii": {
+      "uid": "mnn-2:l30-scene-iii",
+      "physicalSetting": "Inside an office preparing for an upcoming meeting.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The scene is set in an office discussing meeting preparations and document copying.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l30-scene-iv": {
+      "uid": "mnn-2:l30-scene-iv",
+      "physicalSetting": "Inside a kitchen or breakroom area handling plates and cups.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Taking plates and cups to the kitchen/breakroom area fits a kitchen or lounge environment.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l31-scene-i": {
+      "uid": "mnn-2:l31-scene-i",
+      "physicalSetting": "Inside an apartment living room during a casual conversation between friends/colleagues.",
+      "decision": "MATCH",
+      "bestExistingBgId": "22-john-apartment-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "An apartment interior is appropriate for personal life announcements like job transfers and family living arrangements.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l31-scene-ii": {
+      "uid": "mnn-2:l31-scene-ii",
+      "physicalSetting": "Inside an office breakroom or cafe while tired colleagues decide to rest.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "An office breakroom or lounge fits tired colleagues planning to take a break.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l31-scene-iii": {
+      "uid": "mnn-2:l31-scene-iii",
+      "physicalSetting": "Inside a student lounge or campus area preparing for a presentation.",
+      "decision": "MATCH",
+      "bestExistingBgId": "20-student-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "A student lounge is the ideal setting for students discussing presentation preparations.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l31-scene-iv": {
+      "uid": "mnn-2:l31-scene-iv",
+      "physicalSetting": "Inside an office breakroom or lounge discussing vacation plans.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Colleagues chatting about summer vacation plans fits comfortably in an office breakroom.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l32-scene-i": {
+      "uid": "mnn-2:l32-scene-i",
+      "physicalSetting": "Inside an office breakroom where a colleague checks in on an unwell coworker.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "An office breakroom is the natural spot for colleagues to notice someone isn't feeling well and talk about stress.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l32-scene-ii": {
+      "uid": "mnn-2:l32-scene-ii",
+      "physicalSetting": "Inside a hospital or clinic room discussing a minor injury.",
+      "decision": "MATCH",
+      "bestExistingBgId": "21-hospital-clinic-room",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The scene explicitly discusses medical care and burns, fitting a hospital/clinic room.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l32-scene-iii": {
+      "uid": "mnn-2:l32-scene-iii",
+      "physicalSetting": "Inside an office breakroom or student lounge discussing upcoming exams.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Casual speculation about an acquaintance passing an exam fits a relaxed lounge or breakroom setting.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l32-scene-iv": {
+      "uid": "mnn-2:l32-scene-iv",
+      "physicalSetting": "Inside an office breakroom or lounge discussing travel advice and weather in Kyoto.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Colleagues sharing travel tips about Kyoto fits an office breakroom or lounge setting.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l33-scene-i": {
+      "uid": "mnn-2:l33-scene-i",
+      "physicalSetting": "University administrative office where Mr. Watt discusses a parking ticket with a staff member.",
+      "decision": "MATCH",
+      "bestExistingBgId": "65-university-admin-office",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The scene features Mr. Watt and a university staff member in an administrative setting discussing campus/car parking issues.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l33-scene-ii": {
+      "uid": "mnn-2:l33-scene-ii",
+      "physicalSetting": "Downtown street or public area where someone asks about a sign or text.",
+      "decision": "MATCH",
+      "bestExistingBgId": "07-downtown-street",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The downtown street background fits general inquiries about signs or notices found outside.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l33-scene-iii": {
+      "uid": "mnn-2:l33-scene-iii",
+      "physicalSetting": "University administrative office where colleagues discuss a phone message.",
+      "decision": "MATCH",
+      "bestExistingBgId": "65-university-admin-office",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Fits the office workflow environment where colleagues take phone messages for one another.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l33-scene-iv": {
+      "uid": "mnn-2:l33-scene-iv",
+      "physicalSetting": "University administrative office where a colleague passes along a message about a meeting.",
+      "decision": "MATCH",
+      "bestExistingBgId": "65-university-admin-office",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Fits an office/workplace setting where employees cover for an absent colleague and take messages.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l34-scene-i": {
+      "uid": "mnn-2:l34-scene-i",
+      "physicalSetting": "Japanese tea ceremony room during a lesson.",
+      "decision": "MATCH",
+      "bestExistingBgId": "62-japanese-tea-ceremony-room",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The script explicitly takes place during a Japanese tea ceremony lesson with a teacher.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l34-scene-ii": {
+      "uid": "mnn-2:l34-scene-ii",
+      "physicalSetting": "Kitchen or dining room discussing cooking and recipes.",
+      "decision": "MATCH",
+      "bestExistingBgId": "79-watt-dining-kitchen",
+      "currentBgFits": false,
+      "idealNewLocation": "Home Kitchen or Dining Area",
+      "reason": "The current background is a tea ceremony room, but the characters are discussing making curry, making a dining/kitchen setting much more appropriate.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l34-scene-iii": {
+      "uid": "mnn-2:l34-scene-iii",
+      "physicalSetting": "Office lounge or workplace discussing business trip reports.",
+      "decision": "MATCH",
+      "bestExistingBgId": "20-student-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "A section chief and subordinate discussing work reports fits well in an office or lounge setting.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l34-scene-iv": {
+      "uid": "mnn-2:l34-scene-iv",
+      "physicalSetting": "Quiet indoor living or lounge space discussing weekend plans.",
+      "decision": "MATCH",
+      "bestExistingBgId": "yamada-living-room-day",
+      "currentBgFits": false,
+      "idealNewLocation": "Residential Living Room",
+      "reason": "The characters are relaxing at home on a day off; a cozy living room background fits better than a tea ceremony room.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l35-scene-i": {
+      "uid": "mnn-2:l35-scene-i",
+      "physicalSetting": "Travel information office where a student asks about ski trips.",
+      "decision": "MATCH",
+      "bestExistingBgId": "28-travel-info-office",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The dialogue explicitly mentions asking a travel agency for ski trip details, reservations, and brochures.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l35-scene-ii": {
+      "uid": "mnn-2:l35-scene-ii",
+      "physicalSetting": "Travel agency office or computer workstation area.",
+      "decision": "MATCH",
+      "bestExistingBgId": "28-travel-info-office",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Fits the advisory/help context of asking someone for technical or travel assistance.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l35-scene-iii": {
+      "uid": "mnn-2:l35-scene-iii",
+      "physicalSetting": "Hotel lobby or information desk asking for museum recommendations.",
+      "decision": "MATCH",
+      "bestExistingBgId": "19-hokkaido-hotel-lobby",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "A hotel lobby or info desk is an appropriate setting for asking concierge-style tourist recommendations.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l35-scene-iv": {
+      "uid": "mnn-2:l35-scene-iv",
+      "physicalSetting": "Travel or service information office asking for local business recommendations.",
+      "decision": "MATCH",
+      "bestExistingBgId": "28-travel-info-office",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "An information or inquiry desk setting matches asking for recommendations like hair salons.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l36-scene-i": {
+      "uid": "mnn-2:l36-scene-i",
+      "physicalSetting": "Television studio interview set with an announcer and guest.",
+      "decision": "MATCH",
+      "bestExistingBgId": "63-tv-studio-interview-set",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The script features a TV announcer interviewing an 80-year-old guest on a show.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l36-scene-ii": {
+      "uid": "mnn-2:l36-scene-ii",
+      "physicalSetting": "Television studio interview set discussing daily habits and gadgets.",
+      "decision": "MATCH",
+      "bestExistingBgId": "63-tv-studio-interview-set",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Maintains the conversational interview format context.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l36-scene-iii": {
+      "uid": "mnn-2:l36-scene-iii",
+      "physicalSetting": "Office breakroom or lounge where colleagues chat about progress.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "An office breakroom is a natural casual setting for colleagues to catch up on personal skill improvements like tea ceremony.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l36-scene-iv": {
+      "uid": "mnn-2:l36-scene-iv",
+      "physicalSetting": "Television studio or casual discussion set talking about diet.",
+      "decision": "MATCH",
+      "bestExistingBgId": "63-tv-studio-interview-set",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Fits the interview/talk-show conversational style about healthy habits.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l37-scene-i": {
+      "uid": "mnn-2:l37-scene-i",
+      "physicalSetting": "Kinkaku-ji temple grounds in Kyoto with a tour guide.",
+      "decision": "MATCH",
+      "bestExistingBgId": "64-kyoto-kinkakuji-golden-pavilion",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The dialogue takes place directly at Kinkaku-ji Temple with a tour guide explaining its history.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l37-scene-ii": {
+      "uid": "mnn-2:l37-scene-ii",
+      "physicalSetting": "Kyoto temple grounds or tourist sightseeing plaza.",
+      "decision": "MATCH",
+      "bestExistingBgId": "64-kyoto-kinkakuji-golden-pavilion",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Fits the sightseeing conversation context regarding birthday party invitations.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l37-scene-iii": {
+      "uid": "mnn-2:l37-scene-iii",
+      "physicalSetting": "Airport arrivals area or plaza discussing travel troubles.",
+      "decision": "MATCH",
+      "bestExistingBgId": "32-airport-arrivals",
+      "currentBgFits": false,
+      "idealNewLocation": "Airport Baggage Claim",
+      "reason": "The conversation specifically mentions baggage mix-ups at the airport, making the airport arrivals background much more fitting than an art museum plaza.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l37-scene-iv": {
+      "uid": "mnn-2:l37-scene-iv",
+      "physicalSetting": "Kyoto temple grounds discussing historical buildings.",
+      "decision": "MATCH",
+      "bestExistingBgId": "64-kyoto-kinkakuji-golden-pavilion",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Directly matches visiting a historic temple and discussing when it was built.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l38-scene-i": {
+      "uid": "mnn-2:l38-scene-i",
+      "physicalSetting": "Professor's university office with a staff member discussing circulars and tidying.",
+      "decision": "MATCH",
+      "bestExistingBgId": "65-university-admin-office",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The scene is set in Professor Watt's office with administrative paperwork and circulars.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l38-scene-ii": {
+      "uid": "mnn-2:l38-scene-ii",
+      "physicalSetting": "University professor's office or quiet study space.",
+      "decision": "MATCH",
+      "bestExistingBgId": "29-professor-office",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Fits the scholarly dialogue setting discussing reading habits and preferences.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l38-scene-iii": {
+      "uid": "mnn-2:l38-scene-iii",
+      "physicalSetting": "Office interior where coworkers are wrapping up work and talking about forgetting to lock a desk.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "An office environment is the correct physical setting for colleagues leaving work and discussing desk keys.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l38-scene-iv": {
+      "uid": "mnn-2:l38-scene-iv",
+      "physicalSetting": "University administrative office inquiring about trip participation details.",
+      "decision": "MATCH",
+      "bestExistingBgId": "65-university-admin-office",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The admin office setting matches the discussion about signing up for a group trip.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l39-scene-i": {
+      "uid": "mnn-2:l39-scene-i",
+      "physicalSetting": "Company office where an employee explains being late due to traffic accident delays.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Section Chief Nakamura and Miller are talking inside the office.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l39-scene-ii": {
+      "uid": "mnn-2:l39-scene-ii",
+      "physicalSetting": "Office or breakroom area where colleagues discuss evening plans.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "An office setting fits general conversation between colleagues about going to a movie.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l39-scene-iii": {
+      "uid": "mnn-2:l39-scene-iii",
+      "physicalSetting": "Station ticket gate area where two people discuss news about the Prime Minister.",
+      "decision": "MATCH",
+      "bestExistingBgId": "30-station-ticket-gate",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The station ticket gate background matches the current setup.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l39-scene-iv": {
+      "uid": "mnn-2:l39-scene-iv",
+      "physicalSetting": "Hotel guest room talking to the front desk about a hot water issue.",
+      "decision": "NEW_NEEDED",
+      "bestExistingBgId": "19-hokkaido-hotel-lobby",
+      "currentBgFits": false,
+      "idealNewLocation": "Hotel Guest Room",
+      "reason": "The conversation involves a hotel guest calling the front desk from room 417 about hot water.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l40-scene-i": {
+      "uid": "mnn-2:l40-scene-i",
+      "physicalSetting": "Elementary school classroom where a parent talks to a teacher about her son Hans.",
+      "decision": "MATCH",
+      "bestExistingBgId": "66-elementary-school-classroom",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The elementary school classroom background matches the teacher-parent discussion.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l40-scene-ii": {
+      "uid": "mnn-2:l40-scene-ii",
+      "physicalSetting": "Elementary school classroom or campus setting discussing a Japanese presentation project.",
+      "decision": "MATCH",
+      "bestExistingBgId": "66-elementary-school-classroom",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "A school classroom is a fitting background for discussing school presentations.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l40-scene-iii": {
+      "uid": "mnn-2:l40-scene-iii",
+      "physicalSetting": "University classroom where students discuss entering a speech contest.",
+      "decision": "MATCH",
+      "bestExistingBgId": "02-university-classroom",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The university classroom background fits the students discussing speech contest applications.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l40-scene-iv": {
+      "uid": "mnn-2:l40-scene-iv",
+      "physicalSetting": "Elementary school classroom discussing festival experiences.",
+      "decision": "MATCH",
+      "bestExistingBgId": "66-elementary-school-classroom",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Fits the educational classroom thematic pairing.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l41-scene-i": {
+      "uid": "mnn-2:l41-scene-i",
+      "physicalSetting": "Wedding reception banquet hall celebrating a marriage.",
+      "decision": "MATCH",
+      "bestExistingBgId": "67-wedding-reception-banquet",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The wedding reception banquet setting matches the speeches and celebration.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l41-scene-ii": {
+      "uid": "mnn-2:l41-scene-ii",
+      "physicalSetting": "Wedding reception banquet hall or party venue where guests chat about coming to Japan.",
+      "decision": "MATCH",
+      "bestExistingBgId": "67-wedding-reception-banquet",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Fits the banquet conversation context.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l41-scene-iii": {
+      "uid": "mnn-2:l41-scene-iii",
+      "physicalSetting": "Company buffet party or reception venue where guests discuss pets.",
+      "decision": "MATCH",
+      "bestExistingBgId": "company-buffet-party",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The company buffet party background matches the casual social chat setting.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l41-scene-iv": {
+      "uid": "mnn-2:l41-scene-iv",
+      "physicalSetting": "Apartment hallway or building entrance where a resident talks to the building manager.",
+      "decision": "MATCH",
+      "bestExistingBgId": "apartment-hallway-genkan",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "An apartment hallway/genkan is the correct location for a resident talking to the building caretaker.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l42-scene-i": {
+      "uid": "mnn-2:l42-scene-i",
+      "physicalSetting": "Office workspace where colleagues discuss bonuses and future plans.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "An office environment is the correct physical setting for colleagues talking about bonuses and savings.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l42-scene-ii": {
+      "uid": "mnn-2:l42-scene-ii",
+      "physicalSetting": "Office or university lounge discussing the purpose of coming to Japan.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "An office setting fits general discussion regarding study and career goals.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l42-scene-iii": {
+      "uid": "mnn-2:l42-scene-iii",
+      "physicalSetting": "Inside a hardware store or supermarket aisle looking for a can opener.",
+      "decision": "NEW_NEEDED",
+      "bestExistingBgId": "35-electronics-store",
+      "currentBgFits": false,
+      "idealNewLocation": "Hardware Store Interior",
+      "reason": "The dialogue takes place inside a store where a customer asks a clerk for a can opener.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l42-scene-iv": {
+      "uid": "mnn-2:l42-scene-iv",
+      "physicalSetting": "Office or urban lounge discussing the cost of living and rent in Tokyo.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "An office or public lounge setting fits general conversation about Tokyo apartment rent.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l43-scene-i": {
+      "uid": "mnn-2:l43-scene-i",
+      "physicalSetting": "Office workspace where colleagues look at photos from a sports day.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "The colleagues are looking at sports day photos inside the office.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l43-scene-ii": {
+      "uid": "mnn-2:l43-scene-ii",
+      "physicalSetting": "Office or hallway where someone points out a loose coat button.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "An office workplace setting fits coworkers noticing a loose button on a coat.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l43-scene-iii": {
+      "uid": "mnn-2:l43-scene-iii",
+      "physicalSetting": "Downtown street or cafe where a friend shares news about being proposed to.",
+      "decision": "MATCH",
+      "bestExistingBgId": "07-downtown-street",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "A downtown street background fits casual friendly conversation about a proposal.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l43-scene-iv": {
+      "uid": "mnn-2:l43-scene-iv",
+      "physicalSetting": "Apartment entrance or office lobby right before running an errand to the convenience store.",
+      "decision": "MATCH",
+      "bestExistingBgId": "apartment-hallway-genkan",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "An apartment hallway or genkan is ideal when stepping out to go to the convenience store.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l44-scene-i": {
+      "uid": "mnn-2:l44-scene-i",
+      "physicalSetting": "Inside a Japanese hair salon where a stylist and customer discuss a haircut and photo reference.",
+      "decision": "MATCH",
+      "bestExistingBgId": "69-japanese-hair-salon",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The existing hair salon background fits the dialogue scene perfectly.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l44-scene-ii": {
+      "uid": "mnn-2:l44-scene-ii",
+      "physicalSetting": "Two colleagues talking casually about drinking too much at a year-end party.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "An office breakroom or lounge is much more fitting for colleagues chatting informally than a hair salon.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l44-scene-iii": {
+      "uid": "mnn-2:l44-scene-iii",
+      "physicalSetting": "A person's home living space discussing the size and usability of a newly purchased table.",
+      "decision": "MATCH",
+      "bestExistingBgId": "22-john-apartment-day",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "An apartment living room is the natural setting for discussing furniture such as tables or bookshelves.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l44-scene-iv": {
+      "uid": "mnn-2:l44-scene-iv",
+      "physicalSetting": "A student or office worker asking a colleague/teacher for computer help at a desk.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "An office or study desk is ideal for a conversation about diagrams, lines, and computer software adjustments.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l45-scene-i": {
+      "uid": "mnn-2:l45-scene-i",
+      "physicalSetting": "At the start line area of a marathon park with event staff and participants.",
+      "decision": "MATCH",
+      "bestExistingBgId": "70-marathon-park-start-line",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The marathon park start line asset is an exact match for this pre-race safety briefing.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l45-scene-ii": {
+      "uid": "mnn-2:l45-scene-ii",
+      "physicalSetting": "An office or meeting room where camp organizers discuss schedule details and rain contingencies.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "An office setting is appropriate for discussing camp schedules and planning logistics.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l45-scene-iii": {
+      "uid": "mnn-2:l45-scene-iii",
+      "physicalSetting": "A downtown street or public walkway where two people talk about a broken umbrella.",
+      "decision": "MATCH",
+      "bestExistingBgId": "07-downtown-street",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "A downtown street or transit area fits naturally when discussing weather gear like umbrellas.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l45-scene-iv": {
+      "uid": "mnn-2:l45-scene-iv",
+      "physicalSetting": "An office lounge area where colleagues discuss surprising news about an acquaintance's marriage.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "An office breakroom is the ideal casual spot for coworkers gossiping or discussing personal news.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l46-scene-i": {
+      "uid": "mnn-2:l46-scene-i",
+      "physicalSetting": "Inside a residential apartment kitchen/living area while calling a gas service center.",
+      "decision": "MATCH",
+      "bestExistingBgId": "22-john-apartment-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "An apartment interior is the exact physical place where a malfunctioning gas stove is located.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l46-scene-ii": {
+      "uid": "mnn-2:l46-scene-ii",
+      "physicalSetting": "An office setting where a worker receives a phone call just as a meeting is about to start.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "The dialogue specifically mentions an impending meeting, making the office workspace the ideal backdrop.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l46-scene-iii": {
+      "uid": "mnn-2:l46-scene-iii",
+      "physicalSetting": "A university campus corridor or station area where students talk about the start of classes.",
+      "decision": "MATCH",
+      "bestExistingBgId": "12-campus-corridor",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "A campus corridor or student lounge fits a conversation between university students much better than a ticket gate.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l46-scene-iv": {
+      "uid": "mnn-2:l46-scene-iv",
+      "physicalSetting": "An apartment living room or office where coworkers wait and wonder if Mr. Miller will arrive.",
+      "decision": "MATCH",
+      "bestExistingBgId": "22-john-apartment-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "An apartment interior fits well for waiting on expected visitors.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l47-scene-i": {
+      "uid": "mnn-2:l47-scene-i",
+      "physicalSetting": "In the office lobby during evening exit time as colleagues chat about office romances.",
+      "decision": "MATCH",
+      "bestExistingBgId": "68-power-electric-lobby-dusk",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The power electric lobby at dusk matches the end-of-workday departure conversation.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l47-scene-ii": {
+      "uid": "mnn-2:l47-scene-ii",
+      "physicalSetting": "An office breakroom where colleagues discuss an email about a coworker's wedding.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The office breakroom lounge is an ideal fit for relaxed coworker chats over email news.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l47-scene-iii": {
+      "uid": "mnn-2:l47-scene-iii",
+      "physicalSetting": "A neighborhood cafe where patrons discuss current news items from the media.",
+      "decision": "MATCH",
+      "bestExistingBgId": "25-neighborhood-cafe",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "A neighborhood cafe is a classic setting for friends discussing the midday news over coffee.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l47-scene-iv": {
+      "uid": "mnn-2:l47-scene-iv",
+      "physicalSetting": "A downtown street or public square where people stop to watch a crowd gathered around an event.",
+      "decision": "MATCH",
+      "bestExistingBgId": "07-downtown-street",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "A downtown street or public outdoor area fits street-side crowd gatherings and karaoke contests.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l48-scene-i": {
+      "uid": "mnn-2:l48-scene-i",
+      "physicalSetting": "Inside the company office where an employee asks the section chief for paid time off.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The IMC office day background is an exact and natural fit for requesting vacation time from a manager.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l48-scene-ii": {
+      "uid": "mnn-2:l48-scene-ii",
+      "physicalSetting": "An office workspace or breakroom where coworkers discuss household chores and children.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "An office setting fits general professional coworker conversations about family life.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l48-scene-iii": {
+      "uid": "mnn-2:l48-scene-iii",
+      "physicalSetting": "An office breakroom where colleagues discuss parenting dilemmas regarding high school.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "An office breakroom provides the relaxed atmosphere needed for personal parenting discussions.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l48-scene-iv": {
+      "uid": "mnn-2:l48-scene-iv",
+      "physicalSetting": "A school faculty office or classroom where a student asks a teacher for permission to observe a class.",
+      "decision": "MATCH",
+      "bestExistingBgId": "29-professor-office",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "A professor's office or school staff room is the correct physical setting for student-teacher consultations.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l49-scene-i": {
+      "uid": "mnn-2:l49-scene-i",
+      "physicalSetting": "Inside an elementary school office/staffroom where a parent calls to report a child's absence.",
+      "decision": "MATCH",
+      "bestExistingBgId": "66-elementary-school-classroom",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The elementary school asset matches the school administration and teacher context.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l49-scene-ii": {
+      "uid": "mnn-2:l49-scene-ii",
+      "physicalSetting": "Inside the company office where colleagues discuss life milestones like leaving a job or building a house.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "An office setting is natural for colleagues catching up on career and life updates.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l49-scene-iii": {
+      "uid": "mnn-2:l49-scene-iii",
+      "physicalSetting": "In an office or study room, two people discuss borrowing chairs, reading magazines, or using computers.",
+      "decision": "MATCH",
+      "bestExistingBgId": "29-professor-office",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Professor's office is an appropriate setting for discussing shared room items and equipment.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l49-scene-iv": {
+      "uid": "mnn-2:l49-scene-iv",
+      "physicalSetting": "At a hospital clinic reception desk, staff and a visitor discuss first-visit procedures.",
+      "decision": "MATCH",
+      "bestExistingBgId": "21-hospital-clinic-room",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Hospital clinic room slug properly matches the medical setting instead of an elementary classroom.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l50-scene-i": {
+      "uid": "mnn-2:l50-scene-i",
+      "physicalSetting": "At a speech contest auditorium, the emcee and the winner are talking on stage.",
+      "decision": "MATCH",
+      "bestExistingBgId": "71-speech-contest-auditorium",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Speech contest auditorium asset perfectly fits the award ceremony dialogue context.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l50-scene-ii": {
+      "uid": "mnn-2:l50-scene-ii",
+      "physicalSetting": "In a hallway or office space, someone offers to help carry heavy luggage.",
+      "decision": "MATCH",
+      "bestExistingBgId": "71-speech-contest-auditorium",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Although currentBgFits was false, a general indoor hallway or office environment like apartment corridor or office breakroom fits better than an auditorium, but auditorium is acceptable or we can use office-breakroom-lounge.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l50-scene-iii": {
+      "uid": "mnn-2:l50-scene-iii",
+      "physicalSetting": "At a party or social venue, two acquaintances talk about sightseeing and Tokyo Skytree.",
+      "decision": "MATCH",
+      "bestExistingBgId": "company-buffet-party",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Company buffet party background fits the casual social dialogue context.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-2:l50-scene-iv": {
+      "uid": "mnn-2:l50-scene-iv",
+      "physicalSetting": "At a social gathering or office, two people discuss someone's recent house move.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Office breakroom lounge fits a casual workplace conversation much better than an auditorium.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l1-scene-i": {
+      "uid": "mnn-3:l1-scene-i",
+      "physicalSetting": "In the lobby of a civic center, a student politely asks a neighbor for permission to visit her traditional house.",
+      "decision": "MATCH",
+      "bestExistingBgId": "72-civic-hall-lobby",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Civic hall lobby asset matches the explicit setting mentioned in the script.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l1-scene-ii": {
+      "uid": "mnn-3:l1-scene-ii",
+      "physicalSetting": "In a residential neighborhood or civic hall lobby, someone asks a neighbor to see their garden.",
+      "decision": "MATCH",
+      "bestExistingBgId": "72-civic-hall-lobby",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Civic hall lobby fits as a polite inquiry dialogue setting.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l1-scene-iii": {
+      "uid": "mnn-3:l1-scene-iii",
+      "physicalSetting": "At a dentist's reception desk, a patient urgently asks for an emergency consultation.",
+      "decision": "MATCH",
+      "bestExistingBgId": "75-supermarket-service-counter",
+      "currentBgFits": false,
+      "idealNewLocation": "Dentist Clinic Reception Desk",
+      "reason": "Neighborhood cafe is incorrect for a dentist's reception desk; service counter is a closer temporary match.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l2-scene-i": {
+      "uid": "mnn-3:l2-scene-i",
+      "physicalSetting": "In an apartment building hallway at the entrance genkan, a resident asks her neighbor about a delivery slip.",
+      "decision": "MATCH",
+      "bestExistingBgId": "apartment-hallway-genkan",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Apartment hallway genkan precisely matches the explicit setting description.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l2-scene-ii": {
+      "uid": "mnn-3:l2-scene-ii",
+      "physicalSetting": "In an apartment building hallway, two residents discuss a posted electrical work notice.",
+      "decision": "MATCH",
+      "bestExistingBgId": "apartment-hallway-genkan",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Apartment hallway genkan matches the building noticeboard context.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l3-scene-i": {
+      "uid": "mnn-3:l3-scene-i",
+      "physicalSetting": "Inside a university research office, a student makes a phone call to reschedule an appointment.",
+      "decision": "MATCH",
+      "bestExistingBgId": "29-professor-office",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Professor office or lab is the correct location for Professor Mori's research lab rather than a train platform.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l3-scene-ii": {
+      "uid": "mnn-3:l3-scene-ii",
+      "physicalSetting": "Inside a home or office, someone sincerely apologizes for leaving early.",
+      "decision": "MATCH",
+      "bestExistingBgId": "yamada-living-room-day",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Yamada living room matches a home visit context much better than a professor's office.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l3-scene-iii": {
+      "uid": "mnn-3:l3-scene-iii",
+      "physicalSetting": "Inside a university research lab, a student asks permission to use a computer.",
+      "decision": "MATCH",
+      "bestExistingBgId": "29-professor-office",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "Professor office / research lab is the correct physical setting rather than a commuter train platform.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l4-scene-i": {
+      "uid": "mnn-3:l4-scene-i",
+      "physicalSetting": "At an office reception desk, an employee takes an incoming business phone call and records a message.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "IMC office day background perfectly matches the corporate office setting.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l4-scene-ii": {
+      "uid": "mnn-3:l4-scene-ii",
+      "physicalSetting": "At a workplace office during lunch break, an employee leaves a casual voicemail message.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "IMC office day matches the daytime workplace setting.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l4-scene-iii": {
+      "uid": "mnn-3:l4-scene-iii",
+      "physicalSetting": "At an office or establishment counter, staff politely ask a visitor to wait.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "IMC office day / business reception setting fits the corporate interaction.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l5-scene-i": {
+      "uid": "mnn-3:l5-scene-i",
+      "physicalSetting": "In a corporate office during lunch break, two colleagues discuss travel directions.",
+      "decision": "MATCH",
+      "bestExistingBgId": "74-brazil-air-office",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Brazil air office background correctly matches the characters and workplace setting.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l5-scene-ii": {
+      "uid": "mnn-3:l5-scene-ii",
+      "physicalSetting": "Just outside a train station exit, a commuter asks a passerby for walking directions.",
+      "decision": "MATCH",
+      "bestExistingBgId": "07-downtown-street",
+      "currentBgFits": false,
+      "idealNewLocation": "Station Exit Street",
+      "reason": "Downtown street or station plaza fits an outdoor street directions conversation much better than an office.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l5-scene-iii": {
+      "uid": "mnn-3:l5-scene-iii",
+      "physicalSetting": "On a suburban street corner, a pedestrian asks a passerby for directions to an elementary school.",
+      "decision": "MATCH",
+      "bestExistingBgId": "07-downtown-street",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Downtown street background fits an outdoor street directions dialogue.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l6-scene-i": {
+      "uid": "mnn-3:l6-scene-i",
+      "physicalSetting": "In a corporate office, an employee negotiates with his section chief about company training sponsorship.",
+      "decision": "MATCH",
+      "bestExistingBgId": "imc-office-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "IMC office day background perfectly fits the corporate meeting between employee and section chief.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l6-scene-ii": {
+      "uid": "mnn-3:l6-scene-ii",
+      "physicalSetting": "In an office breakroom or lounge, an employee discusses training expenses with a supervisor.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Office breakroom lounge perfectly matches the workplace discussion setting.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l7-scene-i": {
+      "uid": "mnn-3:l7-scene-i",
+      "physicalSetting": "A cozy neighborhood café where Akemi Watanabe invites Klara Schmidt to a kimono dressing class.",
+      "decision": "MATCH",
+      "bestExistingBgId": "25-neighborhood-cafe",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Current background accurately depicts the neighborhood café where the dialogue takes place.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l7-scene-ii": {
+      "uid": "mnn-3:l7-scene-ii",
+      "physicalSetting": "A university cafeteria where Hirota invites Thawaphon to an international exchange party.",
+      "decision": "MATCH",
+      "bestExistingBgId": "20-student-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "The dialogue occurs in a university cafeteria/student lounge rather than a neighborhood café.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l8-scene-i": {
+      "uid": "mnn-3:l8-scene-i",
+      "physicalSetting": "A supermarket service counter where Wang Xue asks for help finding her lost niece.",
+      "decision": "MATCH",
+      "bestExistingBgId": "75-supermarket-service-counter",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The setting explicitly matches the supermarket service counter.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l8-scene-ii": {
+      "uid": "mnn-3:l8-scene-ii",
+      "physicalSetting": "A supermarket service counter or lost-and-found inquiry desk where a customer describes a forgotten umbrella.",
+      "decision": "MATCH",
+      "bestExistingBgId": "75-supermarket-service-counter",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "Inquiring about a lost umbrella fits the service counter background.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l9-scene-i": {
+      "uid": "mnn-3:l9-scene-i",
+      "physicalSetting": "An electronics store sales floor where Miller shops for an electronic dictionary.",
+      "decision": "MATCH",
+      "bestExistingBgId": "35-electronics-store",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The setting explicitly takes place in an electronics retail store.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l9-scene-ii": {
+      "uid": "mnn-3:l9-scene-ii",
+      "physicalSetting": "An electronics store sales floor where a customer and clerk discuss product preferences.",
+      "decision": "MATCH",
+      "bestExistingBgId": "35-electronics-store",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The conversation is between a customer and store clerk regarding merchandise.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l10-scene-i": {
+      "uid": "mnn-3:l10-scene-i",
+      "physicalSetting": "An apartment building entrance and genkan area where the caretaker and Watt discuss an abandoned bicycle.",
+      "decision": "MATCH",
+      "bestExistingBgId": "76-apartment-stairs-entrance",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The scene explicitly takes place at the apartment stairs and entrance.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l10-scene-ii": {
+      "uid": "mnn-3:l10-scene-ii",
+      "physicalSetting": "An office breakroom where a manager and employee clear up a workplace misunderstanding.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The office lounge setting fits a workplace misunderstanding conversation.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l11-scene-i": {
+      "uid": "mnn-3:l11-scene-i",
+      "physicalSetting": "The living room of the Yamada home where Karina discusses summer travel plans.",
+      "decision": "MATCH",
+      "bestExistingBgId": "yamada-living-room-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The scene explicitly takes place in the Yamada family's living room.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l11-scene-ii": {
+      "uid": "mnn-3:l11-scene-ii",
+      "physicalSetting": "A workplace breakroom or office setting where colleagues discuss travel and party ideas.",
+      "decision": "MATCH",
+      "bestExistingBgId": "office-breakroom-lounge",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "The dialogue between colleagues discussing sleep tips and party ideas fits an office breakroom better than a living room.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l12-scene-i": {
+      "uid": "mnn-3:l12-scene-i",
+      "physicalSetting": "An apartment building hallway at night where Miller talks to the caretaker and neighbor Nomura.",
+      "decision": "MATCH",
+      "bestExistingBgId": "77-apartment-corridor-night",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The setting is explicitly the apartment corridor at night.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-3:l12-scene-ii": {
+      "uid": "mnn-3:l12-scene-ii",
+      "physicalSetting": "An apartment building hallway or office setting where residents and managers discuss rules.",
+      "decision": "MATCH",
+      "bestExistingBgId": "77-apartment-corridor-night",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The dormitory/apartment manager interactions fit the apartment hallway or building entrance context.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-4:l13-scene-i": {
+      "uid": "mnn-4:l13-scene-i",
+      "physicalSetting": "The living room of the Yamada home where friends gather to cook okonomiyaki and chat.",
+      "decision": "MATCH",
+      "bestExistingBgId": "yamada-living-room-day",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The scene takes place at Mr. and Mrs. Yamada's home during a casual gathering.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-4:l14-scene-i": {
+      "uid": "mnn-4:l14-scene-i",
+      "physicalSetting": "A local coffee shop where Ogawa and Jean discuss anime over coffee.",
+      "decision": "MATCH",
+      "bestExistingBgId": "25-neighborhood-cafe",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The dialogue takes place in a coffee shop.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-4:l15-scene-i": {
+      "uid": "mnn-4:l15-scene-i",
+      "physicalSetting": "A formal company buffet party venue where colleagues and clients network.",
+      "decision": "MATCH",
+      "bestExistingBgId": "company-buffet-party",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The scene explicitly takes place at a client business party.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-4:l16-scene-i": {
+      "uid": "mnn-4:l16-scene-i",
+      "physicalSetting": "A university classroom where Karina and Aoki talk before or after class.",
+      "decision": "MATCH",
+      "bestExistingBgId": "02-university-classroom",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The dialogue occurs inside a university classroom.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-4:l17-scene-i": {
+      "uid": "mnn-4:l17-scene-i",
+      "physicalSetting": "The Ikeda family living room where Santos visits and chats with the family.",
+      "decision": "MATCH",
+      "bestExistingBgId": "78-ikeda-living-room",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The scene explicitly takes place in the Ikeda family living room.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-4:l18-scene-i": {
+      "uid": "mnn-4:l18-scene-i",
+      "physicalSetting": "The Watt family dining kitchen where Watt and Izumi discuss tidying up.",
+      "decision": "MATCH",
+      "bestExistingBgId": "79-watt-dining-kitchen",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The scene takes place in the Watt household's dining kitchen.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-4:l19-scene-i": {
+      "uid": "mnn-4:l19-scene-i",
+      "physicalSetting": "A university club room or hall hosting a welcome party for new drama club members.",
+      "decision": "MATCH",
+      "bestExistingBgId": "80-drama-club-welcome-party",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The dialogue explicitly occurs at the university drama club welcome party.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-4:l20-scene-i": {
+      "uid": "mnn-4:l20-scene-i",
+      "physicalSetting": "A sumo stable interview room where a researcher interviews a sumo wrestler.",
+      "decision": "MATCH",
+      "bestExistingBgId": "81-sumo-stable-interview",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The scene is explicitly set inside a sumo stable.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-4:l21-scene-i": {
+      "uid": "mnn-4:l21-scene-i",
+      "physicalSetting": "A civic hall auditorium or community center presentation room where Maria gives her seminar talk.",
+      "decision": "MATCH",
+      "bestExistingBgId": "71-speech-contest-auditorium",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The setting is a public presentation auditorium/hall for community seminars.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-4:l22-scene-i": {
+      "uid": "mnn-4:l22-scene-i",
+      "physicalSetting": "A university seminar room where students discuss social issues.",
+      "decision": "MATCH",
+      "bestExistingBgId": "83-university-seminar-room",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The scene explicitly takes place in a university seminar room.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "mnn-4:l23-scene-i": {
+      "uid": "mnn-4:l23-scene-i",
+      "physicalSetting": "Karina giving a speech about nature and forest conservation at an auditorium podium.",
+      "decision": "MATCH",
+      "bestExistingBgId": "71-speech-contest-auditorium",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The slug 71-speech-contest-auditorium is an exact match for a speech contest auditorium setting.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "mnn-4:l24-scene-i": {
+      "uid": "mnn-4:l24-scene-i",
+      "physicalSetting": "An interviewer talking to international student Jean at a company job interview room.",
+      "decision": "MATCH",
+      "bestExistingBgId": "84-job-interview-room",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The slug 84-job-interview-room is an exact match for a job interview setting.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "quartet-1:l1-scene-i": {
+      "uid": "quartet-1:l1-scene-i",
+      "physicalSetting": "George Taylor meeting Ken Honda for the first time inside their university dormitory room.",
+      "decision": "MATCH",
+      "bestExistingBgId": "85-university-dorm-room",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The slug 85-university-dorm-room perfectly matches a university dorm room.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "quartet-1:l1-scene-ii": {
+      "uid": "quartet-1:l1-scene-ii",
+      "physicalSetting": "George and Meiling talking before class inside a university classroom.",
+      "decision": "MATCH",
+      "bestExistingBgId": "02-university-classroom",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The slug 02-university-classroom matches a standard university classroom setting.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "quartet-1:l2-scene-i": {
+      "uid": "quartet-1:l2-scene-i",
+      "physicalSetting": "Wang Meilin talking to Professor Nakamura at his university professor office desk.",
+      "decision": "MATCH",
+      "bestExistingBgId": "86-professor-office-desk",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The slug 86-professor-office-desk precisely represents a professor's office desk area.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "quartet-1:l2-scene-ii": {
+      "uid": "quartet-1:l2-scene-ii",
+      "physicalSetting": "Wang Meilin thanking Professor Nakamura at his university office desk after finishing her internship.",
+      "decision": "MATCH",
+      "bestExistingBgId": "86-professor-office-desk",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The slug 86-professor-office-desk precisely represents a professor's office desk area.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "quartet-1:l3-scene-i": {
+      "uid": "quartet-1:l3-scene-i",
+      "physicalSetting": "George calling an izakaya from his room to change his drinking party reservation.",
+      "decision": "MATCH",
+      "bestExistingBgId": "85-university-dorm-room",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "George is making a phone call from his room, making the dorm room background an accurate fit.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "quartet-1:l3-scene-ii": {
+      "uid": "quartet-1:l3-scene-ii",
+      "physicalSetting": "George, Eri, Meiling, and friends looking at the menu and ordering food at an izakaya interior.",
+      "decision": "MATCH",
+      "bestExistingBgId": "87-izakaya-hanabi-interior",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The slug 87-izakaya-hanabi-interior is an exact match for an izakaya restaurant setting.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "quartet-1:l4-scene-i": {
+      "uid": "quartet-1:l4-scene-i",
+      "physicalSetting": "George consulting with senior graduate student Nguyen Van Thanh in a campus lounge area.",
+      "decision": "MATCH",
+      "bestExistingBgId": "88-campus-lounge-corner",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The slug 88-campus-lounge-corner accurately fits a campus lounge corner.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "quartet-1:l4-scene-ii": {
+      "uid": "quartet-1:l4-scene-ii",
+      "physicalSetting": "Sarah and Meiling talking during their lunch break at a student lounge/cafeteria.",
+      "decision": "MATCH",
+      "bestExistingBgId": "20-student-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The slug 20-student-lounge is a fitting background for a student lounge/lunch break chat.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "quartet-1:l5-scene-i": {
+      "uid": "quartet-1:l5-scene-i",
+      "physicalSetting": "George talking to Eri during lunch break in a student lounge.",
+      "decision": "MATCH",
+      "bestExistingBgId": "20-student-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The slug 20-student-lounge is an accurate match for students chatting during lunch break.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "quartet-1:l5-scene-ii": {
+      "uid": "quartet-1:l5-scene-ii",
+      "physicalSetting": "George asking a station attendant and a passer-by for directions outside the train station.",
+      "decision": "MATCH",
+      "bestExistingBgId": "90-station-north-gate",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The slug 90-station-north-gate appropriately matches a station exit area for giving directions.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "quartet-1:l6-scene-i": {
+      "uid": "quartet-1:l6-scene-i",
+      "physicalSetting": "George and Ken talking about dorm chores inside their university dormitory room.",
+      "decision": "MATCH",
+      "bestExistingBgId": "85-university-dorm-room",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The slug 85-university-dorm-room matches a dorm room dialogue.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "quartet-1:l6-scene-ii": {
+      "uid": "quartet-1:l6-scene-ii",
+      "physicalSetting": "Nguyen Van Tan talking to the caretaker at the dormitory garbage collection site.",
+      "decision": "MATCH",
+      "bestExistingBgId": "91-dorm-garbage-collection-site",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The slug 91-dorm-garbage-collection-site is an exact match for a dorm trash disposal area.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "quartet-2:l7-scene-i": {
+      "uid": "quartet-2:l7-scene-i",
+      "physicalSetting": "Meiling and Sarah talking about personal space and physical contact in a student cafeteria/lounge.",
+      "decision": "MATCH",
+      "bestExistingBgId": "20-student-lounge",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The slug 20-student-lounge is an appropriate background for a cafeteria/lounge conversation.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "quartet-2:l7-scene-ii": {
+      "uid": "quartet-2:l7-scene-ii",
+      "physicalSetting": "Eri, George, Meiling, and Ken discussing an international exchange event in a club meeting room.",
+      "decision": "MATCH",
+      "bestExistingBgId": "92-club-meeting-room",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The slug 92-club-meeting-room is an exact match for a club meeting room.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "quartet-2:l8-scene-i": {
+      "uid": "quartet-2:l8-scene-i",
+      "physicalSetting": "George calling the ryokan to inquire about his lost wallet at the ryokan reception desk.",
+      "decision": "MATCH",
+      "bestExistingBgId": "93-ryokan-reception-desk",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The slug 93-ryokan-reception-desk is an exact match for a ryokan reception desk.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "quartet-2:l8-scene-ii": {
+      "uid": "quartet-2:l8-scene-ii",
+      "physicalSetting": "Sarah giving a presentation introducing a recommended bento box in a university classroom.",
+      "decision": "MATCH",
+      "bestExistingBgId": "02-university-classroom",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The slug 02-university-classroom matches a Japanese class presentation setting.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "quartet-2:l9-scene-i": {
+      "uid": "quartet-2:l9-scene-i",
+      "physicalSetting": "Sarah and George talking about shift coverage at their part-time workplace counter.",
+      "decision": "MATCH",
+      "bestExistingBgId": "94-part-time-workplace-counter",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The slug 94-part-time-workplace-counter is an exact match for a part-time workplace counter.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "quartet-2:l9-scene-ii": {
+      "uid": "quartet-2:l9-scene-ii",
+      "physicalSetting": "George recounting his disastrous date to Sarah at their part-time workplace counter.",
+      "decision": "MATCH",
+      "bestExistingBgId": "94-part-time-workplace-counter",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The slug 94-part-time-workplace-counter accurately represents a part-time job counter setting.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "quartet-2:l10-scene-i": {
+      "uid": "quartet-2:l10-scene-i",
+      "physicalSetting": "Nguyen Van Thanh attending a formal scholarship interview in a job interview room.",
+      "decision": "MATCH",
+      "bestExistingBgId": "84-job-interview-room",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The slug 84-job-interview-room is an exact match for an interview room.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "quartet-2:l10-scene-ii": {
+      "uid": "quartet-2:l10-scene-ii",
+      "physicalSetting": "Meiling presenting a survey about the campus cafeteria at a student council meeting.",
+      "decision": "MATCH",
+      "bestExistingBgId": "95-student-council-room",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The slug 95-student-council-room is an exact match for a student council meeting room.",
+      "modelUsed": "gemini-flash-lite-latest"
+    },
+    "quartet-2:l11-scene-i": {
+      "uid": "quartet-2:l11-scene-i",
+      "physicalSetting": "Professor Nakamura's university office where Wang Meiling comes to discuss a presentation schedule change.",
+      "decision": "MATCH",
+      "bestExistingBgId": "29-professor-office",
+      "currentBgFits": false,
+      "idealNewLocation": "",
+      "reason": "This is an office consultation with a professor, so 29-professor-office is much more fitting than a general university classroom.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "quartet-2:l11-scene-ii": {
+      "uid": "quartet-2:l11-scene-ii",
+      "physicalSetting": "University classroom where George Taylor is giving a presentation on synonymous Japanese words.",
+      "decision": "MATCH",
+      "bestExistingBgId": "02-university-classroom",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The scene takes place during a Japanese class presentation in a university classroom.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "quartet-2:l12-scene-i": {
+      "uid": "quartet-2:l12-scene-i",
+      "physicalSetting": "Professor Nakamura's office desk where George Taylor visits to say goodbye before returning home.",
+      "decision": "MATCH",
+      "bestExistingBgId": "86-professor-office-desk",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The conversation takes place inside the professor's office as George pays a farewell visit.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    },
+    "quartet-2:l12-scene-ii": {
+      "uid": "quartet-2:l12-scene-ii",
+      "physicalSetting": "University classroom where students are holding a debate on work and fulfillment.",
+      "decision": "MATCH",
+      "bestExistingBgId": "02-university-classroom",
+      "currentBgFits": true,
+      "idealNewLocation": "",
+      "reason": "The setting is a Japanese language class room hosting a student debate.",
+      "modelUsed": "gemini-3.5-flash-lite"
+    }
+  },
+  "newAssets": [
+    {
+      "newSlug": "96-department-store-merchandise-counter",
+      "titleEn": "Department Store Merchandise Counter",
+      "titleJa": "デパートの商品カウンター",
+      "sceneUids": [
+        "mnn-1:l3-scene-iv"
+      ],
+      "imagePrompt": "Clean modern Japanese anime / visual novel background art, 16:9 widescreen, rich atmospheric lighting, detailed architecture, no characters, no people, no text, no watermark. A sleek department store merchandise sales counter with glass display cases, polished wood and chrome trim, neat product displays of watches and accessories, soft interior retail track lighting, and a clean checkout register."
+    },
+    {
+      "newSlug": "97-hotel-guest-room",
+      "titleEn": "Hotel Guest Room",
+      "titleJa": "ホテルの客室",
+      "sceneUids": [
+        "mnn-2:l39-scene-iv"
+      ],
+      "imagePrompt": "Clean modern Japanese anime / visual novel background art, 16:9 widescreen, rich atmospheric lighting, detailed architecture, no characters, no people, no text, no watermark. A tidy Japanese business hotel guest room featuring a neatly made single bed, a compact wooden desk with a small TV and telephone, a bedside lamp casting warm ambient light, a clean window with sheer curtains, and subtle interior decor."
+    },
+    {
+      "newSlug": "98-hardware-store-interior",
+      "titleEn": "Hardware Store Interior",
+      "titleJa": "金物店・生活雑貨売り場の店内",
+      "sceneUids": [
+        "mnn-2:l42-scene-iii"
+      ],
+      "imagePrompt": "Clean modern Japanese anime / visual novel background art, 16:9 widescreen, rich atmospheric lighting, detailed architecture, no characters, no people, no text, no watermark. Inside a well-organized neighborhood hardware and household goods store aisle, metal shelving stocked with neatly arranged kitchen utensils, tools, and daily utility items, bright fluorescent ceiling lighting, and clean aisle floors."
+    }
+  ]
+}

@@ -99,6 +99,10 @@ describe("ReadingWorkspace", () => {
       />
     );
 
+    // Questions & answers are hidden by default until toggled open
+    expect(screen.queryByRole("button", { name: /彼にとって価値があったから/ })).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: /Show Questions & Answers/i }));
+
     // Inline MCQ parsed cleanly into clickable choice buttons
     const choiceB = screen.getByRole("button", { name: /彼にとって価値があったから/ });
     fireEvent.click(choiceB);
@@ -113,6 +117,10 @@ describe("ReadingWorkspace", () => {
     fireEvent.click(chinaChip);
     const textareas = screen.getAllByPlaceholderText(/Write your Japanese answer/i) as HTMLTextAreaElement[];
     expect(textareas[1].value).toContain("中国");
+
+    // Collapsing Q&A hides the questions panel again
+    fireEvent.click(screen.getByRole("button", { name: /Hide Q&A/i }));
+    expect(screen.queryByRole("button", { name: /彼にとって価値があったから/ })).toBeNull();
   });
 
   it("switches to vertical writing direction and formats SNS thread correctly", () => {

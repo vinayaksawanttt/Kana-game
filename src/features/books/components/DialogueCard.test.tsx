@@ -260,4 +260,79 @@ describe("DialogueCard component", () => {
     fireEvent.click(revealBtns[0]);
     expect(screen.getByText("Good morning.")).not.toBeNull();
   });
+
+  it("displays centered Narrator card with faceless SVG avatar, DeepL translation, Narrator ON/OFF toggle, and blurred backdrop during intro", () => {
+    const onToggleNarrator = vi.fn();
+    const { rerender } = render(
+      <DialogueCard
+        scene={{
+          ...mockScene,
+          introJa: "大学のキャンパスで、メアリーさんとたけしさんが挨拶しています。",
+          introEn: "Mary and Takeshi are greeting each other on the university campus.",
+          introAudioSrc: "/audio/books/dialogues/genki-1/l1-scene-i-intro.opus",
+        }}
+        lesson={mockLesson}
+        level="N5"
+        showEnglish={true}
+        tapLookupEnabled={false}
+        isPlayingScene={true}
+        playingLineIndex={-1}
+        narratorEnabled={true}
+        onToggleNarrator={onToggleNarrator}
+        dictMaps={null}
+        kuromojiLineMap={{}}
+        onStartRoleplay={vi.fn()}
+      />
+    );
+
+    // Centered narrator card with Japanese, English translation, and faceless narrator SVG
+    expect(screen.getByTestId("narrator-intro-overlay")).not.toBeNull();
+    expect(screen.getByAltText("Narrator").getAttribute("src")).toBe(
+      "/images/characters/narrator/neutral.svg"
+    );
+    expect(screen.getByText(/メアリーさんとたけしさんが挨拶しています/)).not.toBeNull();
+    expect(
+      screen.getByText(/Mary and Takeshi are greeting each other on the university campus\./)
+    ).not.toBeNull();
+    expect(screen.getByText(/Stop \(Intro\)/i)).not.toBeNull();
+
+    // Removed legacy labels
+    expect(screen.queryByText(/ナレーター導入/)).toBeNull();
+    expect(screen.queryByText(/Narrator → Bell Chime/i)).toBeNull();
+
+    // Background dialogues layer is blurred while narrator speaks
+    expect(screen.getByTestId("dialogue-lines-layer").className).toContain("blur-md");
+
+    // Narrator ON/OFF toggle is present & defaults ON
+    const toggleBtn = screen.getByRole("switch", { name: /Turn narrator off/i });
+    expect(toggleBtn.getAttribute("aria-checked")).toBe("true");
+    fireEvent.click(toggleBtn);
+    expect(onToggleNarrator).toHaveBeenCalledTimes(1);
+
+    // Once line 0 begins, overlay disappears and blur turns off
+    rerender(
+      <DialogueCard
+        scene={{
+          ...mockScene,
+          introJa: "大学のキャンパスで、メアリーさんとたけしさんが挨拶しています。",
+          introEn: "Mary and Takeshi are greeting each other on the university campus.",
+          introAudioSrc: "/audio/books/dialogues/genki-1/l1-scene-i-intro.opus",
+        }}
+        lesson={mockLesson}
+        level="N5"
+        showEnglish={true}
+        tapLookupEnabled={false}
+        isPlayingScene={true}
+        playingLineIndex={0}
+        narratorEnabled={true}
+        onToggleNarrator={onToggleNarrator}
+        dictMaps={null}
+        kuromojiLineMap={{}}
+        onStartRoleplay={vi.fn()}
+      />
+    );
+
+    expect(screen.queryByTestId("narrator-intro-overlay")).toBeNull();
+    expect(screen.getByTestId("dialogue-lines-layer").className).not.toContain("blur-md");
+  });
 });

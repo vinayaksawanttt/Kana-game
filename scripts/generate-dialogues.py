@@ -56,9 +56,9 @@ KENPATH_BASE_URL = "https://api.kenpathlabs.com"
 GEMINI_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/models"
 
 GEMINI_TTS_MODELS = [
-    "gemini-3.8-flash-lite-tts",
     "gemini-3.8-flash-tts",
     "gemini-3.1-flash-tts-preview",
+    "gemini-3.8-flash-lite-tts",
 ]
 
 GEMINI_DIRECTOR_MODELS = [
@@ -1075,7 +1075,7 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
             "allowed_engines": ["aivis"],
             "gemini_voice": "Aoede",
             "kenpath_voice": KENPATH_VOICES["mio"],
-            "aivis_key": "honoka",
+            "aivis_key": "mai",
             "aivis_style": "normal",
             "voicevox_id": 8,  # 春日部つむぎ
             "base_speed": 1.0,
@@ -1183,11 +1183,11 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
     if "イー" in norm_ja or "ジンジュ" in norm_ja or norm_en in ("lee", "ii", "lee jin-ju", "jin-ju", "lee jin-joo"):
         return {
             "character": "Lee Jin-ju",
-            "primary": "aivis",
-            "allowed_engines": ["aivis"],
+            "primary": "voicevox",
+            "allowed_engines": ["voicevox"],
             "gemini_voice": "Erinome",
             "kenpath_voice": KENPATH_VOICES["aoi"],
-            "aivis_key": "wakana",
+            "aivis_key": "morioki",
             "aivis_style": "normal",
             "voicevox_id": 14,  # 冥鳴ひまり
             "base_speed": 1.0,
@@ -1282,22 +1282,35 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
             "extra_filter": "volume=5dB" if is_suzuki else None,
         }
 
-    # 22. TV Host (司会者) / Reporter (レポーター)
+    # 22. TV Host (司会者 - Male avatar in suit) / Reporter (レポーター - Female)
     if any(w in norm_ja or w in norm_en for w in ["司会", "host", "レポーター", "reporter"]):
         is_reporter = "レポーター" in norm_ja or "reporter" in norm_en
-        eng = "voicevox" if is_reporter else "gemini"
+        if is_reporter:
+            return {
+                "character": speaker_en or "Reporter",
+                "primary": "voicevox",
+                "allowed_engines": ["voicevox"],
+                "gemini_voice": "Laomedeia",
+                "kenpath_voice": KENPATH_VOICES["mio"],
+                "aivis_key": "f1",
+                "aivis_style": "cheerful",
+                "voicevox_id": 30,
+                "base_speed": 1.02,
+                "base_pitch": 0.0,
+                "base_intonation": 1.12,
+            }
         return {
-            "character": speaker_en or ("Reporter" if is_reporter else "Host"),
-            "primary": eng,
-            "allowed_engines": [eng],
-            "gemini_voice": "Laomedeia",
-            "kenpath_voice": KENPATH_VOICES["mio"],
-            "aivis_key": "f1",
-            "aivis_style": "cheerful",
-            "voicevox_id": 30,
-            "base_speed": 1.02,
+            "character": speaker_en or "Host",
+            "primary": "aivis",
+            "allowed_engines": ["aivis"],
+            "gemini_voice": "Sadaltager",
+            "kenpath_voice": KENPATH_VOICES["kenta"],
+            "aivis_key": "shinjou",
+            "aivis_style": "normal",
+            "voicevox_id": 11,
+            "base_speed": 1.01,
             "base_pitch": 0.0,
-            "base_intonation": 1.12,
+            "base_intonation": 1.10,
         }
 
     # 23. Elderly Male
@@ -1382,7 +1395,26 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
             "base_intonation": 1.06,
         }
 
-    # 26. Store Attendant / Clerk / Bank Clerk / Post Office Clerk / Waiter / Cashier / Staff
+    # 26. Male Postal Clerk (郵便局員 - Male avatar in postal uniform)
+    if any(
+        w in norm_en or w in norm_ja
+        for w in ["郵便局員", "ゆうびんきょくいん", "郵便局の人", "post office clerk", "postal clerk"]
+    ):
+        return {
+            "character": speaker_en or "Post Office Clerk",
+            "primary": "aivis",
+            "allowed_engines": ["aivis"],
+            "gemini_voice": "Orus",
+            "kenpath_voice": KENPATH_VOICES["kenta"],
+            "aivis_key": "aida",
+            "aivis_style": "normal",
+            "voicevox_id": 13,
+            "base_speed": 0.99,
+            "base_pitch": 0.0,
+            "base_intonation": 1.05,
+        }
+
+    # 26b. Female Store Attendant / Clerk / Bank Clerk / Waiter / Cashier / Staff
     if any(
         w in norm_en or w in norm_ja
         for w in [
@@ -1392,7 +1424,6 @@ def map_character_profile(speaker_en, speaker_ja, book_id=""):
             "みせのひと",
             "係員",
             "銀行員",
-            "郵便局員",
             "attendant",
             "waiter",
             "cashier",
@@ -1579,19 +1610,19 @@ def annotate_lesson_emotions(book_id, lesson_num, lesson_tasks, gemini_keys, cac
     with { style, phrasedJa, speedScale, intonationScale, tempoDynamicsScale }.
     """
     global director_key_idx
-    missing_tasks = [t for t in lesson_tasks if f"{t['sceneId']}-{t['lineIndex']}" not in cache]
+    missing_tasks = [t for t in lesson_tasks if f"{book_id}:{t['sceneId']}-{t['lineIndex']}" not in cache]
     if not missing_tasks:
         return cache
 
     if not gemini_keys:
         for t in missing_tasks:
-            key_id = f"{t['sceneId']}-{t['lineIndex']}"
+            key_id = f"{book_id}:{t['sceneId']}-{t['lineIndex']}"
             cache[key_id] = heuristic_emotion_annotation(t["ja"], t.get("en", ""))
         return cache
 
     lines_payload = []
     for t in lesson_tasks:
-        key_id = f"{t['sceneId']}-{t['lineIndex']}"
+        key_id = f"{book_id}:{t['sceneId']}-{t['lineIndex']}"
         lines_payload.append({
             "id": key_id,
             "speaker": t["speaker"],
@@ -1636,7 +1667,7 @@ def annotate_lesson_emotions(book_id, lesson_num, lesson_tasks, gemini_keys, cac
             raw_json = data["candidates"][0]["content"]["parts"][0]["text"]
             parsed = json.loads(raw_json)
             if isinstance(parsed, list):
-                task_ja_map = {f"{t['sceneId']}-{t['lineIndex']}": clean_spoken_text(t["ja"]) for t in lesson_tasks}
+                task_ja_map = {f"{book_id}:{t['sceneId']}-{t['lineIndex']}": clean_spoken_text(t["ja"]) for t in lesson_tasks}
                 for item in parsed:
                     lid = item.get("id")
                     if lid:
@@ -1655,7 +1686,7 @@ def annotate_lesson_emotions(book_id, lesson_num, lesson_tasks, gemini_keys, cac
 
     # Fallback to heuristics if all director calls fail
     for t in missing_tasks:
-        key_id = f"{t['sceneId']}-{t['lineIndex']}"
+        key_id = f"{book_id}:{t['sceneId']}-{t['lineIndex']}"
         cache[key_id] = heuristic_emotion_annotation(t["ja"], t.get("en", ""))
     return cache
 
@@ -2028,9 +2059,8 @@ def synthesize_with_voicevox(spoken_ja, profile, emotion_meta, out_opus_path):
 
 def synthesize_hybrid_line(task, profile, emotion_meta, gemini_keys, kenpath_key, aivis_up, voicevox_up):
     raw_cleaned = clean_spoken_text(task["ja"])
-    phrased = clean_spoken_text(emotion_meta.get("phrasedJa") or raw_cleaned)
-    # Guard against director hallucinating different length text
-    spoken_ja = phrased if (phrased and abs(len(phrased) - len(raw_cleaned)) <= 6) else raw_cleaned
+    # Never substitute cached/director-rewritten text for textbook Japanese lines
+    spoken_ja = raw_cleaned
 
     out_abs = task["outAbs"]
 
@@ -2041,11 +2071,11 @@ def synthesize_hybrid_line(task, profile, emotion_meta, gemini_keys, kenpath_key
             [
                 "ffmpeg", "-y", "-loglevel", "error",
                 "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono",
-                "-t", "0.5", "-c:a", "libopus", "-b:a", "48k", out_abs,
+                "-t", "0.8", "-c:a", "libopus", "-b:a", "48k", out_abs,
             ],
             check=True,
         )
-        return True, "Silence(0.5s)"
+        return True, "Silence(0.8s)"
 
     # Strictly respect character's locked allowed_engines list
     engine_order = profile.get("allowed_engines")
@@ -2073,10 +2103,6 @@ def synthesize_hybrid_line(task, profile, emotion_meta, gemini_keys, kenpath_key
                 return True, label
         elif eng == "voicevox" and voicevox_up:
             ok, label = synthesize_with_voicevox(raw_cleaned, profile, emotion_meta, out_abs)
-            if ok:
-                return True, label
-        elif eng == "kenpath":
-            ok, label = synthesize_with_kenpath(spoken_ja, profile["kenpath_voice"], out_abs, kenpath_key)
             if ok:
                 return True, label
         elif eng == "edge":
@@ -2109,10 +2135,14 @@ def main():
     only_mnn2 = "--mnn2" in sys.argv
     only_mnn3 = "--mnn3" in sys.argv
     only_mnn4 = "--mnn4" in sys.argv
+    only_genki1 = "--genki1" in sys.argv
+    only_genki2 = "--genki2" in sys.argv
     force = "--force" in sys.argv
     lesson_filter = None
     engine_filter = None
     speaker_filter = None
+    scene_filter = None
+    line_filter = None
     for arg in sys.argv[1:]:
         if arg.startswith("--lesson="):
             lesson_filter = int(arg.split("=", 1)[1])
@@ -2120,6 +2150,10 @@ def main():
             engine_filter = [e.strip().lower() for e in arg.split("=", 1)[1].split(",") if e.strip()]
         elif arg.startswith("--speakers="):
             speaker_filter = [s.strip().lower() for s in arg.split("=", 1)[1].split(",") if s.strip()]
+        elif arg.startswith("--scenes="):
+            scene_filter = [s.strip().lower() for s in arg.split("=", 1)[1].split(",") if s.strip()]
+        elif arg.startswith("--lines="):
+            line_filter = set(s.strip().lower() for s in arg.split("=", 1)[1].split(",") if s.strip())
 
     books = [
         {"id": "mnn-1", "file": "public/data/v1/books/mnn-1.json"},
@@ -2137,6 +2171,10 @@ def main():
         books = [b for b in books if b["id"] == "mnn-3"]
     elif only_mnn4:
         books = [b for b in books if b["id"] == "mnn-4"]
+    elif only_genki1:
+        books = [b for b in books if b["id"] == "genki-1"]
+    elif only_genki2:
+        books = [b for b in books if b["id"] == "genki-2"]
 
     tasks_by_lesson = {}
     total_queued = 0
@@ -2154,8 +2192,13 @@ def main():
 
             for scene in lesson.get("dialogues", []) or []:
                 s_id = scene["id"]
+                if scene_filter and s_id.lower() not in scene_filter:
+                    continue
                 setting = scene.get("setting", "")
                 for idx, line in enumerate(scene.get("lines", [])):
+                    line_key = f"{b['id']}:{s_id}-{idx}".lower()
+                    if line_filter and line_key not in line_filter and f"{s_id}-{idx}".lower() not in line_filter:
+                        continue
                     out_rel = f"/audio/books/dialogues/{b['id']}/{s_id}-{idx}.opus"
                     out_abs = os.path.join(os.getcwd(), f"public{out_rel}")
                     if not force and os.path.exists(out_abs) and os.path.getsize(out_abs) > 500:
@@ -2223,7 +2266,7 @@ def main():
         def process_one_task(task):
             if interrupted:
                 return task, None, None, False, "INTERRUPTED"
-            key_id = f"{task['sceneId']}-{task['lineIndex']}"
+            key_id = f"{task['bookId']}:{task['sceneId']}-{task['lineIndex']}"
             emotion_meta = emotion_cache.get(key_id) or heuristic_emotion_annotation(task["ja"], task["en"])
             profile = map_character_profile(task["speaker"], task["speakerJa"], task["bookId"])
             ok, engine_label = synthesize_hybrid_line(

@@ -23,10 +23,14 @@ export const viewport: Viewport = {
 const themeScript = `
   try {
     const saved = localStorage.getItem("kana-theme");
-    const theme = saved === "light" || saved === "dark"
-      ? saved
-      : (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    const theme = saved === "light" || saved === "dark" ? saved : "light";
     document.documentElement.dataset.theme = theme;
+    const savedPalette = localStorage.getItem("kana-palette");
+    const palette =
+      savedPalette === "sakura" || savedPalette === "matcha" || savedPalette === "manga"
+        ? savedPalette
+        : "manga";
+    document.documentElement.dataset.palette = palette;
   } catch {}
 `;
 

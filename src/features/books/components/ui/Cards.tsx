@@ -9,7 +9,9 @@ import {
   BookOpen,
   Check,
   CheckCircle2,
+  ChevronDown,
   ChevronRight,
+  ChevronUp,
   ExternalLink,
   Eye,
   EyeOff,
@@ -2279,6 +2281,7 @@ export function ExerciseCard({
   onCheckSectionAnswers,
   className,
 }: ExerciseCardProps) {
+  const [isCollapsed, setIsCollapsed] = useState(true);
   const [showTable, setShowTable] = useState(true);
   const [showTranscript, setShowTranscript] = useState(false);
 
@@ -2297,25 +2300,49 @@ export function ExerciseCard({
       className={cn("overflow-hidden border border-[var(--tb-border)] shadow-xs", className)}
     >
       {/* Section Header */}
-      <div className="border-b border-[var(--tb-border)] bg-[var(--surface-overlay)]/50 px-5 sm:px-6 py-4">
+      <div
+        className={cn(
+          "bg-[var(--surface-overlay)]/50 px-5 sm:px-6 py-4",
+          !isCollapsed && "border-b border-[var(--tb-border)]"
+        )}
+      >
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="flex flex-wrap items-center gap-2.5">
-            <span className="rounded-xl bg-[var(--tb-primary)] px-3 py-1 text-xs font-black text-white shadow-2xs">
-              Part {section.part}
-              {section.section ? ` · Sec ${section.section}` : ""}
-            </span>
-            <h4 className="font-japanese text-sm font-bold text-[var(--tb-text-primary)] sm:text-base">
-              {section.title}
-            </h4>
-            {section.grammarIndex && (
-              <span className="rounded-lg bg-[var(--tb-accent-soft)] px-2 py-0.5 text-[11px] font-bold text-[var(--primary-fg)] border border-[var(--tb-primary)]/20">
-                Grammar {section.grammarIndex}
+          <button
+            type="button"
+            onClick={() => setIsCollapsed((prev) => !prev)}
+            aria-expanded={!isCollapsed}
+            title={isCollapsed ? "Click to expand exercise" : "Click to collapse exercise"}
+            className="tb-focus-ring flex-1 min-w-[200px] text-left rounded-lg cursor-pointer group"
+          >
+            <div className="flex flex-wrap items-center gap-2.5">
+              <span className="rounded-xl bg-[var(--tb-primary)] px-3 py-1 text-xs font-black text-white shadow-2xs">
+                Part {section.part}
+                {section.section ? ` · Sec ${section.section}` : ""}
               </span>
+              <h4 className="font-japanese text-sm font-bold text-[var(--tb-text-primary)] sm:text-base group-hover:text-[var(--primary-fg)] transition-colors">
+                {section.title}
+              </h4>
+              {section.grammarIndex && (
+                <span className="rounded-lg bg-[var(--tb-accent-soft)] px-2 py-0.5 text-[11px] font-bold text-[var(--primary-fg)] border border-[var(--tb-primary)]/20">
+                  Grammar {section.grammarIndex}
+                </span>
+              )}
+              <span className="rounded-lg bg-[var(--tb-surface)] border border-[var(--tb-border)] px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[var(--tb-text-secondary)]">
+                {formatPracticeTypeLabel(section.type)}
+              </span>
+              {isCollapsed && (
+                <span className="rounded-lg bg-[var(--tb-surface)] border border-[var(--tb-border)] px-2 py-0.5 text-[10px] font-bold text-[var(--tb-text-secondary)]">
+                  {section.items.length} {section.items.length === 1 ? "item" : "items"}
+                </span>
+              )}
+            </div>
+
+            {section.subTitle && (
+              <p className="mt-2 text-xs font-medium text-[var(--tb-text-secondary)]">
+                {section.subTitle}
+              </p>
             )}
-            <span className="rounded-lg bg-[var(--tb-surface)] border border-[var(--tb-border)] px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-[var(--tb-text-secondary)]">
-              {formatPracticeTypeLabel(section.type)}
-            </span>
-          </div>
+          </button>
 
           <div className="flex flex-wrap items-center gap-2">
             {section.audioTrack && (
@@ -2330,7 +2357,7 @@ export function ExerciseCard({
               </span>
             )}
 
-            {section.referenceTable && (
+            {!isCollapsed && section.referenceTable && (
               <button
                 type="button"
                 onClick={() => setShowTable((prev) => !prev)}
@@ -2340,7 +2367,7 @@ export function ExerciseCard({
               </button>
             )}
 
-            {onCheckSectionAnswers && (
+            {!isCollapsed && onCheckSectionAnswers && (
               <button
                 type="button"
                 onClick={() => onCheckSectionAnswers(section)}
@@ -2349,18 +2376,23 @@ export function ExerciseCard({
                 <span>Check Section</span>
               </button>
             )}
+
+            <button
+              type="button"
+              onClick={() => setIsCollapsed((prev) => !prev)}
+              aria-expanded={!isCollapsed}
+              aria-label={isCollapsed ? `Expand Part ${section.part}` : `Collapse Part ${section.part}`}
+              title={isCollapsed ? "Expand exercise" : "Collapse exercise"}
+              className="tb-focus-ring inline-flex h-7 w-7 items-center justify-center rounded-xl border border-[var(--tb-border)] bg-[var(--tb-surface)] text-[var(--tb-text-secondary)] hover:text-[var(--tb-text-primary)] transition-colors cursor-pointer"
+            >
+              {isCollapsed ? <ChevronDown size={15} /> : <ChevronUp size={15} />}
+            </button>
           </div>
         </div>
-
-        {section.subTitle && (
-          <p className="mt-2 text-xs font-medium text-[var(--tb-text-secondary)]">
-            {section.subTitle}
-          </p>
-        )}
       </div>
 
       {/* Reference Table */}
-      {section.referenceTable && showTable && (
+      {!isCollapsed && section.referenceTable && showTable && (
         <div className="overflow-x-auto border-b border-[var(--tb-border)] bg-[var(--surface-overlay)]/25 p-4 sm:p-5">
           <div className="rounded-2xl border border-[var(--tb-border)] overflow-hidden bg-[var(--tb-surface)] shadow-2xs">
             <table className="w-full text-left text-xs">
@@ -2399,7 +2431,7 @@ export function ExerciseCard({
       )}
 
       {/* Passage / Listening Transcript Card (N1 Paragraph Cloze, Reading, Listening) */}
-      {section.passage && (
+      {!isCollapsed && section.passage && (
         <div className="border-b border-[var(--tb-border)] bg-[var(--surface-overlay)]/20 px-5 sm:px-6 py-4 space-y-2.5">
           {section.type === "listening" ? (
             <div className="flex flex-wrap items-center justify-between gap-2">
@@ -2440,6 +2472,7 @@ export function ExerciseCard({
       )}
 
       {/* Items List */}
+      {!isCollapsed && (
       <div className="divide-y divide-[var(--tb-border)]/60 p-4 sm:p-6 space-y-4">
         {section.items.map((item, idx) => {
           const isRevealed = showAllAnswers || Boolean(revealedAnswers[item.id]);
@@ -2630,6 +2663,7 @@ export function ExerciseCard({
           );
         })}
       </div>
+      )}
     </ContentCard>
   );
 }

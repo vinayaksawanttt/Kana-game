@@ -2497,7 +2497,10 @@
               "audioSrc": "/audio/books/dialogues/quartet-1/l1-scene-i-15.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "第1課、会話1。寮でジョージさんと本田さんが初めて会って話しています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-1/l1-scene-i-intro.opus",
+          "introEn": "Lesson 1, Conversation 1. George and Honda are meeting and talking for the first time at the dorm."
         },
         {
           "id": "l1-scene-ii",
@@ -2656,7 +2659,10 @@
               "audioSrc": "/audio/books/dialogues/quartet-1/l1-scene-ii-18.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "第1課、会話2。授業の前に、ジョージさんとメイリンさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-1/l1-scene-ii-intro.opus",
+          "introEn": "Lesson 1, Conversation 2. Before class, George and Meilin are talking."
         }
       ],
       "practice": [
@@ -5580,7 +5586,10 @@
               "audioSrc": "/audio/books/dialogues/quartet-1/l2-scene-i-12.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "第2課、会話1。授業の後、メイリンさんが中村先生に話しかけています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-1/l2-scene-i-intro.opus",
+          "introEn": "Lesson 2, Conversation 1. After class, Meilin is talking to Mr. Nakamura."
         },
         {
           "id": "l2-scene-ii",
@@ -5675,7 +5684,10 @@
               "audioSrc": "/audio/books/dialogues/quartet-1/l2-scene-ii-10.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "第2課、会話2。日本語の授業の後、メイリンさんが中村先生に話しかけています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-1/l2-scene-ii-intro.opus",
+          "introEn": "Lesson 2, Conversation 2. After the Japanese class, Meilin is talking to Mr. Nakamura."
         }
       ],
       "practice": [
@@ -8701,7 +8713,10 @@
               "audioSrc": "/audio/books/dialogues/quartet-1/l3-scene-i-14.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "第3課、会話1。ジョージさんが飲み会の予約を変更するため、お店に電話をしています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-1/l3-scene-i-intro.opus",
+          "introEn": "Lesson 3, Conversation 1. George is calling the restaurant to change the reservation for a drinking party."
         },
         {
           "id": "l3-scene-ii",
@@ -8884,7 +8899,10 @@
               "audioSrc": "/audio/books/dialogues/quartet-1/l3-scene-ii-21.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "第3課、会話2。居酒屋で、ジョージさんたちがメニューを見ながら店員と話しています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-1/l3-scene-ii-intro.opus",
+          "introEn": "Lesson 3, Conversation 2. At an izakaya, George and his friends are looking at the menu and talking to the server."
         }
       ],
       "practice": [
@@ -11864,7 +11882,10 @@
               "audioSrc": "/audio/books/dialogues/quartet-1/l4-scene-i-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "第4課、会話1。ジョージさんが先輩のグエンさんに悩みを相談しています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-1/l4-scene-i-intro.opus",
+          "introEn": "Lesson 4, Conversation 1. George is confiding in his senior, Mr. Nguyen, about a problem."
         },
         {
           "id": "l4-scene-ii",
@@ -11999,7 +12020,10 @@
               "audioSrc": "/audio/books/dialogues/quartet-1/l4-scene-ii-15.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "第4課、会話2。昼休みに、サラさんとメイリンさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-1/l4-scene-ii-intro.opus",
+          "introEn": "Lesson 4, Conversation 2. Sara and Meilin are talking during their lunch break."
         }
       ],
       "practice": [
@@ -14858,7 +14882,10 @@
               "audioSrc": "/audio/books/dialogues/quartet-1/l5-scene-i-14.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "第5課、会話1。昼休みに、ジョージさんが絵理さんに話しかけています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-1/l5-scene-i-intro.opus",
+          "introEn": "Lesson 5, Conversation 1. During lunch break, George is talking to Eri."
         },
         {
           "id": "l5-scene-ii",
@@ -15009,7 +15036,10 @@
               "audioSrc": "/audio/books/dialogues/quartet-1/l5-scene-ii-17.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "第5課、会話2。ジョージさんが駅で駅員に行き先を尋ねています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-1/l5-scene-ii-intro.opus",
+          "introEn": "Lesson 5, Conversation 2. George is asking a station attendant where he should go."
         }
       ],
       "practice": [
@@ -18115,7 +18145,10 @@
               "audioSrc": "/audio/books/dialogues/quartet-1/l6-scene-i-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "第6課、会話1。寮で、ジョージさんが本田さんに話しかけています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-1/l6-scene-i-intro.opus",
+          "introEn": "Lesson 6, Conversation 1. In the dormitory, George is talking to Honda."
         },
         {
           "id": "l6-scene-ii",
@@ -18234,7 +18267,10 @@
               "audioSrc": "/audio/books/dialogues/quartet-1/l6-scene-ii-13.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "第6課、会話2。グエンさんが寮のゴミ捨て場で管理人と話しています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-1/l6-scene-ii-intro.opus",
+          "introEn": "Lesson 6, Conversation 2. Ms. Nguyen is talking to the manager at the dormitory’s trash collection area."
         }
       ],
       "practice": [

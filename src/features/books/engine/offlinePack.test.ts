@@ -25,8 +25,8 @@ describe("collectTextbookOfflineAssetUrls", () => {
     expect(urls.some((u) => u.startsWith("/images/characters/") && u.endsWith("/neutral.webp"))).toBe(true);
     expect(urls.some((u) => u.startsWith("/images/characters/") && u.endsWith("/talking.webp"))).toBe(true);
 
-    // Dialogue audio clips across Genki 1-2, MNN 1-4 & QUARTET I-II (2756 total)
+    // Dialogue audio clips (lines + narrator intros) across Genki 1-2, MNN 1-4 & QUARTET I-II (3080 total)
     const audioUrls = urls.filter((u) => u.startsWith("/audio/books/dialogues/"));
-    expect(audioUrls.length).toBe(2756);
+    expect(audioUrls.length).toBe(3080);
   });
 });

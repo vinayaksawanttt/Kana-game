@@ -909,7 +909,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l26-scene-i-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "アパートの管理人室で、ミラーさんと管理人がごみの出し方について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l26-scene-i-intro.opus",
+          "introEn": "In the apartment building’s management office, Mr. Miller and the building manager are talking about how to take out the trash."
         },
         {
           "id": "l26-scene-ii",
@@ -988,7 +991,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l26-scene-ii-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "イベントに行けなかった理由について、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l26-scene-ii-intro.opus",
+          "introEn": "A and B are talking about why they couldn’t attend the event."
         },
         {
           "id": "l26-scene-iii",
@@ -1043,7 +1049,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l26-scene-iii-5.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "買った物について、AさんとBさんが店名や場所を尋ね合っています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l26-scene-iii-intro.opus",
+          "introEn": "Mr. A and Mr. B are asking each other about the store names and locations of the items they bought."
         },
         {
           "id": "l26-scene-iv",
@@ -1106,7 +1115,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l26-scene-iv-6.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "困ったことの相談とアドバイスについて、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l26-scene-iv-intro.opus",
+          "introEn": "Ms. A and Ms. B are talking about seeking advice and discussing a problem."
         }
       ],
       "practice": [
@@ -2905,7 +2917,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l27-scene-i-10.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "新しい部屋で、ミラーさんと鈴木さんが海の見える景色について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l27-scene-i-intro.opus",
+          "introEn": "In their new room, Mr. Mirror and Mr. Suzuki are talking about the view of the ocean."
         },
         {
           "id": "l27-scene-ii",
@@ -2943,7 +2958,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l27-scene-ii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "部屋の利用方法について、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l27-scene-ii-intro.opus",
+          "introEn": "A and B are talking about how to use the room."
         },
         {
           "id": "l27-scene-iii",
@@ -2981,7 +2999,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l27-scene-iii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "発表の場で、AさんとBさんが聞こえ方について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l27-scene-iii-intro.opus",
+          "introEn": "During a presentation, Person A and Person B are discussing how things sound."
         },
         {
           "id": "l27-scene-iv",
@@ -3027,7 +3048,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l27-scene-iv-4.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "依頼と対応について、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l27-scene-iv-intro.opus",
+          "introEn": "Mr. A and Mr. B are discussing requests and how to handle them."
         }
       ],
       "practice": [
@@ -4542,7 +4566,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l28-scene-i-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "職場で、小川さんとミラーさんがお願い事について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l28-scene-i-intro.opus",
+          "introEn": "At work, Ms. Ogawa and Ms. Miller are discussing a request."
         },
         {
           "id": "l28-scene-ii",
@@ -4588,7 +4615,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l28-scene-ii-4.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "将来の夢について、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l28-scene-ii-intro.opus",
+          "introEn": "A and B are talking about their dreams for the future."
         },
         {
           "id": "l28-scene-iii",
@@ -4618,7 +4648,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l28-scene-iii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "賑やかな場所で、AさんとBがお店の魅力について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l28-scene-iii-intro.opus",
+          "introEn": "In a bustling place, A and B are talking about what makes the store appealing."
         },
         {
           "id": "l28-scene-iv",
@@ -4656,7 +4689,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l28-scene-iv-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "誘いの断り方について、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l28-scene-iv-intro.opus",
+          "introEn": "A and B are talking about how to decline an invitation."
         }
       ],
       "practice": [
@@ -6195,7 +6231,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l29-scene-i-13.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "駅の窓口で、イーさんと駅員が忘れ物について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l29-scene-i-intro.opus",
+          "introEn": "At the station ticket counter, Mr. E and a station attendant are talking about a lost item."
         },
         {
           "id": "l29-scene-ii",
@@ -6233,7 +6272,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l29-scene-ii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "オフィスで、AさんとBさんが状況について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l29-scene-ii-intro.opus",
+          "introEn": "In the office, Mr. A and Mr. B are discussing the situation."
         },
         {
           "id": "l29-scene-iii",
@@ -6263,7 +6305,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l29-scene-iii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "オフィスで、AさんとBさんが壊れた道具について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l29-scene-iii-intro.opus",
+          "introEn": "In the office, Mr. A and Mr. B are talking about a broken tool."
         },
         {
           "id": "l29-scene-iv",
@@ -6301,7 +6346,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l29-scene-iv-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "トラブルについて、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l29-scene-iv-intro.opus",
+          "introEn": "A and B are talking about a problem."
         }
       ],
       "practice": [
@@ -7584,7 +7632,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l30-scene-i-10.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "鈴木さんの家で、ミラーさんと鈴木さんが防災について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l30-scene-i-intro.opus",
+          "introEn": "At Mr. Suzuki’s house, Mr. Miller and Mr. Suzuki are talking about disaster preparedness."
         },
         {
           "id": "l30-scene-ii",
@@ -7614,7 +7665,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l30-scene-ii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "ポスターについて、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l30-scene-ii-intro.opus",
+          "introEn": "A and B are talking about a poster."
         },
         {
           "id": "l30-scene-iii",
@@ -7644,7 +7698,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l30-scene-iii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "ミーティングの準備について、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l30-scene-iii-intro.opus",
+          "introEn": "A and B are talking about preparations for the meeting."
         },
         {
           "id": "l30-scene-iv",
@@ -7690,7 +7747,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l30-scene-iv-4.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "事前準備の協力について、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l30-scene-iv-intro.opus",
+          "introEn": "A and B are discussing how to cooperate with the preparatory work."
         }
       ],
       "practice": [
@@ -9488,7 +9548,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l31-scene-i-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "小川さんとミラーさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l31-scene-i-intro.opus",
+          "introEn": "Mr. Ogawa and Mr. Miller are talking."
         },
         {
           "id": "l31-scene-ii",
@@ -9526,7 +9589,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l31-scene-ii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが疲れた様子で話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l31-scene-ii-intro.opus",
+          "introEn": "Mr. A and Mr. B are talking and look tired."
         },
         {
           "id": "l31-scene-iii",
@@ -9556,7 +9622,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l31-scene-iii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが発表の準備について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l31-scene-iii-intro.opus",
+          "introEn": "Person A and Person B are talking about preparations for their presentation."
         },
         {
           "id": "l31-scene-iv",
@@ -9594,7 +9663,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l31-scene-iv-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが夏休みの予定について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l31-scene-iv-intro.opus",
+          "introEn": "A and B are talking about their summer vacation plans."
         }
       ],
       "practice": [
@@ -11267,7 +11339,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l32-scene-i-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "小川さんとシュミットさんが体調について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l32-scene-i-intro.opus",
+          "introEn": "Mr. Ogawa and Mr. Schmidt are talking about how they’re feeling."
         },
         {
           "id": "l32-scene-ii",
@@ -11305,7 +11380,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l32-scene-ii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんがけがをしたことについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l32-scene-ii-intro.opus",
+          "introEn": "A and B are talking about the fact that they were injured."
         },
         {
           "id": "l32-scene-iii",
@@ -11327,7 +11405,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l32-scene-iii-1.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが入学試験の合格について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l32-scene-iii-intro.opus",
+          "introEn": "Person A and Person B are talking about passing the entrance exam."
         },
         {
           "id": "l32-scene-iv",
@@ -11373,7 +11454,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l32-scene-iv-4.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが京都の紅葉について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l32-scene-iv-intro.opus",
+          "introEn": "Person A and Person B are talking about the autumn foliage in Kyoto."
         }
       ],
       "practice": [
@@ -12992,7 +13076,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l33-scene-i-7.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "ワットさんと大学の職員が漢字の意味について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l33-scene-i-intro.opus",
+          "introEn": "Mr. Watt and a university staff member are discussing the meanings of kanji."
         },
         {
           "id": "l33-scene-ii",
@@ -13030,7 +13117,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l33-scene-ii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが書きものの読み方と意味について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l33-scene-ii-intro.opus",
+          "introEn": "A and B are talking about how to read a written text and what it means."
         },
         {
           "id": "l33-scene-iii",
@@ -13068,7 +13158,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l33-scene-iii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが小川さんの伝言について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l33-scene-iii-intro.opus",
+          "introEn": "Mr. A and Mr. B are talking about the message from Mr. Ogawa."
         },
         {
           "id": "l33-scene-iv",
@@ -13106,7 +13199,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l33-scene-iv-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが鈴木さんの居場所について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l33-scene-iv-intro.opus",
+          "introEn": "Mr. A and Mr. B are talking about where Mr. Suzuki is."
         }
       ],
       "practice": [
@@ -14509,7 +14605,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l34-scene-i-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "クララさんと渡辺さんが茶道について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l34-scene-i-intro.opus",
+          "introEn": "Clara and Watanabe are talking about the tea ceremony."
         },
         {
           "id": "l34-scene-ii",
@@ -14547,7 +14646,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l34-scene-ii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんがカレーの作り方について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l34-scene-ii-intro.opus",
+          "introEn": "Person A and Person B are talking about how to make curry."
         },
         {
           "id": "l34-scene-iii",
@@ -14577,7 +14679,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l34-scene-iii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBが出張のレポートについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l34-scene-iii-intro.opus",
+          "introEn": "A and B are talking about their business trip reports."
         },
         {
           "id": "l34-scene-iv",
@@ -14615,7 +14720,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l34-scene-iv-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBがあしたの休みの過ごし方について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l34-scene-iv-intro.opus",
+          "introEn": "A and B are talking about how they plan to spend their day off tomorrow."
         }
       ],
       "practice": [
@@ -16174,7 +16282,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l35-scene-i-10.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "タワポンさんと鈴木さんがスキーに行く場所について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l35-scene-i-intro.opus",
+          "introEn": "Tawapon and Suzuki are talking about where to go skiing."
         },
         {
           "id": "l35-scene-ii",
@@ -16204,7 +16315,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l35-scene-ii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんがパソコンの入力方法について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l35-scene-ii-intro.opus",
+          "introEn": "Person A and Person B are talking about how to type on a computer."
         },
         {
           "id": "l35-scene-iii",
@@ -16234,7 +16348,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l35-scene-iii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが日本のマンガを調べる場所について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l35-scene-iii-intro.opus",
+          "introEn": "A and B are talking about where to look for Japanese manga."
         },
         {
           "id": "l35-scene-iv",
@@ -16272,7 +16389,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l35-scene-iv-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが美容院のおすすめについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l35-scene-iv-intro.opus",
+          "introEn": "A and B are talking about recommendations for hair salons."
         }
       ],
       "practice": [
@@ -18226,7 +18346,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l36-scene-i-10.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "アナウンサーと小川よねさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l36-scene-i-intro.opus",
+          "introEn": "The announcer and Ms. Yone Ogawa are talking."
         },
         {
           "id": "l36-scene-ii",
@@ -18256,7 +18379,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l36-scene-ii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが電子辞書について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l36-scene-ii-intro.opus",
+          "introEn": "Person A and Person B are talking about electronic dictionaries."
         },
         {
           "id": "l36-scene-iii",
@@ -18278,7 +18404,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l36-scene-iii-1.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんがお茶の稽古について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l36-scene-iii-intro.opus",
+          "introEn": "Person A and Person B are talking about tea ceremony practice."
         },
         {
           "id": "l36-scene-iv",
@@ -18308,7 +18437,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l36-scene-iv-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが食生活について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l36-scene-iv-intro.opus",
+          "introEn": "Person A and Person B are talking about their eating habits."
         }
       ],
       "practice": [
@@ -19770,7 +19902,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l37-scene-i-6.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "ガイドとカリナさんが金閣寺について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l37-scene-i-intro.opus",
+          "introEn": "The guide and Karina are talking about Kinkaku-ji."
         },
         {
           "id": "l37-scene-ii",
@@ -19800,7 +19935,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l37-scene-ii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんがパーティーについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l37-scene-ii-intro.opus",
+          "introEn": "Person A and Person B are talking about a party."
         },
         {
           "id": "l37-scene-iii",
@@ -19846,7 +19984,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l37-scene-iii-4.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが旅行の感想について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l37-scene-iii-intro.opus",
+          "introEn": "Person A and Person B are talking about their impressions of the trip."
         },
         {
           "id": "l37-scene-iv",
@@ -19876,7 +20017,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l37-scene-iv-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんがお寺の歴史について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l37-scene-iv-intro.opus",
+          "introEn": "Mr. A and Mr. B are talking about the history of the temple."
         }
       ],
       "practice": [
@@ -21433,7 +21577,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l38-scene-i-10.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "大学職員とワット先生が話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l38-scene-i-intro.opus",
+          "introEn": "A university staff member and Professor Watt are talking."
         },
         {
           "id": "l38-scene-ii",
@@ -21463,7 +21610,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l38-scene-ii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが電車の過ごし方について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l38-scene-ii-intro.opus",
+          "introEn": "Person A and Person B are talking about how to spend time on the train."
         },
         {
           "id": "l38-scene-iii",
@@ -21501,7 +21651,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l38-scene-iii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが困ったことについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l38-scene-iii-intro.opus",
+          "introEn": "Person A and Person B are talking about a problem they’re having."
         },
         {
           "id": "l38-scene-iv",
@@ -21547,7 +21700,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l38-scene-iv-4.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが旅行の計画について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l38-scene-iv-intro.opus",
+          "introEn": "Person A and Person B are talking about their travel plans."
         }
       ],
       "practice": [
@@ -23182,7 +23338,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l39-scene-i-7.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "ミラーさんと中村課長が会社で話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l39-scene-i-intro.opus",
+          "introEn": "Mr. Miller and Section Chief Nakamura are talking at the office."
         },
         {
           "id": "l39-scene-ii",
@@ -23220,7 +23379,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l39-scene-ii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが今晩の予定について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l39-scene-ii-intro.opus",
+          "introEn": "Person A and Person B are talking about their plans for tonight."
         },
         {
           "id": "l39-scene-iii",
@@ -23258,7 +23420,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l39-scene-iii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんがニュースについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l39-scene-iii-intro.opus",
+          "introEn": "Person A and Person B are talking about the news."
         },
         {
           "id": "l39-scene-iv",
@@ -23296,7 +23461,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l39-scene-iv-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "ホテルで、お客さんとフロント係が話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l39-scene-iv-intro.opus",
+          "introEn": "A guest and a front desk clerk are talking at a hotel."
         }
       ],
       "practice": [
@@ -24810,7 +24978,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l40-scene-i-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "クララさんと伊藤先生が学校で話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l40-scene-i-intro.opus",
+          "introEn": "Clara and Mr. Ito are talking at school."
         },
         {
           "id": "l40-scene-ii",
@@ -24848,7 +25019,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l40-scene-ii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが日本語の発表会について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l40-scene-ii-intro.opus",
+          "introEn": "Person A and Person B are talking about a Japanese presentation."
         },
         {
           "id": "l40-scene-iii",
@@ -24886,7 +25060,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l40-scene-iii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんがスピーチコンテストについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l40-scene-iii-intro.opus",
+          "introEn": "Person A and Person B are talking about a speech contest."
         },
         {
           "id": "l40-scene-iv",
@@ -24924,7 +25101,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l40-scene-iv-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが仙台の祭りについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l40-scene-iv-intro.opus",
+          "introEn": "Person A and Person B are talking about the festival in Sendai."
         }
       ],
       "practice": [
@@ -26936,7 +27116,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l41-scene-i-5.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "結婚パーティーの会場で、学長や司会者たちがワットさんといずみさんの結婚を祝って話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l41-scene-i-intro.opus",
+          "introEn": "At the wedding reception venue, the university president and the emcees are speaking to celebrate the marriage of Mr. Watt and Ms. Izumi."
         },
         {
           "id": "l41-scene-ii",
@@ -26998,7 +27181,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l41-scene-ii-6.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "日本へ来たときの経験について、ボランティアの親切さなどを話題に話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l41-scene-ii-intro.opus",
+          "introEn": "They are talking about their experiences when they came to Japan, discussing topics such as the kindness of the volunteers."
         },
         {
           "id": "l41-scene-iii",
@@ -27044,7 +27230,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l41-scene-iii-4.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "飼っているペットの猫について、毎日の世話が大変だということなどを話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l41-scene-iii-intro.opus",
+          "introEn": "She is talking about her pet cat, mentioning how difficult it is to take care of it every day."
         },
         {
           "id": "l41-scene-iv",
@@ -27098,7 +27287,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l41-scene-iv-5.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "マンションの管理人さんと住民が、日常の出来事について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l41-scene-iv-intro.opus",
+          "introEn": "The building manager and a resident are talking about everyday events."
         }
       ],
       "practice": [
@@ -28728,7 +28920,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l42-scene-i-10.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "オフィスで、ボーナスの使い道や会社の予定について鈴木さんと林さんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l42-scene-i-intro.opus",
+          "introEn": "In the office, Mr. Suzuki and Mr. Hayashi are talking about how to spend their bonuses and the company’s plans."
         },
         {
           "id": "l42-scene-ii",
@@ -28758,7 +28953,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l42-scene-ii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "日本へ来た目的や、勉強のために来たことについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l42-scene-ii-intro.opus",
+          "introEn": "They are talking about their reasons for coming to Japan and the fact that they came to study."
         },
         {
           "id": "l42-scene-iii",
@@ -28788,7 +28986,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l42-scene-iii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "店の中で、缶詰を開けるのに使う物について店員と尋ねる人が話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l42-scene-iii-intro.opus",
+          "introEn": "Inside the store, a customer is talking to a clerk about what to use to open a can."
         },
         {
           "id": "l42-scene-iv",
@@ -28834,7 +29035,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l42-scene-iv-4.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "東京での生活について、面白さや家賃の高さなどについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l42-scene-iv-intro.opus",
+          "introEn": "They are talking about life in Tokyo, including its appeal and the high cost of rent."
         }
       ],
       "practice": [
@@ -30065,7 +30269,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l43-scene-i-7.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "職場で、運動会の写真を見せながら息子さんの様子について林さんとシュミットさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l43-scene-i-intro.opus",
+          "introEn": "At work, Mr. Hayashi and Mr. Schmidt are talking about Mr. Hayashi’s son while looking at photos from the sports day."
         },
         {
           "id": "l43-scene-ii",
@@ -30103,7 +30310,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l43-scene-ii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "天気や空模様について、これからどうなりそうか話題にして話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l43-scene-ii-intro.opus",
+          "introEn": "They are talking about what the weather and sky conditions might be like from now on."
         },
         {
           "id": "l43-scene-iii",
@@ -30133,7 +30343,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l43-scene-iii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "きのう結婚を申し込まれたという嬉しい知らせについて、嬉しそうな様子で話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l43-scene-iii-intro.opus",
+          "introEn": "She is talking, looking very happy, about the wonderful news that she was proposed to yesterday."
         },
         {
           "id": "l43-scene-iv",
@@ -30163,7 +30376,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l43-scene-iv-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "コンビニへ行く用事について、お弁当を買ってきてもらうようにお願いして話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l43-scene-iv-intro.opus",
+          "introEn": "I’m talking about a errand I need to run to the convenience store and asking someone to pick up a bento for me."
         }
       ],
       "practice": [
@@ -31411,7 +31627,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l44-scene-i-9.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "美容院で、美容師とイーさんが髪型やカットの注文について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l44-scene-i-intro.opus",
+          "introEn": "At the hair salon, the stylist and Ms. Yi are discussing her hairstyle and haircut preferences."
         },
         {
           "id": "l44-scene-ii",
@@ -31457,7 +31676,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l44-scene-ii-4.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "忘年会でお酒を飲みすぎたことや、その体の調子について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l44-scene-ii-intro.opus",
+          "introEn": "They are talking about how they drank too much at the year-end party and how they’re feeling now."
         },
         {
           "id": "l44-scene-iii",
@@ -31503,7 +31725,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l44-scene-iii-4.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "新しく買ったテーブルの大きさや、使いやすさについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l44-scene-iii-intro.opus",
+          "introEn": "They are talking about the size and usability of the table they just bought."
         },
         {
           "id": "l44-scene-iv",
@@ -31565,7 +31790,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l44-scene-iv-6.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "困ったことや分からないことについて、ちょっと教えてもらうようにお願いして話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l44-scene-iv-intro.opus",
+          "introEn": "I’m talking to them, asking for a little help with things I’m having trouble with or don’t understand."
         }
       ],
       "practice": [
@@ -33173,7 +33401,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l45-scene-i-10.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "マラソン大会の前に、係員が参加者たちに注意や体調管理について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l45-scene-i-intro.opus",
+          "introEn": "Before the marathon, staff members are talking to the participants about safety precautions and how to manage their physical condition."
         },
         {
           "id": "l45-scene-ii",
@@ -33211,7 +33442,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l45-scene-ii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "キャンプの予定について、雨が降った場合の対応について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l45-scene-ii-intro.opus",
+          "introEn": "They are discussing the camp plans and what to do if it rains."
         },
         {
           "id": "l45-scene-iii",
@@ -33241,7 +33475,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l45-scene-iii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "買ったばかりの傘がすぐ壊れてしまったことについて、残念がって話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l45-scene-iii-intro.opus",
+          "introEn": "They are expressing regret that the umbrella they just bought broke right away."
         },
         {
           "id": "l45-scene-iv",
@@ -33271,7 +33508,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l45-scene-iv-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "知り合いの結婚のニュースを聞いて、驚きながらその様子について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l45-scene-iv-intro.opus",
+          "introEn": "Upon hearing the news of an acquaintance’s marriage, they are talking about the situation with surprise."
         }
       ],
       "practice": [
@@ -35116,7 +35356,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l46-scene-i-9.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "ガスサービスセンターで、係員とタワポンさんがガスレンジの故障について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l46-scene-i-intro.opus",
+          "introEn": "At the gas service center, a staff member and Mr. Tawapon are discussing a malfunction with the gas stove."
         },
         {
           "id": "l46-scene-ii",
@@ -35146,7 +35389,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l46-scene-ii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "電話で、Aさんと木村さんが現在の状況について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l46-scene-ii-intro.opus",
+          "introEn": "On the phone, Mr. A and Mr. Kimura are discussing the current situation."
         },
         {
           "id": "l46-scene-iii",
@@ -35184,7 +35430,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l46-scene-iii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "大学生活について、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l46-scene-iii-intro.opus",
+          "introEn": "A and B are talking about college life."
         },
         {
           "id": "l46-scene-iv",
@@ -35214,7 +35463,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l46-scene-iv-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "ミラーさんが来るかどうかについて、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l46-scene-iv-intro.opus",
+          "introEn": "Mr. and Ms. A and B are discussing whether Mr. Miller will come."
         }
       ],
       "practice": [
@@ -36859,7 +37111,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l47-scene-i-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "会社帰りに、渡辺さんと高橋さんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l47-scene-i-intro.opus",
+          "introEn": "On their way home from work, Mr. Watanabe and Mr. Takahashi are talking."
         },
         {
           "id": "l47-scene-ii",
@@ -36897,7 +37152,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l47-scene-ii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "木村さんとワットさんの結婚について、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l47-scene-ii-intro.opus",
+          "introEn": "Mr. A and Mr. B are talking about Mr. Kimura and Ms. Watt’s marriage."
         },
         {
           "id": "l47-scene-iii",
@@ -36935,7 +37193,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l47-scene-iii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "オーストラリアの山火事のニュースについて、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l47-scene-iii-intro.opus",
+          "introEn": "Mr. A and Mr. B are talking about the news regarding the wildfires in Australia."
         },
         {
           "id": "l47-scene-iv",
@@ -36973,7 +37234,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l47-scene-iv-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "街の人だかりを見て、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l47-scene-iv-intro.opus",
+          "introEn": "Seeing the crowd on the street, A and B are talking."
         }
       ],
       "practice": [
@@ -38111,7 +38375,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l48-scene-i-10.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "会社で、ミラーさんと中村課長が有給休暇について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l48-scene-i-intro.opus",
+          "introEn": "At the office, Mr. Miller and Section Chief Nakamura are discussing paid time off."
         },
         {
           "id": "l48-scene-ii",
@@ -38141,7 +38408,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l48-scene-ii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "子どもの教育について、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l48-scene-ii-intro.opus",
+          "introEn": "Ms. A and Ms. B are talking about children’s education."
         },
         {
           "id": "l48-scene-iii",
@@ -38171,7 +38441,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l48-scene-iii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "子どもが学校をやめたいと言った時の対応について、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l48-scene-iii-intro.opus",
+          "introEn": "Ms. A and Ms. B are discussing how to respond when a child says they want to quit school."
         },
         {
           "id": "l48-scene-iv",
@@ -38209,7 +38482,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l48-scene-iv-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "学校で、生徒と先生がお願い事について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l48-scene-iv-intro.opus",
+          "introEn": "At school, a student and a teacher are talking about a request."
         }
       ],
       "practice": [
@@ -39568,7 +39844,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l49-scene-i-9.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "小学校の事務室で、先生とクララさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l49-scene-i-intro.opus",
+          "introEn": "In the elementary school office, the teacher and Clara are talking."
         },
         {
           "id": "l49-scene-ii",
@@ -39638,7 +39917,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l49-scene-ii-7.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "退職された方について、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l49-scene-ii-intro.opus",
+          "introEn": "Mr. A and Mr. B are talking about someone who has retired."
         },
         {
           "id": "l49-scene-iii",
@@ -39684,7 +39966,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l49-scene-iii-4.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "椅子を使うかどうかについて、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l49-scene-iii-intro.opus",
+          "introEn": "A and B are discussing whether or not to use a chair."
         },
         {
           "id": "l49-scene-iv",
@@ -39730,7 +40015,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l49-scene-iv-4.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "病院で、初診の手続きについてAさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l49-scene-iv-intro.opus",
+          "introEn": "At the hospital, Ms. A and Ms. B are discussing the procedures for a first visit."
         }
       ],
       "practice": [
@@ -41323,7 +41611,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l50-scene-i-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "スピーチコンテストの会場で、司会者とミラーさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l50-scene-i-intro.opus",
+          "introEn": "At the speech contest venue, the emcee and Mr. Miller are talking."
         },
         {
           "id": "l50-scene-ii",
@@ -41345,7 +41636,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l50-scene-ii-1.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "荷物を持つことについて、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l50-scene-ii-intro.opus",
+          "introEn": "A and B are talking about carrying luggage."
         },
         {
           "id": "l50-scene-iii",
@@ -41375,7 +41669,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l50-scene-iii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "東京スカイツリーに行ったことがあるかについて、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l50-scene-iii-intro.opus",
+          "introEn": "A and B are talking about whether they have ever been to Tokyo Skytree."
         },
         {
           "id": "l50-scene-iv",
@@ -41413,7 +41710,10 @@
               "audioSrc": "/audio/books/dialogues/mnn-2/l50-scene-iv-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "ワット先生の引っ越しについて、AさんとBさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-2/l50-scene-iv-intro.opus",
+          "introEn": "Ms. A and Ms. B are talking about Mr. Watt’s move."
         }
       ],
       "practice": [

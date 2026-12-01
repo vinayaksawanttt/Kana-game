@@ -101,17 +101,21 @@ export function getVoiceForSpeaker(speaker: string, speakerJa: string): string {
     return GEMINI_VOICES.FENRIR;
   }
 
-  // 6. Young female students / friends
+  // 6. Young female students / friends — keep Yui distinct from Mary
+  if (
+    norm.includes("yui") ||
+    normJa.includes("ゆい")
+  ) {
+    return GEMINI_VOICES.LEDA;
+  }
   if (
     norm.includes("mary") ||
     norm.includes("sue") ||
     norm.includes("michiko") ||
-    norm.includes("yui") ||
     /\bmana\b/.test(norm) ||
     normJa.includes("メアリー") ||
     normJa.includes("スー") ||
     normJa.includes("みちこ") ||
-    normJa.includes("ゆい") ||
     normJa.includes("マナ") ||
     normJa.includes("まな")
   ) {
@@ -145,9 +149,8 @@ export function cleanSpokenText(raw: string): string {
     .trim();
 }
 
-const MODELS = ["gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts"];
+const MODELS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview"];
 let keyIndex = 0;
-let modelIndex = 0;
 
 async function synthesizeGeminiAudio(
   text: string,
@@ -158,7 +161,7 @@ async function synthesizeGeminiAudio(
 
   fs.mkdirSync(path.dirname(outOpusPath), { recursive: true });
 
-  // Handle empty or pure punctuation / speechless line (e.g. Takeshi's "……。")
+  // Handle empty or pure punctuation / speechless line (e.g. Takeshi/Robert's "……。")
   if (!cleaned || cleaned.replace(/[…・。、\s]/g, "").length === 0) {
     execFileSync(
       "ffmpeg",
@@ -166,7 +169,7 @@ async function synthesizeGeminiAudio(
         "-y",
         "-f", "lavfi",
         "-i", "anullsrc=r=24000:cl=mono",
-        "-t", "0.5",
+        "-t", "0.8",
         "-c:a", "libopus",
         "-b:a", "32k",
         "-vbr", "on",
@@ -183,11 +186,11 @@ async function synthesizeGeminiAudio(
   for (let round = 0; round < maxRounds; round++) {
     let anyBucketAvailable = false;
 
-    // Try rotating across key & model pairs
-    for (let k = 0; k < geminiApiKeys.length; k++) {
-      for (let m = 0; m < MODELS.length; m++) {
+    // Try models in priority order so lines stay on a consistent voice model; rotate API keys
+    for (let m = 0; m < MODELS.length; m++) {
+      const model = MODELS[m];
+      for (let k = 0; k < geminiApiKeys.length; k++) {
         const key = geminiApiKeys[(keyIndex + k) % geminiApiKeys.length];
-        const model = MODELS[(modelIndex + m) % MODELS.length];
 
         try {
           const body = {
@@ -290,9 +293,8 @@ async function synthesizeGeminiAudio(
             throw new Error(`Failed to generate valid opus: ${outOpusPath}`);
           }
 
-          // Advance indices for round-robin load distribution
+          // Advance key index for round-robin load distribution (keep model consistent)
           keyIndex = (keyIndex + k + 1) % geminiApiKeys.length;
-          modelIndex = (modelIndex + m + 1) % MODELS.length;
           return fs.statSync(outOpusPath).size;
         } catch (err: unknown) {
           lastError = err instanceof Error ? err : new Error(String(err));
@@ -460,12 +462,17 @@ async function main() {
   }
 
   const completedKeys = loadProgress();
+  const onlyArg = process.argv.find((a) => a.startsWith("--only="))?.slice(7);
+  const onlyFilters = onlyArg
+    ? new Set(onlyArg.split(",").map((s) => s.trim().toLowerCase()).filter(Boolean))
+    : null;
 
   console.log("======================================================");
   console.log(" Google Gemini TTS — Textbook Dialogue Synthesizer");
   console.log(` Total dialogue lines:        ${tasks.length}`);
   console.log(` Already Gemini-synthesized:   ${completedKeys.size}`);
   console.log(` Remaining to synthesize:     ${tasks.length - completedKeys.size}`);
+  if (onlyFilters) console.log(` Active --only filter:        ${Array.from(onlyFilters).join(", ")}`);
   console.log("======================================================\n");
 
   let totalBytes = 0;
@@ -473,7 +480,18 @@ async function main() {
   for (let i = 0; i < tasks.length; i++) {
     const task = tasks[i];
 
-    if (completedKeys.has(task.taskKey) && fs.existsSync(task.outAbsPath) && fs.statSync(task.outAbsPath).size > 100) {
+    const matchesOnly =
+      !onlyFilters ||
+      onlyFilters.has(task.taskKey.toLowerCase()) ||
+      onlyFilters.has(`${task.bookId}:${task.sceneId}`.toLowerCase()) ||
+      onlyFilters.has(task.sceneId.toLowerCase());
+
+    if (!matchesOnly) {
+      if (fs.existsSync(task.outAbsPath)) totalBytes += fs.statSync(task.outAbsPath).size;
+      continue;
+    }
+
+    if (!onlyFilters && completedKeys.has(task.taskKey) && fs.existsSync(task.outAbsPath) && fs.statSync(task.outAbsPath).size > 100) {
       totalBytes += fs.statSync(task.outAbsPath).size;
       process.stdout.write(
         `[${i + 1}/${tasks.length}] (cached) ${task.bookId} L${task.lessonNumber} ${task.speaker}: "${task.ja.slice(0, 18)}..."\n`
@@ -503,6 +521,11 @@ async function main() {
   console.log(`  Lines generated: ${tasks.length}`);
   console.log(`  Total size:      ${(totalBytes / (1024 * 1024)).toFixed(2)} MB`);
   console.log("------------------------------------------------------\n");
+
+  if (onlyFilters) {
+    console.log("Filtered --only run complete. Skipping full JSON/manifest rewrite.");
+    return;
+  }
 
   // 1. Update book JSON files with audioSrc and hasAudio
   for (const b of books) {

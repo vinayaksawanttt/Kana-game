@@ -27,6 +27,22 @@ function main() {
     for (const lesson of book.lessons || []) {
       for (const scene of lesson.dialogues || []) {
         const sceneNum = (scene.sceneNumber || "i").toLowerCase();
+
+        // Index optional scene-setting narrator + bell intro clip (`<sceneId>-intro.opus`)
+        const relIntro =
+          scene.introAudioSrc ||
+          `/audio/books/dialogues/${bookId}/${scene.id}-intro.opus`;
+        const absIntro = path.join(process.cwd(), "public", relIntro.replace(/^\/+/, ""));
+        if (fs.existsSync(absIntro)) {
+          bookFiles++;
+          totalFiles++;
+          map[relIntro] = relIntro;
+          map[`${bookId}:${scene.id}:intro`] = relIntro;
+          if (scene.introJa && !map[scene.introJa]) {
+            map[scene.introJa] = relIntro;
+          }
+        }
+
         for (let idx = 0; idx < (scene.lines || []).length; idx++) {
           const line = scene.lines[idx];
           const relAudio =

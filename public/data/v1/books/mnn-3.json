@@ -871,7 +871,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l1-scene-i-18.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "市民会館のロビーで、タワポンさんと佐野さんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l1-scene-i-intro.opus",
+          "introEn": "Tawapon and Sano are talking in the lobby of the Civic Center.",
+          "hasAudio": true
         },
         {
           "id": "l1-scene-ii",
@@ -910,7 +914,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l1-scene-ii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが、隣家の庭を見学させてもらうためにお願いをしています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l1-scene-ii-intro.opus",
+          "introEn": "Mr. A and Mr. B are asking permission to take a look at their neighbor’s yard.",
+          "hasAudio": true
         },
         {
           "id": "l1-scene-iii",
@@ -949,7 +957,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l1-scene-iii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "歯医者の受付で、Aさんが診察をお願いしています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l1-scene-iii-intro.opus",
+          "introEn": "At the dentist’s reception desk, Ms. A is asking for an appointment.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -2129,7 +2141,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l2-scene-i-15.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "アパートの玄関で、マリアさんと山田さんが不在連絡票について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l2-scene-i-intro.opus",
+          "introEn": "At the apartment building entrance, Maria and Yamada are talking about the absence notice.",
+          "hasAudio": true
         },
         {
           "id": "l2-scene-ii",
@@ -2192,7 +2208,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l2-scene-ii-6.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが、電気工事のお知らせについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l2-scene-ii-intro.opus",
+          "introEn": "Mr. A and Mr. B are discussing a notice regarding electrical work.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -3279,7 +3299,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l3-scene-i-16.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "電話で、イーさんが森教授の研究室に遅れることを伝えています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l3-scene-i-intro.opus",
+          "introEn": "On the phone, Mr. Yi is telling Professor Mori’s lab that he will be late.",
+          "hasAudio": true
         },
         {
           "id": "l3-scene-ii",
@@ -3302,7 +3326,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l3-scene-ii-1.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが、食事の件について謝っています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l3-scene-ii-intro.opus",
+          "introEn": "Mr. A and Mr. B are apologizing about the meal.",
+          "hasAudio": true
         },
         {
           "id": "l3-scene-iii",
@@ -3341,7 +3369,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l3-scene-iii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが、研究室のパソコンの使用について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l3-scene-iii-intro.opus",
+          "introEn": "Mr. A and Mr. B are discussing the use of computers in the lab.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -4709,7 +4741,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l4-scene-i-14.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "会社で、佐藤さんとシュミットさんが電話で話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l4-scene-i-intro.opus",
+          "introEn": "At the office, Mr. Sato and Mr. Schmidt are talking on the phone.",
+          "hasAudio": true
         },
         {
           "id": "l4-scene-ii",
@@ -4740,7 +4776,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l4-scene-ii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "昼休みに、佐藤さんが留守番電話にメッセージを残しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l4-scene-ii-intro.opus",
+          "introEn": "During lunch break, Mr. Sato is leaving a message on the answering machine.",
+          "hasAudio": true
         },
         {
           "id": "l4-scene-iii",
@@ -4763,7 +4803,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l4-scene-iii-1.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "会社で、AさんとBさんが仕事の状況について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l4-scene-iii-intro.opus",
+          "introEn": "At the office, Mr. A and Mr. B are discussing the status of their work.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -5904,7 +5948,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l5-scene-i-4.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "会社で、サントスさんと池田さんが芸術センターへの行き方について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l5-scene-i-intro.opus",
+          "introEn": "At the office, Mr. Santos and Mr. Ikeda are discussing how to get to the Arts Center.",
+          "hasAudio": true
         },
         {
           "id": "l5-scene-ii",
@@ -6007,7 +6055,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l5-scene-ii-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "駅を出たところで、サントスさんが通行人に道を聞いています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l5-scene-ii-intro.opus",
+          "introEn": "Just outside the station, Mr. Santos is asking a passerby for directions.",
+          "hasAudio": true
         },
         {
           "id": "l5-scene-iii",
@@ -6054,7 +6106,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l5-scene-iii-4.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが、小学校への行き方を確認しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l5-scene-iii-intro.opus",
+          "introEn": "Mr. A and Mr. B are checking the directions to the elementary school.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -7318,7 +7374,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l6-scene-i-16.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "仕事中で、ミラーさんと課長がビジネス日本語学校について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l6-scene-i-intro.opus",
+          "introEn": "At work, Mr. Miller and the section chief are talking about a business Japanese language school.",
+          "hasAudio": true
         },
         {
           "id": "l6-scene-ii",
@@ -7357,7 +7417,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l6-scene-ii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが、パソコン研修の費用について相談しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l6-scene-ii-intro.opus",
+          "introEn": "Mr. A and Mr. B are discussing the cost of computer training.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -8437,7 +8501,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l7-scene-i-7.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "喫茶店で、渡辺さんとクララさんが着物の教室について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l7-scene-i-intro.opus",
+          "introEn": "At a coffee shop, Mr. Watanabe and Clara are talking about a kimono class.",
+          "hasAudio": true
         },
         {
           "id": "l7-scene-ii",
@@ -8532,7 +8600,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l7-scene-ii-10.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "大学の食堂で、広田さんとタワポンさんがパーティーの誘いについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l7-scene-ii-intro.opus",
+          "introEn": "In the university cafeteria, Ms. Hirota and Ms. Tawapon are talking about an invitation to a party.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -9574,7 +9646,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l8-scene-i-15.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "スーパーのサービスカウンターで、ワンさんと係員が迷子の子どもについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l8-scene-i-intro.opus",
+          "introEn": "At the service counter in a supermarket, Mr. Wan and a staff member are talking about a lost child.",
+          "hasAudio": true
         },
         {
           "id": "l8-scene-ii",
@@ -9605,7 +9681,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l8-scene-ii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "AさんとBさんが、忘れた傘について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l8-scene-ii-intro.opus",
+          "introEn": "Person A and Person B are talking about the umbrella they left behind.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -10811,7 +10891,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l9-scene-i-16.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "電気製品の店で、ミラーさんが店員に電子辞書の種類や機能について聞いています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l9-scene-i-intro.opus",
+          "introEn": "At an electronics store, Mr. Miller is asking a sales clerk about the types and features of electronic dictionaries.",
+          "hasAudio": true
         },
         {
           "id": "l9-scene-ii",
@@ -10842,7 +10926,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l9-scene-ii-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "練習5番。店員に勧められた商品が希望と違う場合、条件を伝えて尋ねています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l9-scene-ii-intro.opus",
+          "introEn": "Exercise 5. When a product recommended by a store clerk does not match what you are looking for, you explain your preferences and ask for alternatives.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -12209,7 +12297,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l10-scene-i-15.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "ワットさん宅の玄関で、管理人が置いてあった赤い自転車についてワットさんに話しかけています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l10-scene-i-intro.opus",
+          "introEn": "At the entrance to Mr. Watt’s house, the building manager is talking to Mr. Watt about the red bicycle that had been left there.",
+          "hasAudio": true
         },
         {
           "id": "l10-scene-ii",
@@ -12248,7 +12340,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l10-scene-ii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "練習5番。職場の勘違いについて、お互いに確認しながら驚きを表現しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l10-scene-ii-intro.opus",
+          "introEn": "Exercise 5. The speakers are expressing surprise while clarifying a misunderstanding at work.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -13634,7 +13730,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l11-scene-i-12.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "山田さんの家で、カリナさんが山田夫妻に夏の旅行のおすすめや予算について相談しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l11-scene-i-intro.opus",
+          "introEn": "At Mr. and Mrs. Yamada’s house, Karina is discussing summer travel recommendations and budgets with them.",
+          "hasAudio": true
         },
         {
           "id": "l11-scene-ii",
@@ -13697,7 +13797,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l11-scene-ii-6.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "練習5番。よく眠れないという悩みに、それぞれがおすすめの解決方法を提案しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l11-scene-ii-intro.opus",
+          "introEn": "Exercise 5. In response to the problem of having trouble sleeping, each person suggests their own recommended solution.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -15187,7 +15291,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l12-scene-i-17.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "アパートの管理人室の前で、管理人の注意を受けたミラーさんが、階下の野村さんの部屋へ謝りに行きます。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l12-scene-i-intro.opus",
+          "introEn": "After being reprimanded by the building manager in front of the manager’s office, Mr. Miller goes to Mr. Nomura’s apartment on the floor below to apologize.",
+          "hasAudio": true
         },
         {
           "id": "l12-scene-ii",
@@ -15242,7 +15350,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-3/l12-scene-ii-5.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "練習5番。仕方がない事情を説明し、管理人や店長にお願いをしています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-3/l12-scene-ii-intro.opus",
+          "introEn": "Exercise 5. The speaker explains unavoidable circumstances and makes a request to the building manager or store manager.",
+          "hasAudio": true
         }
       ],
       "practice": [

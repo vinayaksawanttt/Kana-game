@@ -42,6 +42,7 @@ export function collectTextbookOfflineAssetUrls(): string[] {
     urls.add(avatar.neutral);
     urls.add(avatar.talking);
   }
+  urls.add("/images/characters/narrator/neutral.svg");
 
   for (const value of Object.values(STATIC_BOOK_DIALOGUE_AUDIO_MAP)) {
     if (value.startsWith("/audio/books/dialogues/")) {

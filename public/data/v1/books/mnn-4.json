@@ -1261,7 +1261,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-4/l13-scene-i-20.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "山田さんの家で、山田夫妻とサントスさん、マリアさんがお好み焼きを焼きながら楽しくおしゃべりをしています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-4/l13-scene-i-intro.opus",
+          "introEn": "At Mr. Yamada’s house, Mr. and Mrs. Yamada, Mr. Santos, and Maria are having a pleasant chat while cooking okonomiyaki.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -2836,7 +2840,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-4/l14-scene-i-20.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "コーヒーショップで、小川さんとジャンさんが日本のアニメについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-4/l14-scene-i-intro.opus",
+          "introEn": "At a coffee shop, Ms. Ogawa and Mr. Jean are talking about Japanese anime.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -4138,7 +4146,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-4/l15-scene-i-21.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "取引先のパーティーで、中村課長が部下のミラーさんを取引先のイルワン所長に紹介しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-4/l15-scene-i-intro.opus",
+          "introEn": "At a client’s party, Section Chief Nakamura is introducing his subordinate, Mr. Miller, to the client’s Director Ilwan.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -5499,7 +5511,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-4/l16-scene-i-15.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "大学の教室で、カリナさんが落ち込んでいる青木さんに声をかけて励ましています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-4/l16-scene-i-intro.opus",
+          "introEn": "In a university classroom, Karina is talking to Aoki, who seems down, and trying to cheer him up.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -7008,7 +7024,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-4/l17-scene-i-27.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "池田家のリビングルームで、サントスさんが池田夫妻や息子の優太君と楽しく話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-4/l17-scene-i-intro.opus",
+          "introEn": "In the Ikeda family’s living room, Mr. Santos is having a pleasant conversation with Mr. and Mrs. Ikeda and their son, Yuta.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -8292,7 +8312,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-4/l18-scene-i-16.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "ワットさんの家で、ワットさんといずみさんが片づけについて言い争ったあと、仲直りをしています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-4/l18-scene-i-intro.opus",
+          "introEn": "At Mr. Watt’s house, Mr. Watt and Izumi are making up after arguing about cleaning up.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -9406,7 +9430,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-4/l19-scene-i-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "大学の演劇部の新入生歓迎会で、司会や部長の挨拶のあと、新入生が自己紹介をしています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-4/l19-scene-i-intro.opus",
+          "introEn": "At the university theater club’s welcome party for new students, after the emcee and the club president have given their speeches, the new students are introducing themselves.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -10736,7 +10764,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-4/l20-scene-i-17.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "相撲部屋で、研究センターのイー・ジンジュさんが力士の臥牙丸関にインタビューをしています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-4/l20-scene-i-intro.opus",
+          "introEn": "At the sumo stable, Ms. Yi Jinju from the Research Center is interviewing the sumo wrestler Gaya-maru.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -11923,7 +11955,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-4/l21-scene-i-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "市の講座で、マリアさんがグラフを使いながら日本の食事スタイルの変化について発表しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-4/l21-scene-i-intro.opus",
+          "introEn": "At a city-sponsored workshop, Maria is giving a presentation on changes in Japanese eating habits, using graphs to illustrate her points.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -13391,7 +13427,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-4/l22-scene-i-13.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "大学のゼミで、少子化問題を解決するにはどうすればいいかについて意見を交わしています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-4/l22-scene-i-intro.opus",
+          "introEn": "In my university seminar, we are exchanging opinions on how to solve the problem of the declining birthrate.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -14701,7 +14741,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-4/l23-scene-i-4.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "スピーチコンテストで、カリナさんが自然や森林の保護についてスピーチをしています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-4/l23-scene-i-intro.opus",
+          "introEn": "At the speech contest, Karina is giving a speech about nature and forest conservation.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -16089,7 +16133,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-4/l24-scene-i-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "就職の面接会場で、面接担当者がジャンさんに志望動機や留学の目的について質問しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-4/l24-scene-i-intro.opus",
+          "introEn": "At a job interview, the interviewer is asking Mr. Jan about his reasons for applying and his goals for studying abroad.",
+          "hasAudio": true
         }
       ],
       "practice": [

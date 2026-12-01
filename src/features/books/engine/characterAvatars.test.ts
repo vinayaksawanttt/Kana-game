@@ -250,5 +250,9 @@ describe("characterAvatars registry", () => {
     expect(getCharacterAvatar("Interviewer", "面接官", "quartet-2")?.id).toBe(
       "scholarship-interviewer"
     );
+
+    // MNN bare surname Kimura resolves to Izumi Kimura (female announcer), while Genki keeps Takeshi Kimura
+    expect(getCharacterAvatar("Kimura", "木村", "mnn-1")?.id).toBe("izumi-kimura");
+    expect(getCharacterAvatar("Kimura", "木村", "genki-1")?.id).toBe("takeshi-kimura");
   });
 });

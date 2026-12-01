@@ -1942,6 +1942,50 @@ async function main() {
     },
   ];
 
+  // 5b. Attach optional scene-setting narrator scripts, translations & intro audio URLs
+  const narratorScriptsPath = path.join(
+    process.cwd(),
+    "scripts/lib/dialogue-narrator-scripts.json"
+  );
+  const narratorTranslationsPath = path.join(
+    process.cwd(),
+    "scripts/lib/dialogue-narrator-translations.json"
+  );
+  if (fs.existsSync(narratorScriptsPath)) {
+    const narratorScripts = JSON.parse(
+      fs.readFileSync(narratorScriptsPath, "utf8")
+    ) as Record<string, string>;
+    const narratorTranslations = fs.existsSync(narratorTranslationsPath)
+      ? (JSON.parse(
+          fs.readFileSync(narratorTranslationsPath, "utf8")
+        ) as Record<string, string>)
+      : {};
+    for (const detail of [
+      genki1Detail,
+      genki2Detail,
+      mnn1Detail,
+      mnn2Detail,
+      mnn3Detail,
+      mnn4Detail,
+      quartet1Detail,
+      quartet2Detail,
+    ]) {
+      for (const lesson of detail.lessons) {
+        for (const scene of lesson.dialogues || []) {
+          const sceneKey = `${detail.id}:${scene.id}`;
+          const scriptJa = narratorScripts[sceneKey];
+          if (scriptJa) {
+            scene.introJa = scriptJa;
+            if (narratorTranslations[sceneKey]) {
+              scene.introEn = narratorTranslations[sceneKey];
+            }
+            scene.introAudioSrc = `/audio/books/dialogues/${detail.id}/${scene.id}-intro.opus`;
+          }
+        }
+      }
+    }
+  }
+
   // 6. Write JSON files to public/data/v1/books/
   if (!fs.existsSync(PUBLIC_BOOKS_DIR)) {
     fs.mkdirSync(PUBLIC_BOOKS_DIR, { recursive: true });

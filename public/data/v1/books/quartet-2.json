@@ -3095,7 +3095,10 @@
               "speaker": "Meiling",
               "en": "Sorry if I offended you."
             }
-          ]
+          ],
+          "introJa": "第7課、会話1。食堂で、メイリンさんとサラさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-2/l7-scene-i-intro.opus",
+          "introEn": "Lesson 7, Conversation 1. Meilin and Sarah are talking in the cafeteria."
         },
         {
           "id": "l7-scene-ii",
@@ -3132,7 +3135,10 @@
               "speaker": "Eri",
               "en": "Are there any other opinions? Well then, I would like to take a majority vote now. We had suggestions for a takoyaki party, a game tournament, and a karaoke contest. Everyone, please raise your hands. Those who think a takoyaki party is good... 2 people. Those for a game tournament... 6 people. And those for a karaoke contest... 2 people. By majority vote, the game tournament has been decided."
             }
-          ]
+          ],
+          "introJa": "第7課、会話2。国際交流サークルのメンバーがイベントについて話し合っています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-2/l7-scene-ii-intro.opus",
+          "introEn": "Lesson 7, Conversation 2. Members of an international exchange club are discussing an event."
         }
       ],
       "practice": [
@@ -6539,7 +6545,10 @@
               "speaker": "George",
               "en": "I'm sorry for the trouble. Thank you very much."
             }
-          ]
+          ],
+          "introJa": "第8課、会話1。ジョージさんが宿泊した旅館に忘れ物の件で電話をしています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-2/l8-scene-i-intro.opus",
+          "introEn": "Lesson 8, Conversation 1. George is calling the ryokan where he stayed to inquire about an item he left behind."
         },
         {
           "id": "l8-scene-ii",
@@ -6576,7 +6585,10 @@
               "speaker": "Sarah",
               "en": "In this way, being able to easily cook rice even while on the move and having the deliciousness last a long time is the charm of this bento box. If you are a rice lover, please give it a try at least once."
             }
-          ]
+          ],
+          "introJa": "第8課、会話2。日本語のクラスで、サラさんがおすすめのグッズを紹介しています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-2/l8-scene-ii-intro.opus",
+          "introEn": "Lesson 8, Conversation 2. In a Japanese class, Sara is introducing some of her recommended items."
         }
       ],
       "practice": [
@@ -10111,7 +10123,10 @@
               "speaker": "George",
               "en": "Thanks. That really saves me. Well then, I'll let the manager know."
             }
-          ]
+          ],
+          "introJa": "第9課、会話1。アルバイト先で、サラさんがジョージさんに話しかけています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-2/l9-scene-i-intro.opus",
+          "introEn": "Lesson 9, Conversation 1. At her part-time job, Sara is talking to George."
         },
         {
           "id": "l9-scene-ii",
@@ -10208,7 +10223,10 @@
               "speaker": "George",
               "en": "Yeah..."
             }
-          ]
+          ],
+          "introJa": "第9課、会話2。アルバイト先で、ジョージさんがサラさんに話しかけています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-2/l9-scene-ii-intro.opus",
+          "introEn": "Lesson 9, Conversation 2. At his part-time job, George is talking to Sara."
         }
       ],
       "practice": [
@@ -13955,7 +13973,10 @@
               "speaker": "Nguyen",
               "en": "Yes. Thank you very much for taking the valuable time to meet with me today."
             }
-          ]
+          ],
+          "introJa": "第10課、会話1。グエンさんが奨学金の面接を受けています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-2/l10-scene-i-intro.opus",
+          "introEn": "Lesson 10, Conversation 1. Ms. Nguyen is attending a scholarship interview."
         },
         {
           "id": "l10-scene-ii",
@@ -13992,7 +14013,10 @@
               "speaker": "Meiling",
               "en": "That concludes my presentation. I welcome your questions and comments."
             }
-          ]
+          ],
+          "introJa": "第10課、会話2。学生会のミーティングで、メイリンさんが学食について発表しています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-2/l10-scene-ii-intro.opus",
+          "introEn": "Lesson 10, Conversation 2. At a student council meeting, Meilin is giving a presentation about the school cafeteria."
         }
       ],
       "practice": [
@@ -17385,7 +17409,10 @@
               "speaker": "Meiling",
               "en": "I am very sorry for making such a selfish request."
             }
-          ]
+          ],
+          "introJa": "第11課、会話1。授業後、メイリンさんが中村先生に相談事を話しています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-2/l11-scene-i-intro.opus",
+          "introEn": "Lesson 11, Conversation 1. After class, Meilin is talking to Mr. Nakamura about something she needs advice on."
         },
         {
           "id": "l11-scene-ii",
@@ -17422,7 +17449,10 @@
               "speaker": "George",
               "en": "To summarize, \"sonkei\" is used toward people, and is a word used when you think that person is amazing or wonderful. In contrast, \"sonchou\" is used toward people's opinions or will, and is a word used when you intend to value them. If you accidentally use \"sonchou\" when you have to use \"sonkei,\" it's not that the meaning won't get across at all, but it will sound like slightly strange Japanese, so please be very careful with how you use them."
             }
-          ]
+          ],
+          "introJa": "第11課、会話2。日本語の授業で、ジョージさんが似た意味の言葉について発表しています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-2/l11-scene-ii-intro.opus",
+          "introEn": "Lesson 11, Conversation 2. In a Japanese class, George is giving a presentation on words with similar meanings."
         }
       ],
       "practice": [
@@ -21513,7 +21543,10 @@
               "speaker": "George",
               "en": "Yes. Well then, please excuse me. Take care, Professor."
             }
-          ]
+          ],
+          "introJa": "第12課、会話1。ジョージさんが中村先生のオフィスを訪ねて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-2/l12-scene-i-intro.opus",
+          "introEn": "Lesson 12, Conversation 1. George is visiting Mr. Nakamura’s office and talking with him."
         },
         {
           "id": "l12-scene-ii",
@@ -21556,7 +21589,10 @@
               "speaker": "George",
               "en": "Well then, I will ask one more question..."
             }
-          ]
+          ],
+          "introJa": "第12課、会話2。日本語のクラスで、仕事とやりがいについてディベートをしています。",
+          "introAudioSrc": "/audio/books/dialogues/quartet-2/l12-scene-ii-intro.opus",
+          "introEn": "Lesson 12, Conversation 2. In a Japanese class, students are debating work and a sense of fulfillment."
         }
       ],
       "practice": [

@@ -76,6 +76,9 @@ export interface BookDialogueScene {
   id: string;
   sceneNumber: string;
   setting?: string;
+  introJa?: string;
+  introEn?: string;
+  introAudioSrc?: string;
   lines: BookDialogueLine[];
 }
 

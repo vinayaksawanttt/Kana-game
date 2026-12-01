@@ -150,6 +150,8 @@ export interface DialogueCardProps {
   >;
   learningMode?: DialogueLearningMode;
   isCompleted?: boolean;
+  narratorEnabled?: boolean;
+  onToggleNarrator?: () => void;
   onToggleComplete?: () => void;
   onTogglePlayScene?: () => void;
   onStartRoleplay: () => void;
@@ -170,6 +172,8 @@ export function DialogueCard({
   kuromojiLineMap,
   learningMode = "reading",
   isCompleted = false,
+  narratorEnabled,
+  onToggleNarrator,
   onToggleComplete,
   onTogglePlayScene,
   onStartRoleplay,
@@ -184,6 +188,15 @@ export function DialogueCard({
   // Standalone playback fallback state (used only when onTogglePlayScene is omitted)
   const [localPlayingIndex, setLocalPlayingIndex] = useState<number>(-1);
   const [localIsPlaying, setLocalIsPlaying] = useState<boolean>(false);
+  const [localNarratorEnabled, setLocalNarratorEnabled] = useState<boolean>(true);
+  const isNarratorEnabled = narratorEnabled ?? localNarratorEnabled;
+  const handleToggleNarrator = useCallback(() => {
+    if (onToggleNarrator) {
+      onToggleNarrator();
+    } else {
+      setLocalNarratorEnabled((prev) => !prev);
+    }
+  }, [onToggleNarrator]);
 
   // Transcript state
   const [revealedEnglishLines, setRevealedEnglishLines] = useState<
@@ -202,27 +215,30 @@ export function DialogueCard({
     activeKey,
   } = useJapaneseAudio();
 
-  // Eagerly preload the opening lines of the scene so clicking "Play Full Scene"
+  // Eagerly preload the narrator intro & opening lines of the scene so clicking "Play Full Scene"
   // starts speaking immediately from syllable 1 without network/decode clipping
   useEffect(() => {
     if (typeof preloadSentenceAudio !== "function") return;
+    if (scene.introAudioSrc) {
+      preloadSentenceAudio(scene.introJa || scene.setting || "", scene.introAudioSrc);
+    }
     const linesToWarm = scene.lines.slice(0, 3);
     for (const line of linesToWarm) {
       preloadSentenceAudio(line.ja, line.audioSrc);
     }
-  }, [preloadSentenceAudio, scene.id, scene.lines]);
+  }, [preloadSentenceAudio, scene.id, scene.introAudioSrc, scene.introJa, scene.lines, scene.setting]);
 
   const playbackRunIdRef = useRef<number>(0);
   const playLineStepRef = useRef<(index: number, currentRunId: number) => Promise<void>>(async () => {});
   const containerRef = useRef<HTMLDivElement | null>(null);
   const sceneBackgroundUrl = getDialogueBackground(scene.id, bookId);
 
-  // Unified playback state
+  // Unified playback state (`playingLineIndex === -1` while `isPlaying` indicates Narrator Intro phase)
   const isPlaying = Boolean(isPlayingScene) || localIsPlaying;
-  const activeSentenceIndex =
-    isPlayingScene && playingLineIndex !== undefined && playingLineIndex >= 0
-      ? playingLineIndex
-      : localPlayingIndex;
+  const activeSentenceIndex = isPlayingScene
+    ? playingLineIndex ?? -1
+    : localPlayingIndex;
+  const isNarratingIntro = isPlaying && activeSentenceIndex < 0;
 
   // Standalone playback progression function (fallback when onTogglePlayScene is omitted)
   const playLineStep = useCallback(
@@ -290,17 +306,39 @@ export function DialogueCard({
       playbackRunIdRef.current += 1;
       const currentRun = playbackRunIdRef.current;
       stopAudio();
-      setLocalPlayingIndex(0);
-      setLocalIsPlaying(true);
-      void playLineStep(0, currentRun);
+      if (isNarratorEnabled && scene.introAudioSrc) {
+        setLocalPlayingIndex(-1);
+        setLocalIsPlaying(true);
+        void (async () => {
+          try {
+            await playSentenceAsync(scene.introJa || scene.setting || "", {
+              audioSrc: scene.introAudioSrc,
+              rate: 1.0,
+            });
+          } catch {
+            // Fall through gracefully into line 0
+          }
+          if (currentRun !== playbackRunIdRef.current) return;
+          await new Promise((r) => setTimeout(r, 250));
+          if (currentRun !== playbackRunIdRef.current) return;
+          void playLineStep(0, currentRun);
+        })();
+      } else {
+        setLocalPlayingIndex(0);
+        setLocalIsPlaying(true);
+        void playLineStep(0, currentRun);
+      }
     }
-  }, [localIsPlaying, onTogglePlayScene, playLineStep, stopAudio]);
+  }, [isNarratorEnabled, localIsPlaying, onTogglePlayScene, playLineStep, playSentenceAsync, scene.introAudioSrc, scene.introJa, scene.setting, stopAudio]);
 
   // Displayed lines:
-  // When dialogue is spoken/playing, one after one dialogue is added into the dialogue screen until the last dialogue.
-  // When not playing, all dialogues are displayed within the dialogue box.
+  // While Narrator Intro plays (`activeSentenceIndex < 0`), render all lines subtly behind the blur overlay.
+  // Once normal playback starts (`activeSentenceIndex >= 0`), reveal lines progressively one by one.
   const displayedLines = useMemo(() => {
     if (isPlaying) {
+      if (activeSentenceIndex < 0) {
+        return scene.lines;
+      }
       const count = Math.max(1, activeSentenceIndex + 1);
       return scene.lines.slice(0, count);
     }
@@ -430,6 +468,9 @@ export function DialogueCard({
               onClick={handlePlayToggle}
               onMouseEnter={() => {
                 if (!isPlaying && typeof preloadSentenceAudio === "function") {
+                  if (scene.introAudioSrc) {
+                    preloadSentenceAudio(scene.introJa || scene.setting || "", scene.introAudioSrc);
+                  }
                   for (const line of scene.lines.slice(0, 3)) {
                     preloadSentenceAudio(line.ja, line.audioSrc);
                   }
@@ -437,6 +478,9 @@ export function DialogueCard({
               }}
               onFocus={() => {
                 if (!isPlaying && typeof preloadSentenceAudio === "function") {
+                  if (scene.introAudioSrc) {
+                    preloadSentenceAudio(scene.introJa || scene.setting || "", scene.introAudioSrc);
+                  }
                   for (const line of scene.lines.slice(0, 3)) {
                     preloadSentenceAudio(line.ja, line.audioSrc);
                   }
@@ -458,7 +502,9 @@ export function DialogueCard({
                 <>
                   <Square size={13} fill="currentColor" />
                   <span>
-                    Stop ({activeSentenceIndex >= 0 ? activeSentenceIndex + 1 : 1}/{scene.lines.length})
+                    {isNarratingIntro
+                      ? "Stop (Intro)"
+                      : `Stop (${activeSentenceIndex + 1}/${scene.lines.length})`}
                   </span>
                 </>
               ) : (
@@ -481,14 +527,44 @@ export function DialogueCard({
           </div>
         </div>
 
-        {/* Setting */}
-        {scene.setting && (
-          <p className="mt-2 text-xs italic text-[var(--tb-text-secondary)] flex items-center gap-1.5">
-            <span className="font-semibold not-italic text-[var(--tb-text-primary)]">
-              Setting:
-            </span>
-            <span>{scene.setting}</span>
-          </p>
+        {/* Setting & Narrator ON/OFF Toggle */}
+        {(scene.setting || scene.introAudioSrc) && (
+          <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--tb-text-secondary)]">
+            {scene.setting ? (
+              <p className="italic flex items-center gap-1.5">
+                <span className="font-semibold not-italic text-[var(--tb-text-primary)]">
+                  Setting:
+                </span>
+                <span>{scene.setting}</span>
+              </p>
+            ) : (
+              <span />
+            )}
+            {scene.introAudioSrc && (
+              <button
+                type="button"
+                role="switch"
+                aria-checked={isNarratorEnabled}
+                aria-label={isNarratorEnabled ? "Turn narrator off" : "Turn narrator on"}
+                onClick={handleToggleNarrator}
+                className={cn(
+                  "tb-focus-ring inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-bold transition-colors cursor-pointer shadow-2xs",
+                  isNarratorEnabled
+                    ? "border-emerald-500/40 bg-emerald-500/15 text-emerald-700 dark:text-emerald-300"
+                    : "border-[var(--tb-border)] bg-[var(--tb-surface)] text-[var(--tb-text-secondary)] hover:text-[var(--tb-text-primary)]"
+                )}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/images/characters/narrator/neutral.svg"
+                  alt=""
+                  aria-hidden="true"
+                  className="size-3.5 object-contain dark:invert"
+                />
+                <span>{isNarratorEnabled ? "Narrator: ON" : "Narrator: OFF"}</span>
+              </button>
+            )}
+          </div>
         )}
       </div>
 
@@ -575,7 +651,10 @@ export function DialogueCard({
         {sceneBackgroundUrl && (
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 select-none"
+            className={cn(
+              "pointer-events-none absolute inset-0 select-none transition-all duration-300",
+              isNarratingIntro && "blur-md scale-[1.03] opacity-60"
+            )}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -589,9 +668,50 @@ export function DialogueCard({
           </div>
         )}
 
+        {/* Centered Narrator Scene-Introduction Card (blurs background & dialogues while active) */}
+        {isNarratingIntro && (
+          <div
+            data-testid="narrator-intro-overlay"
+            className="absolute inset-0 z-20 flex items-center justify-center p-4 sm:p-8 bg-slate-950/25 backdrop-blur-sm animate-in fade-in duration-300"
+          >
+            <div className="w-full max-w-lg rounded-3xl border border-[var(--tb-primary)]/45 bg-[var(--tb-surface)]/95 p-5 sm:p-6 shadow-2xl backdrop-blur-md space-y-3.5 text-center sm:text-left">
+              <div className="flex flex-col sm:flex-row items-center gap-3.5">
+                <div className="size-14 rounded-full border-2 border-slate-900/80 dark:border-white/85 bg-[var(--tb-bg)] flex items-center justify-center p-1.5 shrink-0 shadow-sm">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src="/images/characters/narrator/neutral.svg"
+                    alt="Narrator"
+                    className="size-full object-contain dark:invert"
+                  />
+                </div>
+                <div className="space-y-1">
+                  <div className="inline-flex items-center gap-1.5 rounded-full bg-[var(--tb-accent-soft)] px-3 py-0.5 text-xs font-extrabold text-[var(--primary-fg)] font-japanese">
+                    <Volume2 size={13} className="animate-pulse" />
+                    <span>ナレーター · Narrator</span>
+                  </div>
+                </div>
+              </div>
+
+              <p className="font-japanese text-base sm:text-lg font-bold text-[var(--tb-text-primary)] leading-relaxed">
+                {scene.introJa || scene.setting}
+              </p>
+
+              {showEnglish && scene.introEn && (
+                <p className="text-xs sm:text-sm text-[var(--tb-text-secondary)] leading-relaxed border-t border-[var(--tb-border)]/70 pt-2.5">
+                  {scene.introEn}
+                </p>
+              )}
+            </div>
+          </div>
+        )}
+
         <div
           ref={containerRef}
-          className="relative z-10 h-full overflow-y-auto no-scrollbar overscroll-contain p-4 sm:p-6 md:p-8 space-y-6 sm:space-y-7 scroll-smooth"
+          data-testid="dialogue-lines-layer"
+          className={cn(
+            "relative z-10 h-full overflow-y-auto no-scrollbar overscroll-contain p-4 sm:p-6 md:p-8 space-y-6 sm:space-y-7 scroll-smooth transition-all duration-300",
+            isNarratingIntro && "blur-md scale-[0.99] opacity-40 pointer-events-none select-none"
+          )}
         >
         {displayedLines.map((line, idx) => {
           const speakerIndex = uniqueSpeakers.indexOf(line.speakerJa);

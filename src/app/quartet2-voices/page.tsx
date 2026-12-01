@@ -296,6 +296,34 @@ const QUARTET2_CHARACTER_ROWS: Quartet2VoiceRow[] = [
   },
 ];
 
+const NARRATOR_ROW: Quartet2VoiceRow = {
+  character: "Scene Narrator",
+  slug: "narrator",
+  japanese: "ナレーター",
+  roleInfo: "Scene-Setting Narrator (Before Every Textbook Scene + Bell SFX)",
+  linesCount: 12,
+  demoLine: "第7課 会話I。大学の食堂で、メイリンさんとサラさんが話しています。（チーン）",
+  isNew: true,
+  defaultEngine: "aivis",
+  defaults: {
+    gemini: "Charon",
+    aivis: "MarkN (258599616)",
+    voicevox: "53: 麒ヶ島宗麟",
+    edge: "ja-JP-NanamiNeural",
+  },
+};
+
+const ALL_AUDITION_ROWS: Quartet2VoiceRow[] = [...QUARTET2_CHARACTER_ROWS, NARRATOR_ROW];
+
+const BELL_SFX_OPTIONS = [
+  { id: "first_chime", label: "JLPT Opening Chime (first_chime)", url: "/audio/sfx/first_chime.opus" },
+  { id: "second_chime", label: "JLPT Second Chime (second_chime)", url: "/audio/sfx/second_chime.opus" },
+  { id: "correct-chime", label: "Soft Prompt Chime (correct-chime)", url: "/audio/sfx/correct-chime.opus" },
+  { id: "temple-bell-gong", label: "Temple Bell Gong (temple-bell-gong)", url: "/audio/sfx/temple-bell-gong.opus" },
+] as const;
+
+type AuditionTab = "cast" | "narrator";
+
 const ENGINES: EngineSource[] = ["gemini", "aivis", "voicevox", "edge"];
 
 const ENGINE_META: Record<
@@ -344,9 +372,12 @@ type SelectionMap = Record<string, Record<EngineSource, boolean>>;
 type ChosenVoiceMap = Record<string, Record<EngineSource, string>>;
 
 export default function Quartet2VoiceSelectorPage() {
+  const [activeTab, setActiveTab] = useState<AuditionTab>("cast");
+  const [selectedBellId, setSelectedBellId] = useState<string>(BELL_SFX_OPTIONS[0].id);
+
   const [selections, setSelections] = useState<SelectionMap>(() => {
     const init: SelectionMap = {};
-    for (const row of QUARTET2_CHARACTER_ROWS) {
+    for (const row of ALL_AUDITION_ROWS) {
       init[row.character] = {
         gemini: row.defaultEngine === "gemini",
         aivis: row.defaultEngine === "aivis",
@@ -359,7 +390,7 @@ export default function Quartet2VoiceSelectorPage() {
 
   const [chosenVoices, setChosenVoices] = useState<ChosenVoiceMap>(() => {
     const init: ChosenVoiceMap = {};
-    for (const row of QUARTET2_CHARACTER_ROWS) {
+    for (const row of ALL_AUDITION_ROWS) {
       init[row.character] = { ...row.defaults };
     }
     return init;
@@ -370,6 +401,7 @@ export default function Quartet2VoiceSelectorPage() {
   const [playingKey, setPlayingKey] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const sequenceCancelledRef = useRef(false);
 
   useEffect(() => {
     let active = true;
@@ -393,15 +425,21 @@ export default function Quartet2VoiceSelectorPage() {
     };
   }, []);
 
-  const playSpeakerClip = (playKey: string, url: string) => {
+  const stopPlayback = () => {
+    sequenceCancelledRef.current = true;
     if (audioRef.current) {
       audioRef.current.pause();
       audioRef.current = null;
     }
-    if (playingKey === playKey) {
-      setPlayingKey(null);
-      return;
-    }
+    setPlayingKey(null);
+  };
+
+  const playSpeakerClip = (playKey: string, url: string) => {
+    const wasSame = playingKey === playKey;
+    stopPlayback();
+    if (wasSame) return;
+
+    sequenceCancelledRef.current = false;
     const audio = new Audio(url);
     audioRef.current = audio;
     setPlayingKey(playKey);
@@ -411,6 +449,31 @@ export default function Quartet2VoiceSelectorPage() {
       alert(`Demo audio not found: ${url}`);
     };
     void audio.play().catch(() => setPlayingKey(null));
+  };
+
+  const playNarratorWithBell = (playKey: string, voiceUrl: string, bellUrl: string) => {
+    const wasSame = playingKey === playKey;
+    stopPlayback();
+    if (wasSame) return;
+
+    sequenceCancelledRef.current = false;
+    const voiceAudio = new Audio(voiceUrl);
+    audioRef.current = voiceAudio;
+    setPlayingKey(playKey);
+
+    voiceAudio.onended = () => {
+      if (sequenceCancelledRef.current) return;
+      const bellAudio = new Audio(bellUrl);
+      audioRef.current = bellAudio;
+      bellAudio.onended = () => setPlayingKey(null);
+      bellAudio.onerror = () => setPlayingKey(null);
+      void bellAudio.play().catch(() => setPlayingKey(null));
+    };
+    voiceAudio.onerror = () => {
+      setPlayingKey(null);
+      alert(`Demo audio not found: ${voiceUrl}`);
+    };
+    void voiceAudio.play().catch(() => setPlayingKey(null));
   };
 
   const toggleEngine = (character: string, engine: EngineSource) => {
@@ -444,7 +507,7 @@ export default function Quartet2VoiceSelectorPage() {
         note?: string;
       }
     > = {};
-    for (const row of QUARTET2_CHARACTER_ROWS) {
+    for (const row of ALL_AUDITION_ROWS) {
       const sel = selections[row.character];
       const allowed = ENGINES.filter((e) => sel?.[e]);
       const finalEngines = allowed.length > 0 ? allowed : ([row.defaultEngine] as EngineSource[]);
@@ -457,6 +520,7 @@ export default function Quartet2VoiceSelectorPage() {
         japanese: row.japanese,
         allowedEngines: finalEngines,
         selectedVoices,
+        ...(row.slug === "narrator" ? { bellSfx: selectedBellId } : {}),
         ...(notes[row.character]?.trim() ? { note: notes[row.character].trim() } : {}),
       };
     }
@@ -469,20 +533,23 @@ export default function Quartet2VoiceSelectorPage() {
     setTimeout(() => setCopied(false), 2000);
   };
 
+  const activeBell = BELL_SFX_OPTIONS.find((b) => b.id === selectedBellId) ?? BELL_SFX_OPTIONS[0];
+  const visibleRows = activeTab === "narrator" ? [NARRATOR_ROW] : QUARTET2_CHARACTER_ROWS;
+
   return (
     <div style={{ maxWidth: 1440, margin: "0 auto", padding: "28px 20px", fontFamily: "system-ui, sans-serif" }}>
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 16, flexWrap: "wrap", marginBottom: 20 }}>
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 16, flexWrap: "wrap", marginBottom: 16 }}>
         <div>
           <Link href="/books" style={{ fontSize: 13, color: "#64748b", textDecoration: "none" }}>
             ← Back to Textbook Companion
           </Link>
           <h1 style={{ fontSize: 26, fontWeight: 800, margin: "6px 0 4px" }}>
-            QUARTET II (カルテット II) — Voice Audition (2 New Roles + 7 Returning Cast)
+            QUARTET II (カルテット II) — Voice Audition (Cast &amp; Scene Narrator)
           </h1>
           <p style={{ color: "#475569", fontSize: 14, margin: 0 }}>
-            Select voices for the <strong>2 new QUARTET II speakers</strong> (<strong>スタッフ</strong> &amp;{" "}
-            <strong>面接官</strong>) or adjust any returning QUARTET I cast member using existing sample clips across{" "}
-            <strong>Gemini TTS</strong>, <strong>AivisSpeech</strong>, <strong>VOICEVOX</strong>, and <strong>Edge TTS</strong>.
+            Audition voices for the <strong>2 new QUARTET II speakers</strong>, <strong>7 returning cast</strong>, or the{" "}
+            <strong>Scene-Setting Narrator + Bell SFX</strong> across <strong>Gemini TTS</strong>, <strong>AivisSpeech</strong>,{" "}
+            <strong>VOICEVOX</strong>, and <strong>Edge TTS</strong>.
           </p>
         </div>
 
@@ -503,11 +570,117 @@ export default function Quartet2VoiceSelectorPage() {
         </button>
       </div>
 
+      {/* Audition Tabs */}
+      <div
+        role="tablist"
+        aria-label="Voice audition tabs"
+        style={{ display: "flex", gap: 8, marginBottom: 16, flexWrap: "wrap" }}
+      >
+        {(
+          [
+            { id: "cast", label: `Cast Voices (${QUARTET2_CHARACTER_ROWS.length})` },
+            { id: "narrator", label: "Narrator (Scene Intro + Bell)" },
+          ] as const
+        ).map((tab) => {
+          const isActive = activeTab === tab.id;
+          return (
+            <button
+              key={tab.id}
+              type="button"
+              role="tab"
+              aria-selected={isActive}
+              onClick={() => setActiveTab(tab.id)}
+              style={{
+                padding: "8px 16px",
+                borderRadius: 10,
+                border: isActive ? "1px solid #0f172a" : "1px solid #cbd5e1",
+                background: isActive ? "#0f172a" : "#fff",
+                color: isActive ? "#fff" : "#334155",
+                fontWeight: 700,
+                fontSize: 13,
+                cursor: "pointer",
+              }}
+            >
+              {tab.label}
+            </button>
+          );
+        })}
+      </div>
+
+      {/* Narrator Scene-Setting Intro + Website Bell SFX Bar */}
+      {activeTab === "narrator" && (
+        <div
+          style={{
+            marginBottom: 16,
+            padding: "16px 18px",
+            borderRadius: 14,
+            border: "1px solid #cbd5e1",
+            background: "#f8fafc",
+            display: "flex",
+            flexWrap: "wrap",
+            alignItems: "center",
+            justifyContent: "space-between",
+            gap: 14,
+          }}
+        >
+          <div style={{ maxWidth: 680 }}>
+            <div style={{ fontSize: 13, fontWeight: 800, color: "#0f172a", marginBottom: 4 }}>
+              Scene Intro Pattern: Narrator Setup → Bell SFX
+            </div>
+            <div style={{ fontSize: 12, color: "#475569", lineHeight: 1.55 }}>
+              Example intro before Scene I: 「第7課 会話I。大学の食堂で、メイリンさんとサラさんが話しています。」 followed automatically by the chime below before Line 1 plays.
+            </div>
+          </div>
+
+          <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 8 }}>
+            <label htmlFor="narrator-bell-select" style={{ fontSize: 12, fontWeight: 700, color: "#334155" }}>
+              Bell / Chime SFX:
+            </label>
+            <select
+              id="narrator-bell-select"
+              value={selectedBellId}
+              onChange={(e) => setSelectedBellId(e.target.value)}
+              style={{
+                padding: "7px 10px",
+                borderRadius: 8,
+                border: "1px solid #cbd5e1",
+                background: "#fff",
+                color: "#0f172a",
+                fontSize: 12,
+                fontWeight: 600,
+              }}
+            >
+              {BELL_SFX_OPTIONS.map((b) => (
+                <option key={b.id} value={b.id}>
+                  {b.label}
+                </option>
+              ))}
+            </select>
+            <button
+              type="button"
+              onClick={() => playSpeakerClip(`bell:${activeBell.id}`, activeBell.url)}
+              style={{
+                padding: "7px 12px",
+                borderRadius: 8,
+                border: "1px solid #0284c7",
+                background: playingKey === `bell:${activeBell.id}` ? "#0284c7" : "#fff",
+                color: playingKey === `bell:${activeBell.id}` ? "#fff" : "#0369a1",
+                fontSize: 12,
+                fontWeight: 700,
+                cursor: "pointer",
+              }}
+            >
+              {playingKey === `bell:${activeBell.id}` ? "Stop Bell" : "Play Bell SFX"}
+            </button>
+          </div>
+        </div>
+      )}
+
       <div style={{ overflowX: "auto", border: "1px solid #e2e8f0", borderRadius: 14, background: "#fff" }}>
         <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 13 }}>
           <thead>
             <tr style={{ background: "#f1f5f9", textAlign: "left" }}>
-              <th style={{ padding: "12px 14px", borderBottom: "1px solid #e2e8f0", minWidth: 230 }}>Character & Sample Line</th>
+              <th style={{ padding: "12px 14px", borderBottom: "1px solid #e2e8f0", minWidth: 230 }}>Character &amp; Sample Line</th>
               {ENGINES.map((eng) => (
                 <th
                   key={eng}
@@ -526,7 +699,7 @@ export default function Quartet2VoiceSelectorPage() {
             </tr>
           </thead>
           <tbody>
-            {QUARTET2_CHARACTER_ROWS.map((row) => (
+            {visibleRows.map((row) => (
               <tr key={row.slug} style={{ borderBottom: "1px solid #f1f5f9" }}>
                 <td style={{ padding: "12px 14px", verticalAlign: "top" }}>
                   <div style={{ display: "flex", alignItems: "center", gap: 6, flexWrap: "wrap" }}>
@@ -640,6 +813,31 @@ export default function Quartet2VoiceSelectorPage() {
                         >
                           {isPlaying ? "Stop" : "Play"}
                         </button>
+                        {row.slug === "narrator" && (
+                          <button
+                            onClick={() =>
+                              playNarratorWithBell(
+                                `${playKey}:bell`,
+                                currentOption.demoUrl,
+                                activeBell.url
+                              )
+                            }
+                            style={{
+                              padding: "5px 10px",
+                              borderRadius: 7,
+                              border: `1px solid ${meta.border}`,
+                              background:
+                                playingKey === `${playKey}:bell` ? meta.btnActive : "#fff",
+                              color:
+                                playingKey === `${playKey}:bell` ? "#fff" : meta.text,
+                              fontWeight: 600,
+                              fontSize: 12,
+                              cursor: "pointer",
+                            }}
+                          >
+                            {playingKey === `${playKey}:bell` ? "Stop" : "Voice → Bell"}
+                          </button>
+                        )}
                         <button
                           onClick={() => toggleEngine(row.character, eng)}
                           style={{

@@ -671,9 +671,15 @@ describe("Textbooks UI Routes (/books & /books/[bookId]/[lesson])", () => {
       const practiceTab = await screen.findByRole("button", { name: /練習 Practice/i });
       fireEvent.click(practiceTab);
 
-      // Verify practice header and sections
+      // Verify practice header and sections (minimized by default until clicked)
       expect(await screen.findByText(/練習 Practice Drills/i)).toBeTruthy();
       expect(screen.getAllByText(/Part I/i).length).toBeGreaterThan(0);
+      const partHeader = screen
+        .getAllByRole("button", { name: /Part I\b/i })
+        .find((el) => el.hasAttribute("aria-expanded"))!;
+      expect(partHeader.getAttribute("aria-expanded")).toBe("false");
+      fireEvent.click(partHeader);
+      expect(partHeader.getAttribute("aria-expanded")).toBe("true");
       expect(screen.getAllByText(/たけしさん/i).length).toBeGreaterThan(0);
 
       // Reveal model answers
@@ -752,6 +758,12 @@ describe("Textbooks UI Routes (/books & /books/[bookId]/[lesson])", () => {
       const practiceTab = await screen.findByRole("button", { name: /練習 Practice/i });
       fireEvent.click(practiceTab);
 
+      // Expand Part I
+      const partHeader = (await screen.findAllByRole("button", { name: /Part I\b/i })).find((el) =>
+        el.hasAttribute("aria-expanded")
+      )!;
+      fireEvent.click(partHeader);
+
       // Submit an incorrect answer on first item
       const input = (await screen.findAllByPlaceholderText(/Type Japanese response to check/i))[0];
       fireEvent.change(input, { target: { value: "まちがえた" } });
@@ -800,6 +812,11 @@ describe("Textbooks UI Routes (/books & /books/[bookId]/[lesson])", () => {
       const imeBtn = await screen.findByRole("button", { name: /Romaji IME: ON/i });
       expect(imeBtn).toBeTruthy();
 
+      const partHeader = screen
+        .getAllByRole("button", { name: /Part I\b/i })
+        .find((el) => el.hasAttribute("aria-expanded"))!;
+      fireEvent.click(partHeader);
+
       const inputs = screen.getAllByPlaceholderText(/Type Japanese response to check/i);
       const firstInput = inputs[0] as HTMLInputElement;
 
@@ -823,6 +840,11 @@ describe("Textbooks UI Routes (/books & /books/[bookId]/[lesson])", () => {
       const practiceTab = await screen.findByRole("button", { name: /練習 Practice/i });
       fireEvent.click(practiceTab);
 
+      const partHeader = (await screen.findAllByRole("button", { name: /Part I\b/i })).find((el) =>
+        el.hasAttribute("aria-expanded")
+      )!;
+      fireEvent.click(partHeader);
+
       const inputs = screen.getAllByPlaceholderText(/Type Japanese response to check/i);
       const firstInput = inputs[0] as HTMLInputElement;
 
@@ -844,6 +866,12 @@ describe("Textbooks UI Routes (/books & /books/[bookId]/[lesson])", () => {
 
       const practiceTab = await screen.findByRole("button", { name: /練習 Practice/i });
       fireEvent.click(practiceTab);
+
+      // Expand Part I before making mistake on first item
+      const partHeader = (await screen.findAllByRole("button", { name: /Part I\b/i })).find((el) =>
+        el.hasAttribute("aria-expanded")
+      )!;
+      fireEvent.click(partHeader);
 
       // Make mistake on first item
       const input = screen.getAllByPlaceholderText(/Type Japanese response to check/i)[0];
@@ -1354,6 +1382,17 @@ describe("Textbooks UI Routes (/books & /books/[bookId]/[lesson])", () => {
       // Verify Part filter dropdown
       expect(screen.getByLabelText("Filter practice sections by part")).toBeTruthy();
 
+      // Verify practice section headers are minimized by default and maximize on header click
+      expect(screen.queryAllByRole("button", { name: /Check Section/i }).length).toBe(0);
+      const partHeaderBtn = screen
+        .getAllByRole("button", { name: /Part I\b/i })
+        .find((el) => el.hasAttribute("aria-expanded"));
+      expect(partHeaderBtn).toBeTruthy();
+      expect(partHeaderBtn!.getAttribute("aria-expanded")).toBe("false");
+      fireEvent.click(partHeaderBtn!);
+      expect(partHeaderBtn!.getAttribute("aria-expanded")).toBe("true");
+      expect(screen.getAllByRole("button", { name: /Check Section/i }).length).toBe(1);
+
       // Enter input in the first exercise
       const inputs = screen.getAllByPlaceholderText(/Type Japanese response to check/i);
       expect(inputs.length).toBeGreaterThan(0);
@@ -1374,6 +1413,11 @@ describe("Textbooks UI Routes (/books & /books/[bookId]/[lesson])", () => {
       if (chartToggles.length > 0) {
         fireEvent.click(chartToggles[0]);
       }
+
+      // Clicking the part header again minimizes it back
+      fireEvent.click(partHeaderBtn!);
+      expect(partHeaderBtn!.getAttribute("aria-expanded")).toBe("false");
+      expect(screen.queryAllByRole("button", { name: /Check Section/i }).length).toBe(0);
 
       // Switch between Worksheet View and Workbook Drill Mode
       const drillModeBtn = screen.getByRole("button", { name: /Workbook Drill Mode/i });
@@ -1397,23 +1441,32 @@ describe("Textbooks UI Routes (/books & /books/[bookId]/[lesson])", () => {
       expect(readingTab).toBeTruthy();
       fireEvent.click(readingTab);
 
-      // Verify Reading Workspace renders Lesson 1 title & Warmup
+      // Toggle English translations off and back on (directly on reading material)
+      fireEvent.click(await screen.findByRole("button", { name: /Hide English/i }));
+      expect(screen.queryByText(/what foreign travelers/i)).toBeNull();
+      fireEvent.click(screen.getByRole("button", { name: /Show English/i }));
+      expect(screen.getByText(/what foreign travelers/i)).toBeTruthy();
+
+      // Questions & warmup are hidden by default until clicking Show Questions & Answers
+      expect(screen.queryByText(/読むときのポイント/i)).toBeNull();
+      expect(screen.queryByRole("button", { name: /Check Answers/i })).toBeNull();
+
+      fireEvent.click(screen.getByRole("button", { name: /Show Questions & Answers/i }));
+
+      // Switch to Focus & Warm-up tab and verify Lesson 1 Warmup
+      fireEvent.click(screen.getByRole("tab", { name: /Focus & Warm-up/i }));
       expect(await screen.findByText(/読むときのポイント/i)).toBeTruthy();
       expect(screen.getByText(/1\. 考えてみましょう/i)).toBeTruthy();
 
-      // Click word bank chip for first blank (重ねて) and check answers
+      // Switch to Vocabulary Check tab, click word bank chip (重ねて), and check answers
+      fireEvent.click(screen.getByRole("tab", { name: /Vocabulary Check/i }));
       const kasaneChip = screen.getByRole("button", { name: /オ\.\s*重ねて/i });
       fireEvent.click(kasaneChip);
       fireEvent.click(screen.getByRole("button", { name: /Check Answers/i }));
       expect(await screen.findByText(/1 \/ 8 Correct/i)).toBeTruthy();
 
-      // Toggle English translations off and back on
-      fireEvent.click(screen.getByRole("button", { name: /Hide English/i }));
-      expect(screen.queryByText(/what foreign travelers/i)).toBeNull();
-      fireEvent.click(screen.getByRole("button", { name: /Show English/i }));
-      expect(screen.getByText(/what foreign travelers/i)).toBeTruthy();
-
-      // Test Comprehension ○/× and Model Answer reveal
+      // Switch to Comprehension Q&A tab and test ○/× + Model Answer reveal
+      fireEvent.click(screen.getByRole("tab", { name: /Comprehension Q&A/i }));
       const circleButtons = screen.getAllByRole("button", { name: "○" });
       expect(circleButtons.length).toBeGreaterThan(0);
       fireEvent.click(circleButtons[0]);

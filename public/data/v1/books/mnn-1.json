@@ -761,7 +761,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l1-scene-i-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "アイエムシーで、山田さんが佐藤さんに新しく来たミラーさんを紹介しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l1-scene-i-intro.opus",
+          "introEn": "At IMC, Mr. Yamada is introducing Mr. Miller, the new employee, to Mr. Sato.",
+          "hasAudio": true
         },
         {
           "id": "l1-scene-ii",
@@ -816,7 +820,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l1-scene-ii-5.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "練習シー、1番。自分の名前や国について自己紹介をしています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l1-scene-ii-intro.opus",
+          "introEn": "Exercise C, No. 1. The student is introducing themselves, mentioning their name and country.",
+          "hasAudio": true
         },
         {
           "id": "l1-scene-iii",
@@ -887,7 +895,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l1-scene-iii-7.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "練習シー、2番。相手の名前を聞いたり、聞き返したりしています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l1-scene-iii-intro.opus",
+          "introEn": "Exercise C, No. 2. The speaker is asking for the other person’s name and asking them to repeat it.",
+          "hasAudio": true
         },
         {
           "id": "l1-scene-iv",
@@ -958,7 +970,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l1-scene-iv-7.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "練習シー、3番。新しい同僚を会社の人に紹介しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l1-scene-iv-intro.opus",
+          "introEn": "Exercise C, No. 3. Introducing a new colleague to coworkers.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -2845,7 +2861,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l2-scene-i-5.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "サントスさんが、隣に引っ越してきた山田さんの部屋を訪ねて挨拶をしています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l2-scene-i-intro.opus",
+          "introEn": "Mr. Santos is visiting Mr. Yamada, who just moved in next door, to say hello.",
+          "hasAudio": true
         },
         {
           "id": "l2-scene-ii",
@@ -2916,7 +2936,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l2-scene-ii-7.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "練習シー、1番。相手に、コーヒーやチョコレートのお土産を渡しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l2-scene-ii-intro.opus",
+          "introEn": "Exercise C, No. 1. The speaker is giving the other person souvenirs such as coffee and chocolate.",
+          "hasAudio": true
         },
         {
           "id": "l2-scene-iii",
@@ -2995,7 +3019,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l2-scene-iii-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "練習シー、2番。それが何の本やCDなのか尋ねています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l2-scene-iii-intro.opus",
+          "introEn": "Exercise C, No. 2. The speaker is asking what kind of book or CD it is.",
+          "hasAudio": true
         },
         {
           "id": "l2-scene-iv",
@@ -3066,7 +3094,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l2-scene-iv-7.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "練習シー、3番。オフィスで、傘やノートが誰のものか確認しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l2-scene-iv-intro.opus",
+          "introEn": "Exercise C, No. 3. In the office, they are checking whose umbrella and notebook these are.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -4392,7 +4424,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l3-scene-i-10.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "デパートで、マリアさんがワイン売り場の場所を聞いて買い物をしています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l3-scene-i-intro.opus",
+          "introEn": "At the department store, Maria is shopping and asks where the wine section is.",
+          "hasAudio": true
         },
         {
           "id": "l3-scene-ii",
@@ -4471,7 +4507,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l3-scene-ii-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "練習シー、1番。トイレや電話などの場所を尋ねています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l3-scene-ii-intro.opus",
+          "introEn": "Practice Sheet 1, Question 1. This asks for the location of places such as the restroom or the phone.",
+          "hasAudio": true
         },
         {
           "id": "l3-scene-iii",
@@ -4558,7 +4598,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l3-scene-iii-9.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "練習シー、2番。相手の国や出身地を丁寧に尋ねています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l3-scene-iii-intro.opus",
+          "introEn": "Exercise C, No. 2. This example politely asks about the other person’s country or hometown.",
+          "hasAudio": true
         },
         {
           "id": "l3-scene-iv",
@@ -4661,7 +4705,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l3-scene-iv-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "練習シー、3番。コーヒーやネクタイがどこの国のものか尋ねています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l3-scene-iv-intro.opus",
+          "introEn": "Exercise C, No. 3. It asks which country coffee and neckties come from.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -6276,7 +6324,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l4-scene-i-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "ミラーさんが佐藤さんにレストランの電話番号を聞いて、営業時間を確認しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l4-scene-i-intro.opus",
+          "introEn": "Mr. Miller is asking Mr. Sato for the restaurant’s phone number and checking its hours of operation.",
+          "hasAudio": true
         },
         {
           "id": "l4-scene-ii",
@@ -6403,7 +6455,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l4-scene-ii-14.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "練習シー、1番。美術館や郵便局の営業時間と休みを尋ねています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l4-scene-ii-intro.opus",
+          "introEn": "Exercise C, No. 1. This example shows how to ask about the opening hours and days off at an art museum or post office.",
+          "hasAudio": true
         },
         {
           "id": "l4-scene-iii",
@@ -6530,7 +6586,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l4-scene-iii-14.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "練習シー、2番。試験や会議が何時に始まって終わるのか尋ねています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l4-scene-iii-intro.opus",
+          "introEn": "Exercise C, No. 2. This asks what time an exam or meeting starts and ends.",
+          "hasAudio": true
         },
         {
           "id": "l4-scene-iv",
@@ -6633,7 +6693,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l4-scene-iv-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "練習シー、3番。昨夜遅くまで勉強したことや、何時に寝たか話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l4-scene-iv-intro.opus",
+          "introEn": "Exercise C, No. 3. They are talking about how they studied late into the night last night and what time they went to bed.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -8476,7 +8540,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l5-scene-i-9.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "サントスさんが、駅員や周りの人に甲子園までの切符の値段や電車を確認しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l5-scene-i-intro.opus",
+          "introEn": "Mr. Santos is asking the station attendant and people around him about the price of a ticket to Koshien and which train to take.",
+          "hasAudio": true
         },
         {
           "id": "l5-scene-ii",
@@ -8579,7 +8647,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l5-scene-ii-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "練習シー、1番。日曜日の予定について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l5-scene-ii-intro.opus",
+          "introEn": "Exercise C, No. 1. They are talking about their plans for Sunday.",
+          "hasAudio": true
         },
         {
           "id": "l5-scene-iii",
@@ -8706,7 +8778,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l5-scene-iii-14.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "練習シー、2番。東京へ行ったお土産を渡し、誰とどうやって行ったか話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l5-scene-iii-intro.opus",
+          "introEn": "Exercise C, No. 2. The speaker is handing out souvenirs from a trip to Tokyo and talking about who they went with and how they got there.",
+          "hasAudio": true
         },
         {
           "id": "l5-scene-iv",
@@ -8809,7 +8885,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l5-scene-iv-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "練習シー、3番。相手の国や、日本へ来た時期について尋ねています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l5-scene-iv-intro.opus",
+          "introEn": "Exercise C, No. 3. This asks about the other person’s country and when they came to Japan.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -10672,7 +10752,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l6-scene-i-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "佐藤さんとミラーさんが、大阪城のお花見について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l6-scene-i-intro.opus",
+          "introEn": "Mr. Sato and Mr. Miller are talking about cherry blossom viewing at Osaka Castle.",
+          "hasAudio": true
         },
         {
           "id": "l6-scene-ii",
@@ -10775,7 +10859,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l6-scene-ii-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "日曜日何をしていたかについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l6-scene-ii-intro.opus",
+          "introEn": "They are talking about what they did on Sunday.",
+          "hasAudio": true
         },
         {
           "id": "l6-scene-iii",
@@ -10878,7 +10966,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l6-scene-iii-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "買い物や昼食をどこで済ませているかについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l6-scene-iii-intro.opus",
+          "introEn": "They are talking about where they do their shopping and have lunch.",
+          "hasAudio": true
         },
         {
           "id": "l6-scene-iv",
@@ -10981,7 +11073,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l6-scene-iv-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "テニスや映画に誘い合っています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l6-scene-iv-intro.opus",
+          "introEn": "We take turns inviting each other to play tennis or go to the movies.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -12559,7 +12655,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l7-scene-i-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "サントスさん夫妻が山田さんの家を訪ねています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l7-scene-i-intro.opus",
+          "introEn": "Mr. and Mrs. Santos are visiting Mr. Yamada’s house.",
+          "hasAudio": true
         },
         {
           "id": "l7-scene-ii",
@@ -12662,7 +12762,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l7-scene-ii-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "文房具の名前を日本語で確認しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l7-scene-ii-intro.opus",
+          "introEn": "I am checking the names of stationery items in Japanese.",
+          "hasAudio": true
         },
         {
           "id": "l7-scene-iii",
@@ -12741,7 +12845,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l7-scene-iii-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "身の回りの品について、誰からもらったか話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l7-scene-iii-intro.opus",
+          "introEn": "I’m talking about the items I have and who gave them to me.",
+          "hasAudio": true
         },
         {
           "id": "l7-scene-iv",
@@ -12844,7 +12952,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l7-scene-iv-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "映画や宿題をもう済ませたかどうか確認しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l7-scene-iv-intro.opus",
+          "introEn": "I’m checking to see if they’ve already finished watching the movie or doing their homework.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -14787,7 +14899,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l8-scene-i-9.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "サントスさんと山田さん夫妻が日本での生活について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l8-scene-i-intro.opus",
+          "introEn": "Mr. and Mrs. Santos and Mr. and Mrs. Yamada are talking about their lives in Japan.",
+          "hasAudio": true
         },
         {
           "id": "l8-scene-ii",
@@ -14890,7 +15006,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l8-scene-ii-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "最近の生活や仕事の様子について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l8-scene-ii-intro.opus",
+          "introEn": "They are talking about their recent lives and work situations.",
+          "hasAudio": true
         },
         {
           "id": "l8-scene-iii",
@@ -14993,7 +15113,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l8-scene-iii-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "店員に商品を見せてもらうよう頼んでいます。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l8-scene-iii-intro.opus",
+          "introEn": "I am asking the clerk to show me the product.",
+          "hasAudio": true
         },
         {
           "id": "l8-scene-iv",
@@ -15096,7 +15220,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l8-scene-iv-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "先週行った場所について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l8-scene-iv-intro.opus",
+          "introEn": "They are talking about the places they visited last week.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -16566,7 +16694,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l9-scene-i-10.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "ミラーさんがコンサートに誘い、木村さんが断っています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l9-scene-i-intro.opus",
+          "introEn": "Mr. Miller invited Mr. Kimura to a concert, and Mr. Kimura declined.",
+          "hasAudio": true
         },
         {
           "id": "l9-scene-ii",
@@ -16669,7 +16801,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l9-scene-ii-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "好きな食べ物やスポーツについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l9-scene-ii-intro.opus",
+          "introEn": "They are talking about their favorite foods and sports.",
+          "hasAudio": true
         },
         {
           "id": "l9-scene-iii",
@@ -16772,7 +16908,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l9-scene-iii-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "持ち物を借りられるかどうか尋ねています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l9-scene-iii-intro.opus",
+          "introEn": "They are asking if they can borrow something.",
+          "hasAudio": true
         },
         {
           "id": "l9-scene-iv",
@@ -16899,7 +17039,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l9-scene-iv-14.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "もらったチケットを使って誘い合わせています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l9-scene-iv-intro.opus",
+          "introEn": "We’re getting together using the tickets we received.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -18552,7 +18696,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l10-scene-i-6.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "ミラーさんがアジアストアの場所を尋ね、買い物をしています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l10-scene-i-intro.opus",
+          "introEn": "Mr. Miller is asking for directions to the Asia Store and doing some shopping.",
+          "hasAudio": true
         },
         {
           "id": "l10-scene-ii",
@@ -18631,7 +18779,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l10-scene-ii-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "近くにある施設や場所について尋ねています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l10-scene-ii-intro.opus",
+          "introEn": "They are asking about nearby facilities and locations.",
+          "hasAudio": true
         },
         {
           "id": "l10-scene-iii",
@@ -18710,7 +18862,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l10-scene-iii-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "店員に売り場の場所を尋ねています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l10-scene-iii-intro.opus",
+          "introEn": "He is asking a store clerk where the sales floor is.",
+          "hasAudio": true
         },
         {
           "id": "l10-scene-iv",
@@ -18789,7 +18945,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l10-scene-iv-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "会場で知り合いの居場所を確認しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l10-scene-iv-intro.opus",
+          "introEn": "I’m checking where my acquaintance is at the venue.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -20338,7 +20498,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l11-scene-i-12.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "郵便局で、ワンさんがオーストラリア宛ての小包の送り方について局員と話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l11-scene-i-intro.opus",
+          "introEn": "At the post office, Mr. Wan is talking to a clerk about how to send a package to Australia.",
+          "hasAudio": true
         },
         {
           "id": "l11-scene-ii",
@@ -20417,7 +20581,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l11-scene-ii-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "カフェで、ミラーさんたちがいろいろな食べ物を注文しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l11-scene-ii-intro.opus",
+          "introEn": "At the café, Mr. Miller and his friends are ordering various foods.",
+          "hasAudio": true
         },
         {
           "id": "l11-scene-iii",
@@ -20496,7 +20664,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l11-scene-iii-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "家族の人数について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l11-scene-iii-intro.opus",
+          "introEn": "They are talking about the number of family members.",
+          "hasAudio": true
         },
         {
           "id": "l11-scene-iv",
@@ -20647,7 +20819,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l11-scene-iv-17.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "休み中の旅行の行き方や期間について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l11-scene-iv-intro.opus",
+          "introEn": "They are discussing travel plans and the duration of their trip during the break.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -22514,7 +22690,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l12-scene-i-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "アパートで、ミラーさんが管理人さんに祇園祭の写真を見せています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l12-scene-i-intro.opus",
+          "introEn": "In the apartment building, Mr. Miller is showing the building manager photos of the Gion Festival.",
+          "hasAudio": true
         },
         {
           "id": "l12-scene-ii",
@@ -22593,7 +22773,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l12-scene-ii-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "日本で初めて体験したことの感想について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l12-scene-ii-intro.opus",
+          "introEn": "I’m talking about my impressions of my first experience in Japan.",
+          "hasAudio": true
         },
         {
           "id": "l12-scene-iii",
@@ -22696,7 +22880,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l12-scene-iii-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "家を訪れた人に飲み物を勧めています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l12-scene-iii-intro.opus",
+          "introEn": "I am offering a drink to a visitor at my house.",
+          "hasAudio": true
         },
         {
           "id": "l12-scene-iv",
@@ -22799,7 +22987,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l12-scene-iv-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "旅行へ行く時期のおすすめについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l12-scene-iv-intro.opus",
+          "introEn": "They are discussing recommendations for the best time to go on a trip.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -24558,7 +24750,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l13-scene-i-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "レストランで、山田さんとミラーさんが昼ごはんの注文と支払いについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l13-scene-i-intro.opus",
+          "introEn": "At a restaurant, Mr. Yamada and Mr. Miller are discussing their lunch orders and payment.",
+          "hasAudio": true
         },
         {
           "id": "l13-scene-ii",
@@ -24637,7 +24833,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l13-scene-ii-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "テレビのインタビューで、今いちばん欲しいものについて答えています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l13-scene-ii-intro.opus",
+          "introEn": "In a TV interview, he is answering a question about what he wants most right now.",
+          "hasAudio": true
         },
         {
           "id": "l13-scene-iii",
@@ -24740,7 +24940,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l13-scene-iii-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "のどがかわいたので、近くの店へ行くことを提案しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l13-scene-iii-intro.opus",
+          "introEn": "I’m suggesting we go to a nearby store because I’m thirsty.",
+          "hasAudio": true
         },
         {
           "id": "l13-scene-iv",
@@ -24867,7 +25071,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l13-scene-iv-14.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "週末にどこへ行って何をしたかについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l13-scene-iv-intro.opus",
+          "introEn": "They are talking about where they went and what they did over the weekend.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -26461,7 +26669,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l14-scene-i-10.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "タクシーの中で、カリナさんが運転手に道を案内しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l14-scene-i-intro.opus",
+          "introEn": "In the taxi, Karina is giving the driver directions.",
+          "hasAudio": true
         },
         {
           "id": "l14-scene-ii",
@@ -26564,7 +26776,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l14-scene-ii-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "物を借りたり、ちょっとした手伝いをお願いしたりしています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l14-scene-ii-intro.opus",
+          "introEn": "I borrow things and ask people for small favors.",
+          "hasAudio": true
         },
         {
           "id": "l14-scene-iii",
@@ -26619,7 +26835,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l14-scene-iii-5.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "困っている人を見かけて、手伝いを申し出ています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l14-scene-iii-intro.opus",
+          "introEn": "When I see someone in trouble, I offer to help.",
+          "hasAudio": true
         },
         {
           "id": "l14-scene-iv",
@@ -26698,7 +26918,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l14-scene-iv-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "今何をしているかについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l14-scene-iv-intro.opus",
+          "introEn": "They are talking about what they are doing right now.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -28128,7 +28352,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l15-scene-i-6.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "映画を見たあとで、木村さんとミラーさんがそれぞれの家族について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l15-scene-i-intro.opus",
+          "introEn": "After watching the movie, Mr. Kimura and Mr. Miller are talking about their respective families.",
+          "hasAudio": true
         },
         {
           "id": "l15-scene-ii",
@@ -28255,7 +28483,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l15-scene-ii-14.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "カウンターで、カタログや地図を持って行っていいか尋ねています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l15-scene-ii-intro.opus",
+          "introEn": "At the counter, they are asking if it’s okay to take a catalog or a map.",
+          "hasAudio": true
         },
         {
           "id": "l15-scene-iii",
@@ -28358,7 +28590,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l15-scene-iii-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "知っている情報について尋ねたり答えたりしています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l15-scene-iii-intro.opus",
+          "introEn": "They are asking and answering questions about information they know.",
+          "hasAudio": true
         },
         {
           "id": "l15-scene-iv",
@@ -28485,7 +28721,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l15-scene-iv-14.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "インタビュー番組で、出身地や職業について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l15-scene-iv-intro.opus",
+          "introEn": "In an interview program, they are talking about where they are from and their occupations.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -30118,7 +30358,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l16-scene-i-10.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "銀行の窓口で、マリアさんが行員にＡＴＭの使い方について尋ねています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l16-scene-i-intro.opus",
+          "introEn": "At the bank counter, Maria is asking a teller how to use the ATM.",
+          "hasAudio": true
         },
         {
           "id": "l16-scene-ii",
@@ -30221,7 +30465,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l16-scene-ii-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "京都へ行った日のことについて、ミラーさんと山田さんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l16-scene-ii-intro.opus",
+          "introEn": "Mr. Miller and Mr. Yamada are talking about the day they went to Kyoto.",
+          "hasAudio": true
         },
         {
           "id": "l16-scene-iii",
@@ -30324,7 +30572,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l16-scene-iii-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "日本語の勉強を始めた時期について、山田さんとミラーさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l16-scene-iii-intro.opus",
+          "introEn": "Mr. Yamada and Mr. Miller are talking about when they started studying Japanese.",
+          "hasAudio": true
         },
         {
           "id": "l16-scene-iv",
@@ -30427,7 +30679,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l16-scene-iv-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "故郷の町の様子について、カリナさんと山田さんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l16-scene-iv-intro.opus",
+          "introEn": "Karina and Yamada are talking about what their hometowns are like.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -32075,7 +32331,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l17-scene-i-10.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "病院の診察室で、松本さんが医者に体の不調を伝えています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l17-scene-i-intro.opus",
+          "introEn": "In a hospital examination room, Mr. Matsumoto is telling the doctor about his physical symptoms.",
+          "hasAudio": true
         },
         {
           "id": "l17-scene-ii",
@@ -32130,7 +32390,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l17-scene-ii-5.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "治療が終わったあと、医者から患者へ注意事項が伝えられています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l17-scene-ii-intro.opus",
+          "introEn": "After the treatment is finished, the doctor gives the patient some precautions to follow.",
+          "hasAudio": true
         },
         {
           "id": "l17-scene-iii",
@@ -32209,7 +32473,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l17-scene-iii-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "予定があるため、誘いを丁寧に断る練習をしています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l17-scene-iii-intro.opus",
+          "introEn": "Since I have plans, I’m practicing how to politely decline invitations.",
+          "hasAudio": true
         },
         {
           "id": "l17-scene-iv",
@@ -32264,7 +32532,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l17-scene-iv-5.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "受付や病院で、必要な手続きについて説明を受けています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l17-scene-iv-intro.opus",
+          "introEn": "At the reception desk or at the hospital, I am receiving instructions on the necessary procedures.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -33765,7 +34037,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l18-scene-i-7.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "趣味の写真について、山田さんとサントスさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l18-scene-i-intro.opus",
+          "introEn": "Mr. Yamada and Mr. Santos are talking about photography as a hobby.",
+          "hasAudio": true
         },
         {
           "id": "l18-scene-ii",
@@ -33844,7 +34120,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l18-scene-ii-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "店の中で、さまざまなことが可能かどうか尋ねています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l18-scene-ii-intro.opus",
+          "introEn": "Inside the store, they are asking if various things are possible.",
+          "hasAudio": true
         },
         {
           "id": "l18-scene-iii",
@@ -33971,7 +34251,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l18-scene-iii-14.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "それぞれの趣味について、山田さんとミラーさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l18-scene-iii-intro.opus",
+          "introEn": "Mr. Yamada and Mr. Miller are talking about their respective hobbies.",
+          "hasAudio": true
         },
         {
           "id": "l18-scene-iv",
@@ -34050,7 +34334,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l18-scene-iv-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "資料のコピーや確認作業の順番について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l18-scene-iv-intro.opus",
+          "introEn": "They are discussing the order of copying documents and checking them.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -35338,7 +35626,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l19-scene-i-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "パーティーの席で、ダイエットと食べ物について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l19-scene-i-intro.opus",
+          "introEn": "At a party, they are talking about dieting and food.",
+          "hasAudio": true
         },
         {
           "id": "l19-scene-ii",
@@ -35465,7 +35757,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l19-scene-ii-14.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "これまでに経験したことについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l19-scene-ii-intro.opus",
+          "introEn": "I am talking about my past experiences.",
+          "hasAudio": true
         },
         {
           "id": "l19-scene-iii",
@@ -35592,7 +35888,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l19-scene-iii-14.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "もうすぐやってくる夏休みの予定について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l19-scene-iii-intro.opus",
+          "introEn": "They are talking about their plans for the upcoming summer vacation.",
+          "hasAudio": true
         },
         {
           "id": "l19-scene-iv",
@@ -35695,7 +35995,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l19-scene-iv-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "季節の移り変わりや、涼しくなったことについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l19-scene-iv-intro.opus",
+          "introEn": "They are talking about the changing seasons and how it has gotten cooler.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -37015,7 +37319,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l20-scene-i-9.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "小林さんとタワポンさんが、夏休みの予定についてカジュアルに話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l20-scene-i-intro.opus",
+          "introEn": "Mr. Kobayashi and Ms. Tawapon are having a casual conversation about their summer vacation plans.",
+          "hasAudio": true
         },
         {
           "id": "l20-scene-ii",
@@ -37142,7 +37450,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l20-scene-ii-14.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "初めての日本の食べ物について、友達同士で感想を話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l20-scene-ii-intro.opus",
+          "introEn": "Friends are sharing their impressions of Japanese food they’re trying for the first time.",
+          "hasAudio": true
         },
         {
           "id": "l20-scene-iii",
@@ -37245,7 +37557,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l20-scene-iii-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "友達をカジュアルに誘いながら、コーヒーや音楽について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l20-scene-iii-intro.opus",
+          "introEn": "They are casually inviting a friend out while talking about coffee and music.",
+          "hasAudio": true
         },
         {
           "id": "l20-scene-iv",
@@ -37348,7 +37664,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l20-scene-iv-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "友達同士で、住所の確認や漢字の読み方についてカジュアルに頼んでいます。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l20-scene-iv-intro.opus",
+          "introEn": "Friends are casually asking each other to confirm addresses and the readings of kanji.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -39128,7 +39448,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l21-scene-i-9.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "松本さんとサントスさんが、今夜のサッカーの試合や仕事について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l21-scene-i-intro.opus",
+          "introEn": "Mr. Matsumoto and Mr. Santos are talking about tonight’s soccer game and work.",
+          "hasAudio": true
         },
         {
           "id": "l21-scene-ii",
@@ -39231,7 +39555,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l21-scene-ii-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "インターネットや新空港について、自分の意見を話し合っています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l21-scene-ii-intro.opus",
+          "introEn": "They are discussing their opinions about the Internet and the new airport.",
+          "hasAudio": true
         },
         {
           "id": "l21-scene-iii",
@@ -39310,7 +39638,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l21-scene-iii-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "遊園地でのアナウンスについて、何と言っていたか尋ね合っています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l21-scene-iii-intro.opus",
+          "introEn": "They are asking each other what the announcement at the amusement park said.",
+          "hasAudio": true
         },
         {
           "id": "l21-scene-iv",
@@ -39389,7 +39721,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l21-scene-iv-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "大阪の天神祭や京都の祇園祭について、期待を込めて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l21-scene-iv-intro.opus",
+          "introEn": "They are talking about the Tenjin Festival in Osaka and the Gion Festival in Kyoto with great anticipation.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -40651,7 +40987,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l22-scene-i-7.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "不動産屋で、ワンさんがどんな部屋を探しているか希望を伝えています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l22-scene-i-intro.opus",
+          "introEn": "At the real estate agency, Mr. Wan is explaining what kind of apartment he is looking for.",
+          "hasAudio": true
         },
         {
           "id": "l22-scene-ii",
@@ -40754,7 +41094,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l22-scene-ii-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "身につけている物などを手がかりに、オフィスにいる人物について尋ねています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l22-scene-ii-intro.opus",
+          "introEn": "Using items they are wearing as clues, the speaker is asking about the person in the office.",
+          "hasAudio": true
         },
         {
           "id": "l22-scene-iii",
@@ -40833,7 +41177,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l22-scene-iii-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "オフィスの中で、必要なカタログや書類がどこにあるか尋ねています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l22-scene-iii-intro.opus",
+          "introEn": "In the office, they are asking where the necessary catalogs and documents are located.",
+          "hasAudio": true
         },
         {
           "id": "l22-scene-iv",
@@ -40936,7 +41284,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l22-scene-iv-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "成人の日を祝いながら、どんな仕事や会社に入りたいか話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l22-scene-iv-intro.opus",
+          "introEn": "While celebrating Adult’s Day, they are talking about what kind of job or company they’d like to work for.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -42486,7 +42838,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l23-scene-i-7.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "カリナさんが図書館に電話をして、行き方や本を借りる手順について尋ねています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l23-scene-i-intro.opus",
+          "introEn": "Karina is calling the library to ask for directions and how to borrow books.",
+          "hasAudio": true
         },
         {
           "id": "l23-scene-ii",
@@ -42613,7 +42969,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l23-scene-ii-14.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "友人の記念日にお祝いとして何を贈るべきか、同僚に相談しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l23-scene-ii-intro.opus",
+          "introEn": "I’m asking my coworker for advice on what to give my friend as a gift to celebrate their special occasion.",
+          "hasAudio": true
         },
         {
           "id": "l23-scene-iii",
@@ -42692,7 +43052,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l23-scene-iii-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "オフィスのコピー機でサイズを変えたいとき、どう操作するか尋ねています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l23-scene-iii-intro.opus",
+          "introEn": "They are asking how to adjust the paper size on the office copier.",
+          "hasAudio": true
         },
         {
           "id": "l23-scene-iv",
@@ -42819,7 +43183,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l23-scene-iv-14.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "道すがら、近くにある銀行や郵便局への行き方を尋ねています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l23-scene-iv-intro.opus",
+          "introEn": "Along the way, they are asking for directions to a nearby bank or post office.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -43838,7 +44206,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l24-scene-i-10.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "カリナさんが、日曜日に引っ越しをするワンさんの手伝いを申し出ています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l24-scene-i-intro.opus",
+          "introEn": "Karina has offered to help Wan, who is moving on Sunday.",
+          "hasAudio": true
         },
         {
           "id": "l24-scene-ii",
@@ -43917,7 +44289,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l24-scene-ii-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "すてきなかばんについて、家族の誰にもらったのか話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l24-scene-ii-intro.opus",
+          "introEn": "She is talking about a lovely bag and who in her family gave it to her.",
+          "hasAudio": true
         },
         {
           "id": "l24-scene-iii",
@@ -44020,7 +44396,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l24-scene-iii-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "パーティーの準備について、誰に何をやってもらったか確認し合っています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l24-scene-iii-intro.opus",
+          "introEn": "We’re checking with each other to see who did what in preparation for the party.",
+          "hasAudio": true
         },
         {
           "id": "l24-scene-iv",
@@ -44147,7 +44527,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l24-scene-iv-14.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "ホームステイの思い出について、ホストファミリーが何をしてくれたか話しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l24-scene-iv-intro.opus",
+          "introEn": "I’m talking about my memories of my homestay and what my host family did for me.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -45180,7 +45564,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l25-scene-i-9.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "東京へ転勤するミラーさんの送別会で、みんながこれまでの感謝を伝えています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l25-scene-i-intro.opus",
+          "introEn": "At a farewell party for Mr. Miller, who is being transferred to Tokyo, everyone is expressing their gratitude for everything he has done so far.",
+          "hasAudio": true
         },
         {
           "id": "l25-scene-ii",
@@ -45283,7 +45671,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l25-scene-ii-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "あした時間が空いたら、ジャズを聴きに行かないかと誘っています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l25-scene-ii-intro.opus",
+          "introEn": "I’m asking if they’d like to go listen to some jazz tomorrow if they have some free time.",
+          "hasAudio": true
         },
         {
           "id": "l25-scene-iii",
@@ -45386,7 +45778,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l25-scene-iii-11.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "会議室から佐藤さんに電話をして、来客があった際の連絡を頼んでいます。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l25-scene-iii-intro.opus",
+          "introEn": "I called Mr. Sato from the conference room and asked him to let me know if we have any visitors.",
+          "hasAudio": true
         },
         {
           "id": "l25-scene-iv",
@@ -45465,7 +45861,11 @@
               "audioSrc": "/audio/books/dialogues/mnn-1/l25-scene-iv-8.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "来週の屋外イベントについて、雨が降った場合どうなるか確認しています。",
+          "introAudioSrc": "/audio/books/dialogues/mnn-1/l25-scene-iv-intro.opus",
+          "introEn": "We are checking what will happen if it rains during next week’s outdoor event.",
+          "hasAudio": true
         }
       ],
       "practice": [

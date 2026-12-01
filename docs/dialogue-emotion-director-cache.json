@@ -11058,5 +11058,1517 @@
     "speedScale": 1.0,
     "intonationScale": 1.2,
     "tempoDynamicsScale": 1.1
+  },
+  "genki-2:l20-scene-ii-5": {
+    "style": "warm",
+    "phrasedJa": "じゃあ、一緒に店まで行きましょう。",
+    "speedScale": 0.98,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
+  },
+  "genki-2:l20-scene-ii-7": {
+    "style": "warm",
+    "phrasedJa": "ありがとう。",
+    "speedScale": 0.96,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l1-scene-ii-4": {
+    "style": "cheerful",
+    "phrasedJa": "初めまして。カリナです。インドネシアから来ました。どうぞよろしく。",
+    "speedScale": 0.98,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l1-scene-iii-1": {
+    "style": "normal",
+    "phrasedJa": "イーです。",
+    "speedScale": 1.0,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l1-scene-iii-3": {
+    "style": "normal",
+    "phrasedJa": "いいえ、イーです。",
+    "speedScale": 0.95,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l2-scene-ii-4": {
+    "style": "warm",
+    "phrasedJa": "あのう、これ、お土産です。",
+    "speedScale": 0.95,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l2-scene-ii-6": {
+    "style": "cheerful",
+    "phrasedJa": "チョコレートです。どうぞ。",
+    "speedScale": 1.0,
+    "intonationScale": 1.22,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l2-scene-iv-7": {
+    "style": "cheerful",
+    "phrasedJa": "あ、わたしのです。ありがとうございます。",
+    "speedScale": 0.98,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.12
+  },
+  "mnn-1:l3-scene-ii-6": {
+    "style": "normal",
+    "phrasedJa": "すみません。かばん売り場はどこですか。",
+    "speedScale": 0.95,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l3-scene-ii-8": {
+    "style": "cheerful",
+    "phrasedJa": "どうも。",
+    "speedScale": 1.0,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l4-scene-ii-5": {
+    "style": "normal",
+    "phrasedJa": "郵便局は何時から何時までですか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l4-scene-ii-7": {
+    "style": "normal",
+    "phrasedJa": "休みは何曜日ですか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l4-scene-ii-9": {
+    "style": "warm",
+    "phrasedJa": "どうも。",
+    "speedScale": 0.95,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-1:l4-scene-iii-10": {
+    "style": "normal",
+    "phrasedJa": "映画は何時からですか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.22,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l4-scene-iii-12": {
+    "style": "normal",
+    "phrasedJa": "何時に終わりますか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.02
+  },
+  "mnn-1:l4-scene-iii-14": {
+    "style": "warm",
+    "phrasedJa": "そうですか。どうも。",
+    "speedScale": 0.94,
+    "intonationScale": 1.08,
+    "tempoDynamicsScale": 0.96
+  },
+  "mnn-1:l4-scene-iv-0": {
+    "style": "normal",
+    "phrasedJa": "きのう12時まで勉強しました。",
+    "speedScale": 0.96,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l4-scene-iv-2": {
+    "style": "normal",
+    "phrasedJa": "1時に寝ました。",
+    "speedScale": 0.95,
+    "intonationScale": 1.02,
+    "tempoDynamicsScale": 0.98
+  },
+  "mnn-1:l5-scene-ii-0": {
+    "style": "cheerful",
+    "phrasedJa": "あしたは日曜日ですね。",
+    "speedScale": 1.0,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l5-scene-ii-2": {
+    "style": "cheerful",
+    "phrasedJa": "わたしは大阪城へ行きます。タワポンさんは？",
+    "speedScale": 1.02,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l5-scene-ii-4": {
+    "style": "cheerful",
+    "phrasedJa": "あしたは日曜日ですね。",
+    "speedScale": 1.0,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l5-scene-ii-6": {
+    "style": "cheerful",
+    "phrasedJa": "わたしは美術館へ行きます。ミラーさんは？",
+    "speedScale": 1.02,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l5-scene-iv-5": {
+    "style": "normal",
+    "phrasedJa": "インドネシアです。",
+    "speedScale": 0.96,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l5-scene-iv-7": {
+    "style": "normal",
+    "phrasedJa": "先月の10日に来ました。",
+    "speedScale": 0.95,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l6-scene-ii-5": {
+    "style": "cheerful",
+    "phrasedJa": "日本語を勉強しました。それから友達に会いました。田中さんは？",
+    "speedScale": 1.02,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l6-scene-ii-7": {
+    "style": "cheerful",
+    "phrasedJa": "京都ですか。いいですね。",
+    "speedScale": 1.04,
+    "intonationScale": 1.3,
+    "tempoDynamicsScale": 1.2
+  },
+  "mnn-1:l6-scene-iv-5": {
+    "style": "cheerful",
+    "phrasedJa": "ええ、いいですね。",
+    "speedScale": 1.03,
+    "intonationScale": 1.28,
+    "tempoDynamicsScale": 1.18
+  },
+  "mnn-1:l6-scene-iv-7": {
+    "style": "normal",
+    "phrasedJa": "わかりました。",
+    "speedScale": 0.95,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l7-scene-ii-8": {
+    "style": "normal",
+    "phrasedJa": "これは日本語で何ですか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l7-scene-ii-10": {
+    "style": "cheerful",
+    "phrasedJa": "セ・ロ・テ・ー・プですか。",
+    "speedScale": 0.95,
+    "intonationScale": 1.3,
+    "tempoDynamicsScale": 1.12
+  },
+  "mnn-1:l7-scene-iv-0": {
+    "style": "normal",
+    "phrasedJa": "もうあの映画を見ましたか。",
+    "speedScale": 0.97,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l7-scene-iv-2": {
+    "style": "cheerful",
+    "phrasedJa": "じゃ、いっしょに見ませんか。",
+    "speedScale": 1.02,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l7-scene-iv-8": {
+    "style": "normal",
+    "phrasedJa": "もう宿題をしましたか。",
+    "speedScale": 0.97,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l7-scene-iv-10": {
+    "style": "cheerful",
+    "phrasedJa": "じゃ、いっしょにしませんか。",
+    "speedScale": 1.02,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l8-scene-ii-9": {
+    "style": "cheerful",
+    "phrasedJa": "はい、元気です。",
+    "speedScale": 1.0,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l8-scene-ii-11": {
+    "style": "normal",
+    "phrasedJa": "そうですね。古いですが、便利です。",
+    "speedScale": 0.95,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l8-scene-iii-4": {
+    "style": "normal",
+    "phrasedJa": "すみません。その靴を見せてください。",
+    "speedScale": 0.96,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l8-scene-iii-6": {
+    "style": "normal",
+    "phrasedJa": "いいえ、その黒い靴です。",
+    "speedScale": 0.98,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l8-scene-iv-4": {
+    "style": "normal",
+    "phrasedJa": "先週長崎へ行きました。",
+    "speedScale": 1.0,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l8-scene-iv-6": {
+    "style": "cheerful",
+    "phrasedJa": "おもしろい所ですよ。写真を見ますか。",
+    "speedScale": 1.04,
+    "intonationScale": 1.28,
+    "tempoDynamicsScale": 1.2
+  },
+  "mnn-1:l9-scene-ii-9": {
+    "style": "cheerful",
+    "phrasedJa": "ええ、好きです。",
+    "speedScale": 1.02,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l9-scene-ii-11": {
+    "style": "cheerful",
+    "phrasedJa": "いいですね。",
+    "speedScale": 1.04,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l9-scene-iii-1": {
+    "style": "normal",
+    "phrasedJa": "ええ、ありますよ。",
+    "speedScale": 0.98,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l9-scene-iii-3": {
+    "style": "warm",
+    "phrasedJa": "いいですよ。どうぞ。",
+    "speedScale": 0.96,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l9-scene-iii-8": {
+    "style": "normal",
+    "phrasedJa": "すみません。辞書、ありますか。",
+    "speedScale": 0.95,
+    "intonationScale": 1.22,
+    "tempoDynamicsScale": 1.08
+  },
+  "mnn-1:l9-scene-iii-10": {
+    "style": "normal",
+    "phrasedJa": "ちょっと貸してください。",
+    "speedScale": 0.94,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.02
+  },
+  "mnn-1:l9-scene-iv-10": {
+    "style": "cheerful",
+    "phrasedJa": "映画のチケットをもらいました。いっしょに行きませんか。",
+    "speedScale": 1.05,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.2
+  },
+  "mnn-1:l9-scene-iv-12": {
+    "style": "normal",
+    "phrasedJa": "来週の土曜日です。",
+    "speedScale": 0.98,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l9-scene-iv-14": {
+    "style": "calm",
+    "phrasedJa": "そうですか。",
+    "speedScale": 0.94,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-1:l10-scene-ii-3": {
+    "style": "normal",
+    "phrasedJa": "あのう、近くにコンビニがありますか。",
+    "speedScale": 0.95,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l10-scene-ii-5": {
+    "style": "cheerful",
+    "phrasedJa": "わかりました。ありがとうございました。",
+    "speedScale": 1.0,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l11-scene-i-5": {
+    "style": "normal",
+    "phrasedJa": "はい。船便ですか、航空便ですか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l11-scene-i-7": {
+    "style": "normal",
+    "phrasedJa": "7,600円です。",
+    "speedScale": 1.0,
+    "intonationScale": 1.0,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-1:l11-scene-i-9": {
+    "style": "normal",
+    "phrasedJa": "3,450円です。",
+    "speedScale": 1.0,
+    "intonationScale": 1.0,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-1:l11-scene-i-11": {
+    "style": "normal",
+    "phrasedJa": "航空便で7日、船便で2か月ぐらいです。",
+    "speedScale": 0.98,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l11-scene-iii-4": {
+    "style": "cheerful",
+    "phrasedJa": "5人です。両親と兄が2人います。",
+    "speedScale": 1.02,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l11-scene-iv-13": {
+    "style": "surprise",
+    "phrasedJa": "鹿児島？飛行機ですか。",
+    "speedScale": 0.95,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l11-scene-iv-15": {
+    "style": "normal",
+    "phrasedJa": "車でどのくらいかかりますか。",
+    "speedScale": 0.96,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l11-scene-iv-17": {
+    "style": "warm",
+    "phrasedJa": "大変ですね。",
+    "speedScale": 0.94,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.2
+  },
+  "mnn-1:l12-scene-ii-6": {
+    "style": "normal",
+    "phrasedJa": "きのう初めて生け花をしました。",
+    "speedScale": 0.98,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l12-scene-ii-8": {
+    "style": "calm",
+    "phrasedJa": "ちょっと難しかったです。",
+    "speedScale": 0.95,
+    "intonationScale": 1.0,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-1:l12-scene-iv-4": {
+    "style": "cheerful",
+    "phrasedJa": "来年北海道へ行きます。いつがいちばんいいですか。",
+    "speedScale": 1.02,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l12-scene-iv-6": {
+    "style": "surprise",
+    "phrasedJa": "8月ですか。",
+    "speedScale": 0.96,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l13-scene-iii-5": {
+    "style": "cheerful",
+    "phrasedJa": "ええ、何か食べたいですね。",
+    "speedScale": 1.02,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l13-scene-iii-7": {
+    "style": "cheerful",
+    "phrasedJa": "ええ、そうしましょう。",
+    "speedScale": 1.04,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.2
+  },
+  "mnn-1:l13-scene-iv-6": {
+    "style": "normal",
+    "phrasedJa": "京都へお花見に行きました。",
+    "speedScale": 0.98,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l13-scene-iv-8": {
+    "style": "warm",
+    "phrasedJa": "とてもきれいでした。",
+    "speedScale": 0.96,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l14-scene-i-0": {
+    "style": "normal",
+    "phrasedJa": "みどり町までお願いします。",
+    "speedScale": 0.98,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l14-scene-i-2": {
+    "style": "normal",
+    "phrasedJa": "すみません。あの信号を右へ曲がってください。",
+    "speedScale": 0.95,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l14-scene-i-4": {
+    "style": "normal",
+    "phrasedJa": "ええ。",
+    "speedScale": 0.98,
+    "intonationScale": 1.02,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-1:l14-scene-i-6": {
+    "style": "normal",
+    "phrasedJa": "ええ、まっすぐ行ってください。",
+    "speedScale": 0.97,
+    "intonationScale": 1.08,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l14-scene-i-7": {
+    "style": "normal",
+    "phrasedJa": "あの花屋の前で止めてください。",
+    "speedScale": 0.96,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.08
+  },
+  "mnn-1:l14-scene-i-9": {
+    "style": "polite",
+    "phrasedJa": "これでお願いします。",
+    "speedScale": 0.95,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l14-scene-iii-3": {
+    "style": "warm",
+    "phrasedJa": "すみません。お願いします。",
+    "speedScale": 0.94,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.12
+  },
+  "mnn-1:l14-scene-iv-4": {
+    "style": "normal",
+    "phrasedJa": "あちらでお土産を買っています。",
+    "speedScale": 0.98,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l15-scene-ii-5": {
+    "style": "normal",
+    "phrasedJa": "ちょっとすみません。",
+    "speedScale": 0.95,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l15-scene-ii-7": {
+    "style": "cheerful",
+    "phrasedJa": "この地図、もらってもいいですか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l15-scene-ii-9": {
+    "style": "warm",
+    "phrasedJa": "どうも。",
+    "speedScale": 0.96,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-1:l15-scene-iii-4": {
+    "style": "normal",
+    "phrasedJa": "あのう、さくら大学の住所を知っていますか。",
+    "speedScale": 0.94,
+    "intonationScale": 1.22,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l15-scene-iii-6": {
+    "style": "warm",
+    "phrasedJa": "すみませんが、教えてください。",
+    "speedScale": 0.93,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.02
+  },
+  "mnn-1:l15-scene-iv-0": {
+    "style": "cheerful",
+    "phrasedJa": "皆さん、こんにちは。みんなのインタビューの時間です。お名前は？",
+    "speedScale": 1.03,
+    "intonationScale": 1.3,
+    "tempoDynamicsScale": 1.2
+  },
+  "mnn-1:l15-scene-iv-2": {
+    "style": "cheerful",
+    "phrasedJa": "お仕事は？",
+    "speedScale": 1.0,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.12
+  },
+  "mnn-1:l15-scene-iv-4": {
+    "style": "warm",
+    "phrasedJa": "よろしくお願いします。",
+    "speedScale": 0.96,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l15-scene-iv-5": {
+    "style": "cheerful",
+    "phrasedJa": "皆さん、こんにちは。みんなのインタビューの時間です。お名前は？",
+    "speedScale": 1.03,
+    "intonationScale": 1.3,
+    "tempoDynamicsScale": 1.2
+  },
+  "mnn-1:l15-scene-iv-7": {
+    "style": "cheerful",
+    "phrasedJa": "お仕事は？",
+    "speedScale": 1.0,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.12
+  },
+  "mnn-1:l15-scene-iv-9": {
+    "style": "warm",
+    "phrasedJa": "よろしくお願いします。",
+    "speedScale": 0.96,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l15-scene-iv-10": {
+    "style": "cheerful",
+    "phrasedJa": "皆さん、こんにちは。みんなのインタビューの時間です。お名前は？",
+    "speedScale": 1.03,
+    "intonationScale": 1.3,
+    "tempoDynamicsScale": 1.2
+  },
+  "mnn-1:l15-scene-iv-11": {
+    "style": "cheerful",
+    "phrasedJa": "カリナです。インドネシアから来ました。",
+    "speedScale": 0.98,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l15-scene-iv-12": {
+    "style": "cheerful",
+    "phrasedJa": "お仕事は？",
+    "speedScale": 1.0,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.12
+  },
+  "mnn-1:l15-scene-iv-13": {
+    "style": "normal",
+    "phrasedJa": "学生です。富士大学で美術を勉強しています。",
+    "speedScale": 0.97,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.08
+  },
+  "mnn-1:l15-scene-iv-14": {
+    "style": "warm",
+    "phrasedJa": "よろしくお願いします。",
+    "speedScale": 0.96,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l16-scene-ii-5": {
+    "style": "normal",
+    "phrasedJa": "ええ、京都へ行きました。",
+    "speedScale": 1.0,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l16-scene-ii-7": {
+    "style": "cheerful",
+    "phrasedJa": "友達に会って、美術館へ行って、それから公園を散歩しました。",
+    "speedScale": 1.02,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l16-scene-iii-5": {
+    "style": "normal",
+    "phrasedJa": "2年ぐらいです。高校を出てから、始めました。",
+    "speedScale": 0.98,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l16-scene-iii-7": {
+    "style": "warm",
+    "phrasedJa": "いいえ、まだまだです。",
+    "speedScale": 0.95,
+    "intonationScale": 1.0,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-1:l16-scene-iv-0": {
+    "style": "normal",
+    "phrasedJa": "インドネシアのバンドンから来ました。",
+    "speedScale": 1.0,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l16-scene-iv-2": {
+    "style": "warm",
+    "phrasedJa": "そうですね。緑が多くて、きれいな所です。",
+    "speedScale": 0.95,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l17-scene-iii-3": {
+    "style": "cheerful",
+    "phrasedJa": "絵を見に行きませんか。",
+    "speedScale": 1.03,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l17-scene-iii-5": {
+    "style": "normal",
+    "phrasedJa": "そうですか。じゃ、また。",
+    "speedScale": 0.98,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l18-scene-ii-3": {
+    "style": "normal",
+    "phrasedJa": "あのう、庭で食事することができますか。",
+    "speedScale": 0.95,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l18-scene-ii-5": {
+    "style": "calm",
+    "phrasedJa": "わかりました。",
+    "speedScale": 0.96,
+    "intonationScale": 1.0,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-1:l18-scene-iii-11": {
+    "style": "cheerful",
+    "phrasedJa": "絵をかくことです。",
+    "speedScale": 1.02,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l18-scene-iii-13": {
+    "style": "normal",
+    "phrasedJa": "山の絵です。",
+    "speedScale": 1.0,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l19-scene-ii-6": {
+    "style": "cheerful",
+    "phrasedJa": "ええ、先週見ました。",
+    "speedScale": 1.02,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l19-scene-ii-8": {
+    "style": "normal",
+    "phrasedJa": "きれいでした。でも、長かったです。",
+    "speedScale": 0.98,
+    "intonationScale": 1.08,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l19-scene-iii-11": {
+    "style": "warm",
+    "phrasedJa": "ええ。",
+    "speedScale": 0.96,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-1:l19-scene-iii-13": {
+    "style": "cheerful",
+    "phrasedJa": "そうですね。絵をかいたり、音楽を聞いたりしたいです。",
+    "speedScale": 1.04,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.25
+  },
+  "mnn-1:l20-scene-ii-6": {
+    "style": "surprise",
+    "phrasedJa": "へえ、どこで？",
+    "speedScale": 1.02,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l20-scene-ii-8": {
+    "style": "cheerful",
+    "phrasedJa": "どうだった？",
+    "speedScale": 1.0,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l20-scene-iii-5": {
+    "style": "calm",
+    "phrasedJa": "うん。",
+    "speedScale": 0.96,
+    "intonationScale": 1.0,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-1:l20-scene-iii-7": {
+    "style": "cheerful",
+    "phrasedJa": "いいね。",
+    "speedScale": 1.04,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.2
+  },
+  "mnn-1:l20-scene-iv-8": {
+    "style": "normal",
+    "phrasedJa": "この漢字の読み方［を］知って［い］る？",
+    "speedScale": 1.0,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l20-scene-iv-10": {
+    "style": "sweet",
+    "phrasedJa": "じゃ、ちょっと教えて。",
+    "speedScale": 0.98,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l21-scene-ii-9": {
+    "style": "normal",
+    "phrasedJa": "そうですね。よく勉強しますが、あまり本を読まないと思います。",
+    "speedScale": 0.95,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.02
+  },
+  "mnn-1:l21-scene-iii-0": {
+    "style": "normal",
+    "phrasedJa": "今放送がありましたね。何と言いましたか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l21-scene-iii-2": {
+    "style": "warm",
+    "phrasedJa": "そうですか。ありがとうございます。",
+    "speedScale": 0.96,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.08
+  },
+  "mnn-1:l21-scene-iv-4": {
+    "style": "cheerful",
+    "phrasedJa": "人が多かったでしょう？",
+    "speedScale": 1.02,
+    "intonationScale": 1.28,
+    "tempoDynamicsScale": 1.2
+  },
+  "mnn-1:l22-scene-ii-4": {
+    "style": "normal",
+    "phrasedJa": "あの人はだれですか。",
+    "speedScale": 1.0,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l22-scene-ii-6": {
+    "style": "normal",
+    "phrasedJa": "眼鏡をかけている人です。",
+    "speedScale": 0.98,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l22-scene-iv-5": {
+    "style": "cheerful",
+    "phrasedJa": "ありがとうございます。",
+    "speedScale": 0.96,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l22-scene-iv-7": {
+    "style": "warm",
+    "phrasedJa": "そうですね。大きくて、あまり残業がない会社に入りたいです。",
+    "speedScale": 0.94,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l23-scene-i-1": {
+    "style": "normal",
+    "phrasedJa": "あのう、そちらまでどうやって行きますか。",
+    "speedScale": 0.95,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l23-scene-i-3": {
+    "style": "normal",
+    "phrasedJa": "3つ目ですね。",
+    "speedScale": 0.98,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l23-scene-i-5": {
+    "style": "normal",
+    "phrasedJa": "わかりました。それから本を借りたいとき、何か要りますか。",
+    "speedScale": 0.96,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l23-scene-i-7": {
+    "style": "warm",
+    "phrasedJa": "はい。どうもありがとうございました。",
+    "speedScale": 0.94,
+    "intonationScale": 1.22,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l23-scene-ii-5": {
+    "style": "normal",
+    "phrasedJa": "すみません。",
+    "speedScale": 0.94,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l23-scene-ii-7": {
+    "style": "cheerful",
+    "phrasedJa": "友達が結婚したとき、どんな物をあげますか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l23-scene-ii-9": {
+    "style": "normal",
+    "phrasedJa": "そうですか。",
+    "speedScale": 0.95,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-1:l23-scene-iv-5": {
+    "style": "normal",
+    "phrasedJa": "ちょっとすみません。近くにコンビニがありますか。",
+    "speedScale": 0.95,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.08
+  },
+  "mnn-1:l23-scene-iv-7": {
+    "style": "normal",
+    "phrasedJa": "ええ。",
+    "speedScale": 0.97,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l23-scene-iv-9": {
+    "style": "cheerful",
+    "phrasedJa": "どうも。",
+    "speedScale": 0.96,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.02
+  },
+  "mnn-1:l24-scene-i-0": {
+    "style": "cheerful",
+    "phrasedJa": "ワンさん、日曜日引っ越しですね。手伝いに行きましょうか。",
+    "speedScale": 1.02,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l24-scene-i-2": {
+    "style": "normal",
+    "phrasedJa": "ほかにだれが手伝いに行きますか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l24-scene-i-4": {
+    "style": "normal",
+    "phrasedJa": "車は？",
+    "speedScale": 0.96,
+    "intonationScale": 1.22,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l24-scene-i-6": {
+    "style": "normal",
+    "phrasedJa": "昼ごはんはどうしますか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l24-scene-i-8": {
+    "style": "warm",
+    "phrasedJa": "わたしが お弁当を持って行きましょうか。",
+    "speedScale": 1.0,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l24-scene-i-10": {
+    "style": "cheerful",
+    "phrasedJa": "じゃ、日曜日に。",
+    "speedScale": 1.04,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.08
+  },
+  "mnn-1:l24-scene-ii-1": {
+    "style": "warm",
+    "phrasedJa": "ありがとうございます。大学に入ったとき、姉がくれました。",
+    "speedScale": 0.98,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.02
+  },
+  "mnn-1:l24-scene-iv-1": {
+    "style": "cheerful",
+    "phrasedJa": "楽しかったです。お母さんはおすしを作ってくれました。",
+    "speedScale": 1.02,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l24-scene-iv-3": {
+    "style": "warm",
+    "phrasedJa": "お父さんは町を案内してくれました。",
+    "speedScale": 1.0,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l24-scene-iv-6": {
+    "style": "cheerful",
+    "phrasedJa": "楽しかったです。お母さんはすき焼きを作ってくれました。",
+    "speedScale": 1.02,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l24-scene-iv-8": {
+    "style": "warm",
+    "phrasedJa": "お父さんは町について説明してくれました。",
+    "speedScale": 1.0,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l25-scene-ii-9": {
+    "style": "cheerful",
+    "phrasedJa": "いいですね。どこへ行きますか。",
+    "speedScale": 1.03,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l25-scene-ii-11": {
+    "style": "cheerful",
+    "phrasedJa": "神戸ですか。いいですね。",
+    "speedScale": 1.04,
+    "intonationScale": 1.28,
+    "tempoDynamicsScale": 1.2
+  },
+  "mnn-1:l25-scene-iv-3": {
+    "style": "normal",
+    "phrasedJa": "来週のお花見、天気が悪くても、ありますか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l25-scene-iv-5": {
+    "style": "calm",
+    "phrasedJa": "そうですか。",
+    "speedScale": 0.95,
+    "intonationScale": 1.02,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-1:l1-scene-i-2": {
+    "style": "cheerful",
+    "phrasedJa": "初めまして。マイク・ミラーです。アメリカから来ました。どうぞよろしく。",
+    "speedScale": 0.98,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l1-scene-ii-1": {
+    "style": "normal",
+    "phrasedJa": "佐藤です。どうぞよろしく。",
+    "speedScale": 0.95,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l2-scene-i-0": {
+    "style": "normal",
+    "phrasedJa": "はい。どなたですか。",
+    "speedScale": 0.95,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l2-scene-i-3": {
+    "style": "warm",
+    "phrasedJa": "こちらこそよろしくお願いします。",
+    "speedScale": 0.94,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l2-scene-i-5": {
+    "style": "warm",
+    "phrasedJa": "どうもありがとうございます。",
+    "speedScale": 0.95,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 0.98
+  },
+  "mnn-1:l2-scene-ii-0": {
+    "style": "sweet",
+    "phrasedJa": "あのう、これ、お土産です。",
+    "speedScale": 0.94,
+    "intonationScale": 1.18,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l2-scene-ii-1": {
+    "style": "surprise",
+    "phrasedJa": "えっ、何ですか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.2
+  },
+  "mnn-1:l2-scene-ii-2": {
+    "style": "cheerful",
+    "phrasedJa": "コーヒーです。どうぞ。",
+    "speedScale": 0.98,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l2-scene-ii-3": {
+    "style": "warm",
+    "phrasedJa": "どうもありがとうございます。",
+    "speedScale": 0.95,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-1:l2-scene-ii-5": {
+    "style": "surprise",
+    "phrasedJa": "えっ、何ですか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.2
+  },
+  "mnn-1:l2-scene-ii-7": {
+    "style": "warm",
+    "phrasedJa": "どうもありがとうございます。",
+    "speedScale": 0.95,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-1:l3-scene-i-1": {
+    "style": "normal",
+    "phrasedJa": "すみません。ワイン売り場はどこですか。",
+    "speedScale": 0.95,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l3-scene-i-4": {
+    "style": "normal",
+    "phrasedJa": "すみません。そのワインを見せてください。",
+    "speedScale": 0.96,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l4-scene-i-6": {
+    "style": "normal",
+    "phrasedJa": "休みは何曜日ですか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l4-scene-iii-1": {
+    "style": "normal",
+    "phrasedJa": "10時からです。",
+    "speedScale": 0.95,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l5-scene-i-2": {
+    "style": "warm",
+    "phrasedJa": "350円ですね。ありがとうございました。",
+    "speedScale": 0.95,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l5-scene-ii-10": {
+    "style": "cheerful",
+    "phrasedJa": "わたしは京都へ行きます。サントスさんは？",
+    "speedScale": 1.02,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l5-scene-iii-2": {
+    "style": "normal",
+    "phrasedJa": "いいえ、友達と行きました。",
+    "speedScale": 0.98,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l5-scene-iii-4": {
+    "style": "normal",
+    "phrasedJa": "バスで行きました。",
+    "speedScale": 0.98,
+    "intonationScale": 1.0,
+    "tempoDynamicsScale": 0.98
+  },
+  "mnn-1:l6-scene-i-1": {
+    "style": "normal",
+    "phrasedJa": "何ですか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l6-scene-i-3": {
+    "style": "cheerful",
+    "phrasedJa": "いいですね。どこへ行きますか。",
+    "speedScale": 1.02,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l6-scene-i-5": {
+    "style": "normal",
+    "phrasedJa": "何時に行きますか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l7-scene-i-1": {
+    "style": "normal",
+    "phrasedJa": "サントスです。",
+    "speedScale": 0.95,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l7-scene-i-7": {
+    "style": "cheerful",
+    "phrasedJa": "いただきます。このスプーン、すてきですね。",
+    "speedScale": 1.02,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l7-scene-ii-0": {
+    "style": "normal",
+    "phrasedJa": "これは日本語で何ですか。",
+    "speedScale": 0.96,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l7-scene-ii-1": {
+    "style": "normal",
+    "phrasedJa": "はさみです。",
+    "speedScale": 0.98,
+    "intonationScale": 1.0,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-1:l7-scene-ii-2": {
+    "style": "surprise",
+    "phrasedJa": "は・さ・みですか。",
+    "speedScale": 0.94,
+    "intonationScale": 1.3,
+    "tempoDynamicsScale": 1.2
+  },
+  "mnn-1:l7-scene-ii-5": {
+    "style": "normal",
+    "phrasedJa": "ホッチキスです。",
+    "speedScale": 0.98,
+    "intonationScale": 1.02,
+    "tempoDynamicsScale": 0.96
+  },
+  "mnn-1:l8-scene-i-2": {
+    "style": "normal",
+    "phrasedJa": "そうですか。サントスさん、お仕事はどうですか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l8-scene-i-6": {
+    "style": "surprise",
+    "phrasedJa": "あ、もう6時ですね。そろそろ失礼します。",
+    "speedScale": 0.95,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l8-scene-i-7": {
+    "style": "calm",
+    "phrasedJa": "そうですか。",
+    "speedScale": 0.96,
+    "intonationScale": 1.0,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-1:l8-scene-i-8": {
+    "style": "warm",
+    "phrasedJa": "きょうはどうもありがとうございました。",
+    "speedScale": 0.94,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l8-scene-ii-1": {
+    "style": "cheerful",
+    "phrasedJa": "はい、元気です。",
+    "speedScale": 1.02,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l9-scene-i-3": {
+    "style": "cheerful",
+    "phrasedJa": "ええ、元気です。あのう、木村さん、クラシックのコンサート、いっしょにいかがですか。",
+    "speedScale": 1.02,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l9-scene-i-5": {
+    "style": "normal",
+    "phrasedJa": "来週の金曜日の晩です。",
+    "speedScale": 0.98,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l10-scene-ii-2": {
+    "style": "normal",
+    "phrasedJa": "わかりました。ありがとうございました。",
+    "speedScale": 0.95,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l11-scene-i-0": {
+    "style": "warm",
+    "phrasedJa": "いい天気ですね。お出かけですか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l11-scene-i-1": {
+    "style": "normal",
+    "phrasedJa": "ええ、ちょっと郵便局まで。",
+    "speedScale": 1.0,
+    "intonationScale": 1.0,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l11-scene-i-10": {
+    "style": "normal",
+    "phrasedJa": "どのくらいかかりますか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.25,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l11-scene-ii-2": {
+    "style": "cheerful",
+    "phrasedJa": "かしこまりました。",
+    "speedScale": 0.95,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l13-scene-i-3": {
+    "style": "cheerful",
+    "phrasedJa": "そうですね。きょうは日本料理が食べたいですね。",
+    "speedScale": 1.02,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l13-scene-i-6": {
+    "style": "normal",
+    "phrasedJa": "わたしはてんぷら定食。",
+    "speedScale": 1.0,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l13-scene-i-8": {
+    "style": "warm",
+    "phrasedJa": "てんぷら定食と牛どんですね。少々お待ちください。",
+    "speedScale": 0.95,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l13-scene-i-10": {
+    "style": "normal",
+    "phrasedJa": "すみません。別々にお願いします。",
+    "speedScale": 0.94,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l16-scene-i-1": {
+    "style": "normal",
+    "phrasedJa": "お引き出しですか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l16-scene-i-3": {
+    "style": "warm",
+    "phrasedJa": "じゃ、まずここを押してください。",
+    "speedScale": 0.96,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.12
+  },
+  "mnn-1:l16-scene-i-5": {
+    "style": "normal",
+    "phrasedJa": "次にキャッシュカードをここに入れて、暗証番号を押してください。",
+    "speedScale": 0.95,
+    "intonationScale": 1.08,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l16-scene-i-8": {
+    "style": "calm",
+    "phrasedJa": "5万円ですが、5……。",
+    "speedScale": 0.93,
+    "intonationScale": 1.02,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-1:l17-scene-i-0": {
+    "style": "calm",
+    "phrasedJa": "どうしましたか。",
+    "speedScale": 0.95,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l17-scene-i-1": {
+    "style": "sad",
+    "phrasedJa": "きのうからのどが痛くて、熱も少しあります。",
+    "speedScale": 0.94,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-1:l17-scene-i-2": {
+    "style": "warm",
+    "phrasedJa": "そうですか。ちょっと口を開けてください。",
+    "speedScale": 0.96,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-1:l17-scene-i-4": {
+    "style": "normal",
+    "phrasedJa": "あのう、あしたから東京へ出張しなければなりません。",
+    "speedScale": 0.95,
+    "intonationScale": 1.12,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-1:l17-scene-i-8": {
+    "style": "normal",
+    "phrasedJa": "はい、わかりました。",
+    "speedScale": 0.95,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 0.98
+  },
+  "mnn-1:l17-scene-i-9": {
+    "style": "warm",
+    "phrasedJa": "じゃ、お大事に。",
+    "speedScale": 0.96,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l18-scene-i-2": {
+    "style": "normal",
+    "phrasedJa": "どんな写真を撮りますか。",
+    "speedScale": 1.0,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-1:l18-scene-i-5": {
+    "style": "normal",
+    "phrasedJa": "いいえ。日本ではなかなか馬を見ることができません。",
+    "speedScale": 0.95,
+    "intonationScale": 1.0,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-1:l20-scene-i-1": {
+    "style": "sad",
+    "phrasedJa": "ううん。帰りたいけど、……。",
+    "speedScale": 0.94,
+    "intonationScale": 0.98,
+    "tempoDynamicsScale": 0.9
+  },
+  "mnn-1:l22-scene-i-2": {
+    "style": "cheerful",
+    "phrasedJa": "では、こちらはいかがですか。駅から10分で、家賃は83,000円です。",
+    "speedScale": 1.02,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.15
+  },
+  "mnn-3:l3-scene-i-0": {
+    "style": "normal",
+    "phrasedJa": "はい、森研究室です。",
+    "speedScale": 0.98,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-3:l3-scene-i-2": {
+    "style": "calm",
+    "phrasedJa": "はい、お待ち ください。",
+    "speedScale": 0.95,
+    "intonationScale": 1.0,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-3:l3-scene-i-5": {
+    "style": "warm",
+    "phrasedJa": "ああ、イーさん。",
+    "speedScale": 1.0,
+    "intonationScale": 1.15,
+    "tempoDynamicsScale": 1.05
+  },
+  "mnn-3:l3-scene-iii-3": {
+    "style": "cheerful",
+    "phrasedJa": "いいですよ。",
+    "speedScale": 1.02,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-3:l5-scene-i-3": {
+    "style": "normal",
+    "phrasedJa": "そう。",
+    "speedScale": 0.98,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-3:l7-scene-ii-8": {
+    "style": "calm",
+    "phrasedJa": "そう。じゃ、無理かな。",
+    "speedScale": 0.98,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-3:l7-scene-ii-10": {
+    "style": "normal",
+    "phrasedJa": "わかった。じゃ、また 今度ね。",
+    "speedScale": 1.0,
+    "intonationScale": 1.0,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-3:l10-scene-i-3": {
+    "style": "normal",
+    "phrasedJa": "はい。",
+    "speedScale": 1.0,
+    "intonationScale": 1.1,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-3:l12-scene-i-7": {
+    "style": "normal",
+    "phrasedJa": "ああ、その ことですか。",
+    "speedScale": 0.98,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
+  },
+  "mnn-3:l12-scene-ii-5": {
+    "style": "calm",
+    "phrasedJa": "申し訳 ありません。",
+    "speedScale": 0.94,
+    "intonationScale": 0.98,
+    "tempoDynamicsScale": 0.95
+  },
+  "mnn-4:l14-scene-i-4": {
+    "style": "surprise",
+    "phrasedJa": "なんだ。旅行の話？",
+    "speedScale": 1.0,
+    "intonationScale": 1.2,
+    "tempoDynamicsScale": 1.1
+  },
+  "mnn-4:l14-scene-i-7": {
+    "style": "normal",
+    "phrasedJa": "ううん。体を機械化してもらうんだ。",
+    "speedScale": 0.98,
+    "intonationScale": 1.05,
+    "tempoDynamicsScale": 1.0
   }
 }

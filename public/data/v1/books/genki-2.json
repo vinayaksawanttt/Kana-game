@@ -1534,7 +1534,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l13-scene-i-5.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "ジョンさんがレストランに電話をかけています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l13-scene-i-intro.opus",
+          "introEn": "John is calling the restaurant.",
+          "hasAudio": true
         },
         {
           "id": "l13-scene-ii",
@@ -1597,7 +1601,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l13-scene-ii-6.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "レストランで、店長とジョンさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l13-scene-ii-intro.opus",
+          "introEn": "At the restaurant, the manager and John are talking.",
+          "hasAudio": true
         },
         {
           "id": "l13-scene-iii",
@@ -1652,7 +1660,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l13-scene-iii-5.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "レストランで、ジョンさんと山下先生が話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l13-scene-iii-intro.opus",
+          "introEn": "John and Professor Yamashita are talking at a restaurant.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -2263,6 +2275,165 @@
         "grammarCount": 6,
         "dialogueCount": 3,
         "practiceCount": 72
+      },
+      "reading": {
+        "title": "日本のおもしろい経験 & 留学生座談会",
+        "titleReading": "にほんのおもしろいけいけん・りゅうがくせいざだんかい",
+        "format": "article",
+        "readingPoints": [
+          "Read Amy's essay about trying an unexpected dish in Japan, then switch to the Roundtable tab to compare three exchange students' first impressions of Japanese trains, taxis, and convenience stores."
+        ],
+        "warmupQuestions": [
+          "日本料理（うめぼし・のり・天ぷら・焼き鳥など）の中で何が一番好きですか。",
+          "電車によく乗りますか。コンビニに何をしに行きますか。"
+        ],
+        "vocabWordBank": [
+          "ア. 経験",
+          "イ. めずらしい",
+          "ウ. なべ",
+          "エ. ニヤニヤする",
+          "オ. 不安な",
+          "カ. すっぽん",
+          "キ. かめ",
+          "ク. 一生に一度",
+          "ケ. やっぱり",
+          "コ. 遅れる",
+          "サ. 時間通り",
+          "シ. 自動",
+          "ス. チップ",
+          "セ. プリン",
+          "ソ. 水着"
+        ],
+        "vocabChecks": [
+          {
+            "id": "genki2-l13-vc-1",
+            "prompt": "日本には（　）食べ物がたくさんあります。 (rare; unusual)",
+            "answer": "めずらしい"
+          },
+          {
+            "id": "genki2-l13-vc-2",
+            "prompt": "みんなが（　）して、何も言いません。 (grinned)",
+            "answer": "ニヤニヤする"
+          },
+          {
+            "id": "genki2-l13-vc-3",
+            "prompt": "日本の電車はいつも（　）に着きます。 (on time)",
+            "answer": "時間通り"
+          },
+          {
+            "id": "genki2-l13-vc-4",
+            "prompt": "日本のタクシーはドアが（　）です。 (automatic)",
+            "answer": "自動"
+          }
+        ],
+        "paragraphs": [
+          {
+            "ja": "【読み物1：日本のおもしろい経験（エイミー）】 私は日本料理が大好きです。特に天ぷらや焼き鳥が好きです。国では日本料理は安くないから、あまり食べられませんでした。今、毎日食べられるので、とてもうれしいです。日本にはめずらしい食べ物がたくさんあります。国では、うめぼし、のりなどを見たことも聞いたこともありませんでした。私はめずらしい物に興味があるので、おいしそうな食べ物は、なんでも食べてみます。",
+            "en": "I love Japanese food, especially tempura and yakitori. Back home Japanese food was expensive so I couldn't eat it often, so being able to eat it every day now makes me happy. Japan has many unusual foods like pickled plums and seaweed that I'd never seen or heard of; since I'm curious about unusual things, I try anything that looks good.",
+            "format": "article"
+          },
+          {
+            "ja": "ある日、ホストファミリーと晩ご飯を食べに行きました。なべの中に野菜や肉がたくさんありました。私は「これは何の肉？鳥の肉？」と聞きました。お父さんは「食べてみて。おいしいから」と言いました。「どう？おいしい？」「はい、とても。でも、何ですか？」みんなはニヤニヤして、何も言いません。私はちょっと不安になりました。でも、おなかがすいていたし、おいしかったので、たくさん食べました。「ごちそうさま」「エイミーさん、実は、これはすっぽんですよ」「すっぽん？」「すっぽんはかめです」「えっ！……」 私は気分が悪くなりました。お父さんはすっぽんは体によくて、高い食べ物だと言っていました。",
+            "en": "One day I went to dinner with my host family. There was a hot pot full of vegetables and meat. When I asked what meat it was, everyone just grinned silently until I finished eating. Then they revealed it was suppon—a snapping turtle! I felt queasy, though the host father assured me it's healthy and expensive.",
+            "format": "article"
+          },
+          {
+            "ja": "これは一生に一度のとてもおもしろい経験でした。国に帰って、友だちに「かめを食べたことがある」と言えます。かめはおいしかったです。でも、やっぱり、もうかめを食べたくないです。",
+            "en": "It was a once-in-a-lifetime experience. I can go home and tell my friends I've eaten turtle—it was delicious, though after all, I don't want to eat turtle again.",
+            "format": "article"
+          },
+          {
+            "ja": "【読み物2：留学生座談会】 司会：今日は留学生に日本の経験について聞きたいと思います。オリバーさん（イギリス）、アメリアさん（アメリカ）、ワティさん（インドネシア）の三人は同じ大学で勉強しています。みなさん、日本に来て何にびっくりしましたか。",
+            "en": "Host: Today we'll ask three exchange students—Oliver (UK), Amelia (US), and Wati (Indonesia)—about their experiences in Japan. What surprised you after coming to Japan?",
+            "format": "roundtable"
+          },
+          {
+            "ja": "オリバー：そうですね。電車にびっくりしましたね。イギリスでは電車はよく遅れますが、日本ではいつも時間通りです。先月、電車が三分遅く着いたんです。その時、「すみません」と電車のアナウンスがありました。すごくびっくりしました。",
+            "en": "Oliver: Trains surprised me! In the UK trains are often late, but in Japan they are always on time. Last month a train arrived three minutes late and the announcement apologized—I was shocked.",
+            "format": "roundtable"
+          },
+          {
+            "ja": "アメリア：私はタクシーにびっくりしました。初めて日本に来て、空港からホテルまでタクシーに乗りました。日本のタクシーはすごいですね。ドアが自動だし、チップもいりません。",
+            "en": "Amelia: Taxis surprised me. When I first arrived and rode from the airport to my hotel, the doors were automatic and no tip was needed!",
+            "format": "roundtable"
+          },
+          {
+            "ja": "ワティ：私はコンビニにびっくりしました。日本のコンビニにはいろいろなデザートがあります。時々、昼にコンビニでお弁当とデザートを買います。コンビニのプリンを食べたことがありますか。世界で一番おいしいと思います。",
+            "en": "Wati: Convenience stores amazed me—there are so many desserts. I sometimes buy bento and dessert for lunch; convenience store pudding is the best in the world!",
+            "format": "roundtable"
+          },
+          {
+            "ja": "オリバー：コンビニは便利ですね。友だちと海に遊びに行ったんですが、友だちが水着を忘れたんです。でも近くのコンビニで水着が買えました。コンビニは本当に \"convenient\" だと思いました。",
+            "en": "Oliver: Convenience stores really are convenient. When a friend forgot their swimsuit at the beach, they could buy one right at a nearby convenience store!",
+            "format": "roundtable"
+          }
+        ],
+        "sourceCredit": "GENKI II (3rd ed.) Reading & Writing — Lesson 13 (II & III)",
+        "comprehensionQuestions": [
+          {
+            "id": "genki2-l13-rq-1",
+            "type": "true-false",
+            "prompt": "[読み物1] エイミーさんは日本料理が大好きだが、国ではあまり食べなかった。",
+            "answer": "○"
+          },
+          {
+            "id": "genki2-l13-rq-2",
+            "type": "true-false",
+            "prompt": "[読み物1] エイミーさんは、国でうめぼしを食べたことがある。",
+            "answer": "×"
+          },
+          {
+            "id": "genki2-l13-rq-3",
+            "type": "true-false",
+            "prompt": "[読み物1] エイミーさんは、めずらしい食べ物は何も食べられない。",
+            "answer": "×"
+          },
+          {
+            "id": "genki2-l13-rq-4",
+            "type": "true-false",
+            "prompt": "[読み物1] エイミーさんは、ホストファミリーとなべ料理を食べた。",
+            "answer": "○"
+          },
+          {
+            "id": "genki2-l13-rq-5",
+            "type": "true-false",
+            "prompt": "[読み物1] なべの中には鳥の肉があった。",
+            "answer": "×"
+          },
+          {
+            "id": "genki2-l13-rq-6",
+            "type": "true-false",
+            "prompt": "[読み物1] なべ料理はとてもおいしかった。",
+            "answer": "○"
+          },
+          {
+            "id": "genki2-l13-rq-7",
+            "type": "true-false",
+            "prompt": "[読み物1] エイミーさんは、すっぽんはめずらしいから、たくさん食べた。",
+            "answer": "×"
+          },
+          {
+            "id": "genki2-l13-rq-8",
+            "type": "true-false",
+            "prompt": "[読み物1] エイミーさんは、またすっぽんを食べるつもりだ。",
+            "answer": "×"
+          },
+          {
+            "id": "genki2-l13-rq-9",
+            "type": "open",
+            "prompt": "[座談会] どうして電車のアナウンスは「すみません」と言いましたか。 / アメリアさんはどうしてタクシーにびっくりしましたか。",
+            "answer": "電車が三分遅く着いたからです。 / ドアが自動で、チップもいらないからです。"
+          },
+          {
+            "id": "genki2-l13-rq-10",
+            "type": "open",
+            "prompt": "[座談会] ワティさんはコンビニで何を買いますか。 / オリバーさんはどうして日本のコンビニは 'convenient' だと思いましたか。",
+            "answer": "お弁当とデザート（プリンなど）を買います。 / 海で水着を忘れた友だちが、近くのコンビニで水着を買えたからです。"
+          }
+        ],
+        "challengePrompts": [
+          "あなたのおもしろい経験や、他の国・町に行ってびっくりした経験について書いてみましょう。"
+        ]
       }
     },
     {
@@ -3525,7 +3696,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l14-scene-i-2.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "バレンタインデーのひと月前に、メアリーさんとゆいさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l14-scene-i-intro.opus",
+          "introEn": "A month before Valentine’s Day, Mary and Yui are talking.",
+          "hasAudio": true
         },
         {
           "id": "l14-scene-ii",
@@ -3580,7 +3755,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l14-scene-ii-5.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "バレンタインデーに、メアリーさんとたけしさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l14-scene-ii-intro.opus",
+          "introEn": "On Valentine's Day, Mary and Takeshi are talking.",
+          "hasAudio": true
         },
         {
           "id": "l14-scene-iii",
@@ -3651,7 +3830,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l14-scene-iii-7.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "次の日、ジョンさんとたけしさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l14-scene-iii-intro.opus",
+          "introEn": "The next day, John and Takeshi are talking.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -4087,6 +4270,99 @@
         "grammarCount": 5,
         "dialogueCount": 3,
         "practiceCount": 46
+      },
+      "reading": {
+        "title": "悩みの相談",
+        "titleReading": "なやみのそうだん (Advice Column)",
+        "format": "letter",
+        "readingPoints": [
+          "Notice how advice-column writers explain personal dilemmas using 〜んです (explanatory), 〜し (listing reasons), and ask for suggestions with どうしたらいいでしょうか."
+        ],
+        "warmupQuestions": [
+          "1. あなたは悩みがありますか。だれに相談しますか。",
+          "2. あなたの友だちはどんな悩みがありますか。どんなアドバイスをしましたか。"
+        ],
+        "vocabWordBank": [
+          "ア. 悩み",
+          "イ. アドバイス",
+          "ウ. 時代",
+          "エ. 先輩",
+          "オ. 付き合う",
+          "カ. 愛す",
+          "キ. 父親",
+          "ク. 出張",
+          "ケ. 本当に",
+          "コ. 場合"
+        ],
+        "vocabChecks": [
+          {
+            "id": "genki2-l14-vc-1",
+            "prompt": "彼は大学時代の（　）です。 (senior member)",
+            "answer": "先輩"
+          },
+          {
+            "id": "genki2-l14-vc-2",
+            "prompt": "会社の（　）でブラジルに行かなければなりません。 (business trip)",
+            "answer": "出張"
+          },
+          {
+            "id": "genki2-l14-vc-3",
+            "prompt": "あなたの（　）はもっと大変そうですね。 (case/situation)",
+            "answer": "場合"
+          },
+          {
+            "id": "genki2-l14-vc-4",
+            "prompt": "どうしたらいいでしょうか。（　）をお願いします。 (advice)",
+            "answer": "アドバイス"
+          }
+        ],
+        "paragraphs": [
+          {
+            "ja": "【相談1：結婚と仕事】 26歳の会社員です。三歳年上の彼がいます。彼は大学時代の先輩で、六年間付き合っています。このごろ、彼は「早く結婚したい」と言っています。彼はやさしいし、仕事もできるし、私も結婚したいと思っています。でも、彼は東京に住んでいて、私は大阪に住んでいます。彼は今の仕事をやめられないと言っています。私もやめたくありません。私が仕事をやめて東京に行ったほうがいいんでしょうか。彼を愛しています。",
+            "en": "Letter 1 (Marriage & Work): I'm a 26yo office worker dating my senior from college (3 yrs older) for 6 years. He wants to marry soon, and I love him too, but he lives in Tokyo and I in Osaka, and neither wants to quit our job. Should I quit and move to Tokyo?",
+            "format": "letter"
+          },
+          {
+            "ja": "【相談2：日本語が上手にならない】 カナダ人の留学生です。日本の大学で勉強しています。私の悩みは日本語です。今、日本人のホストファミリーと住んでいます。家族は親切ですが、みんなは私と英語を話したがっています。だから、私は「英語を話さなきゃ」と思って、英語を話します。学校に日本人の友だちがたくさんいますが、みんなの英語は私の日本語より上手です。だから、たいてい英語を使います。買い物の時も「すみません。あのう、これください」と日本語で言いますが、お店の人は「ツーハンドレッドエンね。サンキュー！」と英語で言います。もう六か月も日本にいますが、ぜんぜん日本語が上手になりません。どうしたらいいでしょうか。",
+            "en": "Letter 2 (My Japanese Isn't Improving): I'm a Canadian exchange student. My host family wants to speak English with me, my Japanese friends' English is better than my Japanese, and even shop clerks reply in English! I've been in Japan 6 months and haven't improved—what should I do?",
+            "format": "letter"
+          },
+          {
+            "ja": "【相談3：飛行機がきらい】 私は子供の時から飛行機がきらいです。去年、父親が急に病気になったので、飛行機で北海道に帰らなければいけませんでした。その時、気分が悪くて大変でした。実は、三か月後に会社の出張でブラジルに行くんでずが、日本からサンパウロまで27時間ぐらい飛行機に乗っていなければいけません。どうしたらいいでしょうか。アドバイスをお願いします。",
+            "en": "Letter 3 (I Hate Airplanes): I've hated flying since childhood and got airsick flying home to Hokkaido last year. Now I have a business trip to Brazil in 3 months—around 27 hours to Sao Paulo! Please give me advice.",
+            "format": "letter"
+          },
+          {
+            "ja": "【アドバイス（相談3への回答）】 私も飛行機に乗るのが好きじゃないので、あなたの悩みが本当によくわかります。私はよく飛行機の中で、大好きなモーツァルトの音楽を聞きます。でも、あなたの場合はもっと大変そうなので、お医者さんに行って相談してみたらどうですか。",
+            "en": "Advice Reply (to #3): I dislike flying too, so I listen to my favorite Mozart music on board. Since your case sounds tougher, how about consulting a doctor?",
+            "format": "letter"
+          }
+        ],
+        "sourceCredit": "GENKI II (3rd ed.) Reading & Writing — Lesson 14 (II)",
+        "comprehensionQuestions": [
+          {
+            "id": "genki2-l14-rq-1",
+            "type": "open",
+            "prompt": "[1 結婚と仕事] この人の彼はどんな人ですか。どうしてすぐ彼と結婚しないのですか。",
+            "answer": "三歳年上で大学時代の先輩、やさしくて仕事もできる人です。 / 彼は東京、彼女は大阪に住んでいて、どちらも今の仕事をやめたくないからです。"
+          },
+          {
+            "id": "genki2-l14-rq-2",
+            "type": "open",
+            "prompt": "[2 日本語が上手にならない] この人はホストファミリーや友だちと日本語で話しますか。お店の人はどうですか。",
+            "answer": "いいえ、ホストファミリーも友だちも英語を話したがるのでたいてい英語を使います。お店の人も日本語で話しかけても英語で返事をします。"
+          },
+          {
+            "id": "genki2-l14-rq-3",
+            "type": "open",
+            "prompt": "[3 飛行機がきらい] いつ飛行機に乗りましたか。どうしてブラジルに行きたくないのですか。アドバイスの人は何を勧めていますか。",
+            "answer": "去年、父親が急に病気になった時に乗りました。 / 日本からサンパウロまで約27時間も飛行機に乗らなければいけないからです。 / お医者さんに相談することを勧めています。"
+          }
+        ],
+        "challengePrompts": [
+          "A. Write advice in Japanese for Writer #1 (Marriage & Work) and Writer #2 (Practicing Japanese).",
+          "B. Imagine you are one of the following (留学生 / お父さん・お母さん / 日本語の先生 / 猫) and write about their worries."
+        ]
       }
     },
     {
@@ -5273,7 +5549,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l15-scene-i-6.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "休みの前に、メアリーさんとたけしさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l15-scene-i-intro.opus",
+          "introEn": "Before the break, Mary and Takeshi are talking.",
+          "hasAudio": true
         },
         {
           "id": "l15-scene-ii",
@@ -5320,7 +5600,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l15-scene-ii-4.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "長野駅で、たけしさんとメアリーさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l15-scene-ii-intro.opus",
+          "introEn": "Takeshi and Mary are talking at Nagano Station.",
+          "hasAudio": true
         },
         {
           "id": "l15-scene-iii",
@@ -5375,7 +5659,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l15-scene-iii-5.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "案内所で、たけしさんと案内所の人、メアリーさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l15-scene-iii-intro.opus",
+          "introEn": "At the information desk, Takeshi and Mary, the person working there, are talking.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -5815,6 +6103,144 @@
         "grammarCount": 4,
         "dialogueCount": 3,
         "practiceCount": 51
+      },
+      "reading": {
+        "title": "私が好きな所",
+        "titleReading": "わたしがすきなところ (Places I Like)",
+        "format": "guide",
+        "readingPoints": [
+          "Grammar note (l.5 忘れてはいけないと思い): In written Japanese, clauses are often linked using the verb stem form rather than the te-form (思い = 思って).",
+          "Compare highlights across four Japanese destinations (Hiroshima/Miyajima, Okinawa, Kyoto Arashiyama/Sagano, Tokyo Shibuya) to match travelers to destinations."
+        ],
+        "warmupQuestions": [
+          "あなたはどんな所に行ってみたいですか。どうしてですか。",
+          "広島・宮島、沖縄、京都、東京の中でどこを知っていますか。"
+        ],
+        "vocabWordBank": [
+          "ア. 生まれる",
+          "イ. 原爆",
+          "ウ. 落とされる",
+          "エ. 残す",
+          "オ. 平和",
+          "カ. 一年中",
+          "キ. くじら",
+          "ク. 自然",
+          "ケ. 紅葉",
+          "コ. 混む",
+          "サ. 景色",
+          "シ. 若者",
+          "ス. 待ち合わせをする",
+          "セ. 渡る"
+        ],
+        "vocabChecks": [
+          {
+            "id": "genki2-l15-vc-1",
+            "prompt": "嵐山にはお寺も（　）もあります。 (nature)",
+            "answer": "自然"
+          },
+          {
+            "id": "genki2-l15-vc-2",
+            "prompt": "嵐山は人気があって、（　）の時は特に混みます。 (autumn leaves)",
+            "answer": "紅葉"
+          },
+          {
+            "id": "genki2-l15-vc-3",
+            "prompt": "渋谷駅のハチ公の前で友だちと（　）。 (to meet up)",
+            "answer": "待ち合わせをする"
+          },
+          {
+            "id": "genki2-l15-vc-4",
+            "prompt": "沖縄では冬も暖かいので、（　）スポーツが楽しめます。 (all year)",
+            "answer": "一年中"
+          }
+        ],
+        "paragraphs": [
+          {
+            "ja": "【1 広島と宮島】 広島は私が生まれた町です。広島には原爆ドームがあります。1945年8月6日、広島に世界で初めて原爆が落とされました。この原爆で二十万人の人が死にました。広島の人は原爆を忘れてはいけないと思い、原爆ドームを残しました。近くには平和記念資料館があり、原爆について読んだり、写真を見たりできます。ここに来た人は、平和の意味について考えます。",
+            "en": "1. Hiroshima & Miyajima: Hiroshima is my hometown. On Aug 6, 1945 the world's first atomic bomb fell here, taking 200,000 lives. People preserved the Atomic Bomb Dome so it wouldn't be forgotten, alongside the Peace Memorial Museum where visitors reflect on peace.",
+            "format": "guide"
+          },
+          {
+            "ja": "広島の近くには宮島があります。宮島は小さい島で、有名な神社があります。この神社は海の近くにあるので、天気がいい日は、海の青い色と神社の赤い色、そして山の緑がとてもきれいです。この島には鹿がたくさんいます。鹿はたいていおなかがすいているので、食べ物を持っている人は注意したほうがいいでしょう。",
+            "en": "Nearby lies Miyajima Island, famous for its red shrine by the blue sea and green mountains. Many deer live there—they are usually hungry, so watch out if you carry food!",
+            "format": "guide"
+          },
+          {
+            "ja": "【2 沖縄】 私は今まで日本のいろいろな所に行きましたが、その中で沖縄が一番好きです。沖縄はエメラルドグリーンの海と白いビーチで有名です。世界のビーチの中で一番きれいだと思います。沖縄は日本の一番南にあって、冬も暖かいです。だから、ゴルフなどのスポーツが一年中楽しめます。今年の夏、私は沖縄で初めてダイビングをしてみました。海の中にはいろいろな色の魚がたくさん泳いでいて、本当に感動しました。十二月から四月まではくじらが見られるので、今度は冬に行こうと思っています。",
+            "en": "2. Okinawa: Famous for emerald seas and white beaches. Located in Japan's far south, it stays warm in winter for year-round sports, summer diving with colorful fish, and whale watching from December to April.",
+            "format": "guide"
+          },
+          {
+            "ja": "【3 京都（嵐山・嵯峨野）】 京都には古いお寺がたくさんありますが、私がよく行く所は嵐山です。嵐山にはお寺も自然もあります。嵐山は人気があって、紅葉の時は特に混んでいます。嵐山の近くに嵯峨野があります。嵯峨野は広いので、足が疲れるかもしれません。歩きたくない人は自転車を借りたほうがいいでしょう。嵯峨野には竹がたくさんあり、竹で作ったおみやげを売っています。嵯峨野からトロッコ列車が走っています。列車から見える山と川の景色はとてもきれいです。",
+            "en": "3. Kyoto (Arashiyama & Sagano): Arashiyama offers temples and nature, especially crowded during autumn leaves. Nearby Sagano is wide (best explored by rental bicycle) with bamboo souvenirs and a scenic Torokko train along the mountains and river.",
+            "format": "guide"
+          },
+          {
+            "ja": "【4 東京（渋谷）】 渋谷は若者のファッションで有名な場所で、おしゃれな店やカフェがたくさんあります。私はよく友だちと渋谷に買い物に行きます。駅を出てハチ公の前で友だちと待ち合わせをします。ハチ公は死んだ主人を毎日ここで待っていて、有名になりました。ハチ公の話は映画にもなりました。今はたくさんの人がここに来て、ハチ公と写真をとります。SHIBUYA109は若者に人気がある服を売っています。ハチ公の前からスクランブル交差点を渡ってSHIBUYA109まで歩きます。ここはいつもにぎやかです。雨の日は駅からSHIBUYA109まで地下を通って行けるので便利です。",
+            "en": "4. Tokyo (Shibuya): Famous for youth fashion and stylish cafes. Friends meet at the Hachiko statue (famous loyal dog), cross the busy Scramble Crossing toward SHIBUYA109, or use the underground passage on rainy days.",
+            "format": "guide"
+          }
+        ],
+        "sourceCredit": "GENKI II (3rd ed.) Reading & Writing — Lesson 15 (II)",
+        "comprehensionQuestions": [
+          {
+            "id": "genki2-l15-rq-1",
+            "type": "open",
+            "prompt": "[1 広島・宮島] 原爆が落とされた所・年・死者数、平和記念資料館でできること、宮島で気をつけることを答えましょう。",
+            "answer": "1945年8月6日に広島に落とされ、二十万人が亡くなった。平和記念資料館では原爆について読んだり写真を見たりできる。宮島ではおなかがすいた鹿がいるので食べ物に注意する。"
+          },
+          {
+            "id": "genki2-l15-rq-2",
+            "type": "mcq",
+            "prompt": "[旅のおすすめ D] 「自然や動物が好きで、人がたくさんいる所がきらいです」（ジョンさん）→ どこが一番いいですか。",
+            "options": [
+              "広島・宮島 / 嵯峨野",
+              "東京（渋谷）",
+              "新宿駅",
+              "SHIBUYA109"
+            ],
+            "answer": "広島・宮島 / 嵯峨野"
+          },
+          {
+            "id": "genki2-l15-rq-3",
+            "type": "mcq",
+            "prompt": "[旅のおすすめ D] 「ハワイで生まれたので、海とスポーツが大好きです」（ケリーさん）→ どこが一番いいですか。",
+            "options": [
+              "沖縄",
+              "京都（嵐山）",
+              "東京（渋谷）",
+              "広島"
+            ],
+            "answer": "沖縄"
+          },
+          {
+            "id": "genki2-l15-rq-4",
+            "type": "mcq",
+            "prompt": "[旅のおすすめ D] 「日本の若者のファッションに興味があります」（ナオミさん）→ どこが一番いいですか。",
+            "options": [
+              "東京（渋谷）",
+              "沖縄",
+              "宮島",
+              "京都"
+            ],
+            "answer": "東京（渋谷）"
+          },
+          {
+            "id": "genki2-l15-rq-5",
+            "type": "mcq",
+            "prompt": "[旅のおすすめ D] 「紅葉を見たことがありません」（ウデイさん）→ どこが一番いいですか。",
+            "options": [
+              "京都（嵐山）",
+              "沖縄",
+              "東京（渋谷）",
+              "宮島"
+            ],
+            "answer": "京都（嵐山）"
+          }
+        ],
+        "challengePrompts": [
+          "あなたが好きな所（出身地やお気に入りの観光地）について日本語で紹介文を書いてみましょう。"
+        ]
       }
     },
     {
@@ -7066,7 +7492,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l16-scene-i-5.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "山下先生の研究室で、ジョンさんと山下先生が話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l16-scene-i-intro.opus",
+          "introEn": "In Professor Yamashita’s lab, John and Professor Yamashita are talking.",
+          "hasAudio": true
         },
         {
           "id": "l16-scene-ii",
@@ -7105,7 +7535,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l16-scene-ii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "駅で、ジョンさんと駅員が話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l16-scene-ii-intro.opus",
+          "introEn": "At the station, John and a station attendant are talking.",
+          "hasAudio": true
         },
         {
           "id": "l16-scene-iii",
@@ -7160,7 +7594,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l16-scene-iii-5.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "学校で、山下先生とジョンさんが落とし物について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l16-scene-iii-intro.opus",
+          "introEn": "At school, Mr. Yamashita and John are talking about a lost item.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -7595,6 +8033,110 @@
         "grammarCount": 5,
         "dialogueCount": 3,
         "practiceCount": 47
+      },
+      "reading": {
+        "title": "まんが「ドラえもん」",
+        "titleReading": "Manga 'Doraemon'",
+        "format": "article",
+        "readingPoints": [
+          "Notice how the essay moves from cultural background (1970 magazine, 1973 TV anime) into a concrete story example ('Ankipan') and finishes with the reasons why Doraemon remains popular worldwide."
+        ],
+        "warmupQuestions": [
+          "あなたはどんなまんがを読んだことがありますか。",
+          "あなたの国でも「ドラえもん」が見られますか。"
+        ],
+        "vocabWordBank": [
+          "ア. 空",
+          "イ. 飛ぶ",
+          "ウ. 未来",
+          "エ. ひみつ",
+          "オ. 道具",
+          "カ. 助ける",
+          "キ. 写す",
+          "ク. 番組",
+          "ケ. 続く",
+          "コ. 味方",
+          "サ. 戻る"
+        ],
+        "vocabChecks": [
+          {
+            "id": "genki2-l16-vc-1",
+            "prompt": "ドラえもんは（　）から来たロボットです。 (future)",
+            "answer": "未来"
+          },
+          {
+            "id": "genki2-l16-vc-2",
+            "prompt": "いろいろな便利な（　）をポケットの中に持っています。 (tool)",
+            "answer": "道具"
+          },
+          {
+            "id": "genki2-l16-vc-3",
+            "prompt": "覚えたいことをこのパンに（　）て、食べます。 (to copy)",
+            "answer": "写す"
+          },
+          {
+            "id": "genki2-l16-vc-4",
+            "prompt": "ドラえもんは弱い子供の（　）です。 (person on one's side)",
+            "answer": "味方"
+          }
+        ],
+        "paragraphs": [
+          {
+            "ja": "子供の時、「空を飛んでみたい」「違う世界に行ってみたい」と思いませんでしたか。まんが「ドラえもん」の中でそんな夢がかないます。ドラえもんは未来から来たロボットです。未来のいろいろな便利な「ひみつ道具」をポケットの中に持っていて、小学生ののび太くんが困った時、その道具を使って助けてくれます。",
+            "en": "As a child, didn't you wish you could fly or visit another world? In the manga Doraemon, those dreams come true. Doraemon is a robot from the future carrying secret gadgets in his pocket to rescue elementary schooler Nobita whenever he's in trouble.",
+            "format": "article"
+          },
+          {
+            "ja": "ある日、のび太くんはテストがあるのを忘れて、ぜんぜん勉強しませんでした。困ったのび太くんはドラえもんに言いました。「ドラえもん、助けてよ。次のテストは自分で勉強するから。」 ドラえもんはポケットからパンのようなものを出して、のび太くんにあげました。「これは『アンキパン』だよ。覚えたいことをこのパンに写して、食べてみて。覚えられるから。」 のび太くんはパンに写して、全部食べました。もうテストは大丈夫です。のび太くんはうれしそうに学校に行きました……。",
+            "en": "One day Nobita forgot he had a test and hadn't studied at all. Pleading with Doraemon, he received 'Ankipan' (Memorization Bread)—transfer notes onto the bread, eat it, and remember everything! Confident, Nobita headed happily to school...",
+            "format": "article"
+          },
+          {
+            "ja": "まんが「ドラえもん」は一九七〇年に雑誌で始まりました。七三年にはテレビ番組になり、今も毎週続いています。どうしてドラえもんは人気があるのでしょうか。それは、ドラえもんが夢をたくさんくれるからです。例えば、「どこでもドア」。行きたい所を考えて、このドアを開けます。すると、ドアの向こうにはその場所があるのです。また、ドラえもんは弱い子供の味方です。子供たちはそんなやさしいドラえもんが大好きなのです。",
+            "en": "Doraemon began in magazines in 1970, became a weekly TV show in 1973, and remains popular because it grants dreams (like the 'Anywhere Door') and stands by weak children.",
+            "format": "article"
+          },
+          {
+            "ja": "そして、ドラえもんはのび太くんにいろいろなことを教えてくれます。「アンキパン」の話に戻りましょう。……教室でテストが始まりました。でも、のび太くんは何も覚えていません。のび太くんはテストの前に、おなかが痛くなって、トイレに行ったのです。やっぱり自分で勉強しなければいけないのです。ドラえもんのテレビ番組は、シンガポールやベトナムなど、日本以外の国でも見られます。あなたの国にもドラえもんが来るかもしれません。",
+            "en": "Doraemon also teaches lessons: back to the Ankipan story—when the test starts, Nobita remembers nothing because he got a stomachache and went to the restroom beforehand! You have to study yourself after all. Doraemon airs outside Japan too, in places like Singapore and Vietnam.",
+            "format": "article"
+          }
+        ],
+        "sourceCredit": "GENKI II (3rd ed.) Reading & Writing — Lesson 16 (II)",
+        "comprehensionQuestions": [
+          {
+            "id": "genki2-l16-rq-1",
+            "type": "open",
+            "prompt": "1. ドラえもんはどこから来ましたか。 / 2. ポケットの中に何を持っていますか。",
+            "answer": "1. 未来から来ました。 / 2. 未来のいろいろな便利な「ひみつ道具」を持っています。"
+          },
+          {
+            "id": "genki2-l16-rq-2",
+            "type": "open",
+            "prompt": "3.「アンキパン」はどんな道具ですか。 / 4.「どこでもドア」はどんな道具ですか。",
+            "answer": "3. 覚えたいことをパンに写して食べると覚えられる道具です。 / 4. 行きたい所を考えてドアを開けると、その場所へ行ける道具です。"
+          },
+          {
+            "id": "genki2-l16-rq-3",
+            "type": "open",
+            "prompt": "5. のび太くんのテストはどうでしたか。 / 6. どうして「ドラえもん」は人気がありますか（三つ）。 / 7. テレビ番組はどこで見られますか。",
+            "answer": "5. テストの前にトイレに行ったので、何も覚えていなくてぜんぜんできませんでした。 / 6. ①夢をたくさんくれる、②弱い子供の味方、③いろいろなことを教えてくれる。 / 7. 日本のほか、シンガポールやベトナムなど外国でも見られます。"
+          },
+          {
+            "id": "genki2-l16-rq-4",
+            "type": "mcq",
+            "prompt": "Put the Ankipan events in order (a: went to restroom, b: couldn't do test, c: copied & ate bread, d: forgot test, e: Doraemon gave Ankipan, f: asked Doraemon for help):",
+            "options": [
+              "(d) → (f) → (e) → (c) → (a) → (b)",
+              "(d) → (e) → (f) → (c) → (b) → (a)",
+              "(f) → (d) → (e) → (a) → (c) → (b)"
+            ],
+            "answer": "(d) → (f) → (e) → (c) → (a) → (b)"
+          }
+        ],
+        "challengePrompts": [
+          "あなたはドラえもんにどんな道具を出してもらいたいですか。それで何をしたいですか。ほしい道具について書きましょう。"
+        ]
       }
     },
     {
@@ -8980,7 +9522,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l17-scene-i-7.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "駅で、ソラさんとたけしさんが久しぶりに会って話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l17-scene-i-intro.opus",
+          "introEn": "At the station, Sora and Takeshi are talking—they haven’t seen each other in a while.",
+          "hasAudio": true
         },
         {
           "id": "l17-scene-ii",
@@ -9035,7 +9581,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l17-scene-ii-5.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "ソラさんとけんさんが、たけしさんについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l17-scene-ii-intro.opus",
+          "introEn": "Sora and Ken are talking about Takeshi.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -9492,6 +10042,95 @@
         "grammarCount": 6,
         "dialogueCount": 2,
         "practiceCount": 51
+      },
+      "reading": {
+        "title": "オノ・ヨーコ",
+        "titleReading": "Yoko Ono Biography",
+        "format": "article",
+        "readingPoints": [
+          "Grammar preview (l.7–9 食べなさい / 名前をつけなさい): Verb stem + なさい expresses a firm command.",
+          "Trace key years across Yoko Ono's biography (1933, 1953, 1964, 1966, 1969, 1971, 1975, 1980) to build a chronological timeline."
+        ],
+        "warmupQuestions": [
+          "ビートルズやオノ・ヨーコ（小野洋子）を知っていますか。どんな人だと思いますか。"
+        ],
+        "vocabWordBank": [
+          "ア. 芸術",
+          "イ. 主に",
+          "ウ. 詩",
+          "エ. 俳句",
+          "オ. 数える",
+          "カ. 雲",
+          "キ. 完成する",
+          "ク. 展覧会",
+          "ケ. 作品",
+          "コ. 虫めがね",
+          "サ. 影響を受ける",
+          "シ. 主夫",
+          "ス. 分野"
+        ],
+        "vocabChecks": [
+          {
+            "id": "genki2-l17-vc-1",
+            "prompt": "ヨーコは1964年に『グレープフルーツ』という（　）集を発表しました。 (poem)",
+            "answer": "詩"
+          },
+          {
+            "id": "genki2-l17-vc-2",
+            "prompt": "1966年にイギリスでヨーコの（　）がありました。 (art exhibition)",
+            "answer": "展覧会"
+          },
+          {
+            "id": "genki2-l17-vc-3",
+            "prompt": "ジョンはヨーコの詩に（　）、「イマジン」を作ったそうです。 (to be affected)",
+            "answer": "影響を受ける"
+          },
+          {
+            "id": "genki2-l17-vc-4",
+            "prompt": "ジョンは音楽活動をやめて、（　）になります。 (house husband)",
+            "answer": "主夫"
+          }
+        ],
+        "paragraphs": [
+          {
+            "ja": "オノ・ヨーコ（小野洋子）は1933年に東京で生まれました。ヨーコの両親は芸術が好きで、ヨーコも子供の時、ピアノを習っていました。ヨーコは1953年、父親の仕事で家族とアメリカに行き、ニューヨークの大学に入りました。大学では主に音楽と詩を勉強しました。1964年、31歳の時、ヨーコは自分の詩を集めて『グレープフルーツ』を発表します。ヨーコの詩は短くて、俳句みたいです。\n「数えなさい — 雲を数えて 名前をつけなさい」\nこの詩は、読んだ人が雲を数えて名前をつけた時に完成します。",
+            "en": "Yoko Ono was born in Tokyo in 1933 to art-loving parents. In 1953 she moved to the US and studied music and poetry in New York. In 1964 she published 'Grapefruit,' featuring brief haiku-like participatory poems ('Count the clouds / Name them').",
+            "format": "article"
+          },
+          {
+            "ja": "1966年、イギリスでヨーコの展覧会がありました。その中の作品の一つが「天井の絵」でした。見に来た人は、はしごの上で虫めがねを使って天井にある絵を見るのです。ある日、一人の髪が長い男が来て、虫めがねで天井の絵を見てみました。そこには小さい \"yes\" の文字がありました。\"yes\"――この言葉に、男はとても感動しました。彼の名前はジョン・レノン。有名なロックバンド、ビートルズのメンバーでした。その後、二人はいっしょに音楽活動や芸術活動を始めます。そして、三年後、二人は結婚しました。",
+            "en": "At her 1966 UK exhibition, visitors climbed a ladder with a magnifying glass to read a tiny word 'yes' on the ceiling. John Lennon was deeply moved by it; they began collaborating in music and art and married three years later (1969).",
+            "format": "article"
+          },
+          {
+            "ja": "1960年代、世界はベトナム戦争の中にありました。ヨーコとジョンはいろいろな平和活動をしました。1971年に、二人は平和のための歌、「ハッピー・クリスマス（戦争は終わった）」を作りました。同じ年、ジョンは「イマジン」を発表しました。ヨーコは『グレープフルーツ』の中である言葉を何度も使っています。それが \"imagine\" です。ジョンはヨーコの詩に影響を受けて、この歌を作ったそうです。1975年、ヨーコとジョンの間には男の子ショーンが生まれ、ジョンは音楽活動をやめて、主夫になります。",
+            "en": "In the late 1960s and 1971 they campaigned for peace with 'Happy Xmas' and John's 'Imagine'—inspired by Yoko's repeated use of 'imagine' in Grapefruit. Their son Sean was born in 1975 and John became a househusband.",
+            "format": "article"
+          },
+          {
+            "ja": "1980年、ジョンはまた音楽活動を始め、ヨーコと一枚のアルバムを発表しました。この中の歌、「スターティング・オーバー」は大ヒットになりました。しかし、この年の12月8日、ヨーコとジョンがニューヨークの家の前で車を降りて歩いていた時、ジョンは銃で撃たれました。ジョンが死んでからも、オノ・ヨーコは芸術の分野でいろいろな作品を発表し、平和のための活動をしています。",
+            "en": "In 1980 they returned with an album featuring 'Starting Over,' which became a hit—before John was tragically shot on December 8. Since his passing, Yoko Ono has continued creating art and advocating for peace.",
+            "format": "article"
+          }
+        ],
+        "sourceCredit": "GENKI II (3rd ed.) Reading & Writing — Lesson 17 (II)",
+        "comprehensionQuestions": [
+          {
+            "id": "genki2-l17-rq-1",
+            "type": "open",
+            "prompt": "オノ・ヨーコの年表（1933年 / 1953年 / 1964年 / 1966年）を完成させましょう。",
+            "answer": "1933年：東京で生まれる / 1953年：家族とアメリカに行く / 1964年：『グレープフルーツ』を発表する / 1966年：イギリスで展覧会をする"
+          },
+          {
+            "id": "genki2-l17-rq-2",
+            "type": "open",
+            "prompt": "年表の後半（1969年 / 1971年 / 1975年 / 1980年）を完成させましょう。",
+            "answer": "1969年：ジョン・レノンと結婚する / 1971年：「ハッピー・クリスマス」「イマジン」を発表 / 1975年：ショーンが生まれ、ジョンが主夫になる / 1980年：ジョンとアルバムを発表・ジョンが亡くなる"
+          }
+        ],
+        "challengePrompts": [
+          "Write a short biography in Japanese about a historical figure, artist, or musician you respect using chronology markers (〜年)."
+        ]
       }
     },
     {
@@ -10830,7 +11469,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l18-scene-i-5.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "レストランで、店長とジョンさんがアルバイトについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l18-scene-i-intro.opus",
+          "introEn": "At the restaurant, the manager and John are talking about part-time work.",
+          "hasAudio": true
         },
         {
           "id": "l18-scene-ii",
@@ -10869,7 +11512,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l18-scene-ii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "レストランで、客とジョンさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l18-scene-ii-intro.opus",
+          "introEn": "At a restaurant, a customer and John are talking.",
+          "hasAudio": true
         },
         {
           "id": "l18-scene-iii",
@@ -10932,7 +11579,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l18-scene-iii-6.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "仕事のあとで、店長とジョンさんが今日を振り返って話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l18-scene-iii-intro.opus",
+          "introEn": "After work, the store manager and John are talking about today.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -11390,6 +12041,111 @@
         "grammarCount": 7,
         "dialogueCount": 3,
         "practiceCount": 52
+      },
+      "reading": {
+        "title": "大学生のアルバイト & 橋本くんの大学生活",
+        "titleReading": "だいがくせいのアルバイト・はしもとくんのだいがくせいかつ",
+        "format": "survey",
+        "readingPoints": [
+          "Part 2 Note: This newspaper article uses plain short form (〜だ / 〜する / 〜つもりだ), which is standard for journalistic writing rather than casual speech."
+        ],
+        "warmupQuestions": [
+          "1. あなたはアルバイトをしたことがありますか。どんなアルバイトですか。",
+          "2. あなたの国で人気があるアルバイトは何ですか。"
+        ],
+        "vocabWordBank": [
+          "ア. 目的",
+          "イ. 収入",
+          "ウ. 〜未満",
+          "エ. 〜以上",
+          "オ. 生活のゆとり",
+          "カ. 貯金する",
+          "キ. ワンルームマンション",
+          "ク. 食費",
+          "ケ. 家庭教師",
+          "コ. 力仕事",
+          "サ. 初めは",
+          "シ. 親しい"
+        ],
+        "vocabChecks": [
+          {
+            "id": "genki2-l18-vc-1",
+            "prompt": "女子学生のアルバイトの（　）で一番多いのは「旅行したい」です。 (purpose)",
+            "answer": "目的"
+          },
+          {
+            "id": "genki2-l18-vc-2",
+            "prompt": "毎月のアルバイトの（　）が5万円以上の人は27%です。 (income)",
+            "answer": "収入"
+          },
+          {
+            "id": "genki2-l18-vc-3",
+            "prompt": "橋本くんは大学の近くの（　）に住んでいる。 (studio apartment)",
+            "answer": "ワンルームマンション"
+          },
+          {
+            "id": "genki2-l18-vc-4",
+            "prompt": "引っ越しなどの（　）をすることもある。 (physical labor)",
+            "answer": "力仕事"
+          }
+        ],
+        "paragraphs": [
+          {
+            "ja": "【読み物1：日本の大学生のアルバイト調査（全国大学生活協同組合連合会 2019年）】\n■ アルバイトをしていますか：はい 76% ／ いいえ 24%\n■ 毎月のアルバイトの収入：2万円未満 9% ／ 2万円以上 11% ／ 3万円以上 18% ／ 4万円以上 14% ／ 5万円以上 27% ／ 7万円以上 21%\n■ アルバイトの目的（女子学生 / 男子学生）：旅行したい (37% / 24%)、生活のゆとりがほしい (21% / 24%)、生活費 (19% / 25%)、サークルで使う (23% / 24%)、洋服が買いたい (25% / 11%)、貯金したい (17% / 14%)",
+            "en": "Japanese University Students' Part-Time Work Survey: 76% work part-time. Monthly income ranges from <¥20k (9%) to ¥50k–¥70k (27%) and ¥70k+ (21%). Top female goal: travel (37%); top male goal: living expenses (25%).",
+            "format": "survey"
+          },
+          {
+            "ja": "【読み物2：新聞記事「橋本くんの大学生活」】 橋本くんは大学三年生だ。大学の近くのワンルームマンションに住んでいる。家賃は一か月五万円だ。食費、電気代などを入れて、一か月の生活費は、十万円ぐらいだ。毎月、両親が七万円送ってくれる。",
+            "en": "Newspaper Profile — Hashimoto's College Life: Hashimoto is a college junior living in a studio apartment near campus (¥50,000 rent; total monthly living expenses ~¥100,000, with ¥70,000 sent by his parents).",
+            "format": "newspaper"
+          },
+          {
+            "ja": "今、家庭教師をしたり、大学の食堂でアルバイトをしたりしている。家庭教師は一週間に一回、食堂は三日だ。時々、引っ越しなどの力仕事もする。アルバイトをしながら勉強するのは大変だ。時々遅刻したり、授業をサボったりしてしまう。",
+            "en": "He tutors once a week, works at the campus cafeteria three days a week, and occasionally does moving labor. Studying while working is tough—he's sometimes late or skips class.",
+            "format": "newspaper"
+          },
+          {
+            "ja": "橋本くんは空手のサークルに入っている。一週間に三日、練習をする。また、時々サークルのみんなと飲みに行く。「お酒は好きじゃないから、初めはあまり行きたくなかったんです。でも、そのおかげで、先輩たちと親しくなれたし、今の彼女にも会えたんですよ。」 来週から試験が始まる。同じクラスの友だちにノートを貸してもらって、図書館で勉強するつもりだ。「もっと早く勉強を始めればよかった」と思っている。橋本くんは今、試験が終わってから、サークルのみんなと旅行に行くのを楽しみにしている。",
+            "en": "He practices karate three times a week and goes drinking with clubmates—despite disliking alcohol at first, it helped him bond with seniors and meet his girlfriend. With exams next week, he wishes he had started studying earlier, and looks forward to a post-exam club trip.",
+            "format": "newspaper"
+          },
+          {
+            "ja": "■ 参考データ：一人暮らし大学生の1か月の生活費（計 129,090円）＝ 食費 26,390円 / 家賃・電気代など 53,930円 / 本代 1,860円 / 電車・バス代など 4,070円 / 電話代 3,550円 / その他 39,290円",
+            "en": "Reference Data — Average Single College Student Monthly Expenses (Total ¥129,090): Food ¥26,390 / Rent & utilities ¥53,930 / Books ¥1,860 / Transit ¥4,070 / Phone ¥3,550 / Other ¥39,290.",
+            "format": "survey"
+          }
+        ],
+        "sourceCredit": "GENKI II (3rd ed.) Reading & Writing — Lesson 18 (II & III)",
+        "comprehensionQuestions": [
+          {
+            "id": "genki2-l18-rq-1",
+            "type": "open",
+            "prompt": "[アルバイト調査] 1. アルバイトをしている人としていない人と、どちらのほうが多いですか。 / 2. 毎月5万円以上収入がある人は合計何%ですか。",
+            "answer": "1. アルバイトをしている人のほうが多いです（76%）。 / 2. 48%（5万円以上27% + 7万円以上21%）。"
+          },
+          {
+            "id": "genki2-l18-rq-2",
+            "type": "open",
+            "prompt": "[アルバイト調査] 3. 女子学生の目的で一番多いのは何ですか。 / 4. 男子学生の目的で一番少ないのは何ですか。",
+            "answer": "3. 旅行したい（37%）。 / 4. 洋服が買いたい（11%）。"
+          },
+          {
+            "id": "genki2-l18-rq-3",
+            "type": "open",
+            "prompt": "[新聞記事] 1. 橋本くんはどこに住んでいますか。 / 2. どんなアルバイトをしていますか。",
+            "answer": "1. 大学の近くのワンルームマンションです（家賃5万円）。 / 2. 家庭教師（週1回）、大学の食堂（週3日）、時々引っ越しなどの力仕事をしています。"
+          },
+          {
+            "id": "genki2-l18-rq-4",
+            "type": "open",
+            "prompt": "[新聞記事] 3. サークルの友だちと飲みに行って、どんないいことがありましたか。 / 4. 今、何をしなければいけませんか。何を楽しみにしていますか。",
+            "answer": "3. 先輩たちと親しくなれて、今の彼女にも会えました。 / 4. 試験のためにノートを借りて勉強しなければいけません。試験後にサークルのみんなと旅行に行くのを楽しみにしています。"
+          }
+        ],
+        "challengePrompts": [
+          "Write a newspaper-style profile article in third person short form about a student's lifestyle (or make a class survey and summarize the results)."
+        ]
       }
     },
     {
@@ -12558,7 +13314,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l19-scene-i-5.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "空港で、たけしさんと部長が話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l19-scene-i-intro.opus",
+          "introEn": "At the airport, Takeshi and the department head are talking.",
+          "hasAudio": true
         },
         {
           "id": "l19-scene-ii",
@@ -12597,7 +13357,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l19-scene-ii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "レストランで、店員とたけしさんが席について話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l19-scene-ii-intro.opus",
+          "introEn": "At a restaurant, Takeshi and a server are sitting at a table and talking.",
+          "hasAudio": true
         },
         {
           "id": "l19-scene-iii",
@@ -12652,7 +13416,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l19-scene-iii-5.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "部長の家の前で、部長とたけしさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l19-scene-iii-intro.opus",
+          "introEn": "The department head and Takeshi are talking in front of the department head’s house.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -13017,6 +13785,117 @@
         "grammarCount": 5,
         "dialogueCount": 3,
         "practiceCount": 42
+      },
+      "reading": {
+        "title": "お礼の手紙 & マリアさんのメール",
+        "titleReading": "おれいのてがみ・マリアさんのメール",
+        "format": "letter",
+        "readingPoints": [
+          "Study Japanese letter conventions (seasonal opening like パリではさむい日がつづいていますが、東京はいかがですか, closing お体を大切になさってください) alongside formal request email structure (突然のメールで失礼します, どうぞよろしくお願いします).",
+          "Useful greeting card phrases: あけましておめでとうございます / 暑中お見舞い申し上げます / ご卒業・ご結婚おめでとうございます。"
+        ],
+        "warmupQuestions": [
+          "あなたはよく手紙やグリーティングカードを書きますか。どんな時に書きますか。"
+        ],
+        "vocabWordBank": [
+          "ア. いかが",
+          "イ. たつ",
+          "ウ. お世話になる",
+          "エ. 思い出す",
+          "オ. なつかしい",
+          "カ. みな様",
+          "キ. 大切にする",
+          "ク. 突然",
+          "ケ. 〜の紹介で",
+          "コ. 電気工学",
+          "サ. 申し込み",
+          "シ. 申し訳ありません"
+        ],
+        "vocabChecks": [
+          {
+            "id": "genki2-l19-vc-1",
+            "prompt": "日本を出てから三か月も（　）てしまいました。 (pass [time])",
+            "answer": "たつ"
+          },
+          {
+            "id": "genki2-l19-vc-2",
+            "prompt": "留学中はたいへん（　）。 (to be in someone's care)",
+            "answer": "お世話になる"
+          },
+          {
+            "id": "genki2-l19-vc-3",
+            "prompt": "（　）のメールで失礼します。 (suddenly)",
+            "answer": "突然"
+          },
+          {
+            "id": "genki2-l19-vc-4",
+            "prompt": "友人のモハメッド（　）メールを書いています。 (through the introduction of)",
+            "answer": "〜の紹介で"
+          }
+        ],
+        "paragraphs": [
+          {
+            "ja": "【読み物1：ジャン・ベルナールのお礼の手紙】 小野様\nパリではさむい日がつづいていますが、東京はいかがですか。もっと早く手紙を書こうと思っていたのですが、大学の授業でいそがしくて、日本を出てから三か月もたってしまいました。",
+            "en": "Dear Ono family: Cold days continue in Paris—how is Tokyo? I meant to write sooner, but university classes kept me busy and three months passed since leaving Japan.",
+            "format": "letter"
+          },
+          {
+            "ja": "留学中はたいへんお世話になりました。はじめは日本語がわからなくて、不安でした。でもお母さんのおかげで、日本語が上手になりました。日本語や日本の生活についていろいろ教えてくださってどうもありがとうございました。お姉さんといっしょにテニスをしたり、お兄さんとしょうぎをしたりしたことを今も思い出します。お父さんが作ってくれたカレーもなつかしいです。日本に行って本当によかったと思います。",
+            "en": "Thank you for everything during my homestay. Though nervous about Japanese at first, your kindness helped me improve. I fondly recall playing tennis with your daughter, shogi with your son, and your father's curry.",
+            "format": "letter"
+          },
+          {
+            "ja": "私はこの冬休みに自分で漢字を勉強しようと思っています。来年大学を卒業したら、もう一度日本にもどるつもりです。その時、会えるのを楽しみにしています。それでは、みな様によろしくおつたえください。お体を大切になさってください。\n\n十二月十日\nジャン・ベルナール",
+            "en": "I plan to study kanji over winter break and return to Japan after graduating next year. Please take good care of yourselves. — Dec 10, Jean Bernard",
+            "format": "letter"
+          },
+          {
+            "ja": "【読み物2：マリアさんのメール】 From：Maria Lopez <marial@cali-u.edu> ／ 宛先：parks@sakura-u.ac.jp ／ 件名：はじめまして ／ パク・スーマン様\n突然のメールで失礼します。私はマリア・ロペスと言います。友人のモハメッドさんの紹介でメールを書いています。",
+            "en": "Maria's Email to Suman Park: Excuse the sudden email. I'm Maria Lopez, writing through our friend Mohammed's introduction.",
+            "format": "email"
+          },
+          {
+            "ja": "私は今、カリフォルニア大学の四年生です。卒業したら、日本の大学院で国際政治を勉強しようと思っています。私の専攻は政治で、大学では特にアメリカと日本の関係について勉強しました。パクさんは日本の大学院で電気工学を研究していらっしゃると聞きました。日本の大学院について教えていただけないでしょうか。",
+            "en": "I'm a UC senior hoping to study international politics at a Japanese grad school. Knowing you're researching electrical engineering there, could you tell me about Japanese grad schools?",
+            "format": "email"
+          },
+          {
+            "ja": "大学院に入る前に、日本語の試験を受けなければいけないと聞きましたが、パクさんは試験のためにどんな勉強をなさいましたか。また、日本は生活費が高いそうなので、奨学金の申し込みをしたいのですが、どうしたらいいでしょうか。もし奨学金がもらえなかったら、アルバイトを探そうと思っています。留学生がアルバイトを見つけるのはむずかしいでしょうか。質問が多くなってしまって、申し訳ありません。お忙しいと思いますが、どうぞよろしくお願いします。 ／ マリア・ロペス ／ marial@cali-u.edu",
+            "en": "What study did you do for the Japanese exam, how can I apply for a scholarship, and is it hard for exchange students to find part-time jobs? Apologies for so many questions, and thank you in advance! — Maria Lopez",
+            "format": "email"
+          }
+        ],
+        "sourceCredit": "GENKI II (3rd ed.) Reading & Writing — Lesson 19 (II & III)",
+        "comprehensionQuestions": [
+          {
+            "id": "genki2-l19-rq-1",
+            "type": "mcq",
+            "prompt": "[A-2] Seasonal greetings: Which season matches「今年初めて雪が降りました。」?",
+            "options": [
+              "冬 (Winter)",
+              "春 (Spring)",
+              "夏 (Summer)",
+              "秋 (Autumn)"
+            ],
+            "answer": "冬 (Winter)"
+          },
+          {
+            "id": "genki2-l19-rq-2",
+            "type": "open",
+            "prompt": "[お礼の手紙] 1. ジャンさんはどうしてもっと早く手紙を書かなかったのですか。 / 2. 何がなつかしいですか。 / 3. 冬休みに何をし、いつ日本にもどりますか。",
+            "answer": "1. 大学の授業でいそがしかったからです。 / 2. お姉さんとのテニス、お兄さんとのしょうぎ、お父さんのカレーです。 / 3. 冬休みに漢字を勉強し、来年大学を卒業したら日本にもどるつもりです。"
+          },
+          {
+            "id": "genki2-l19-rq-3",
+            "type": "open",
+            "prompt": "[マリアさんのメール B] マリアさんは今何を勉強し、卒業後どうしたいですか。またメールでパクさんに聞いた三つの質問は何ですか。",
+            "answer": "カリフォルニア大学で政治（特に米日関係）を勉強中で、日本の大学院で国際政治を勉強したい。質問：①試験のためにどんな勉強をしたか、②奨学金の申し込みはどうしたらいいか、③留学生がアルバイトを見つけるのはむずかしいか。"
+          }
+        ],
+        "challengePrompts": [
+          "A. Write a thank-you letter to someone who helped you.",
+          "B. Write an email to a Japanese person or mentor asking three thoughtful questions using polite expressions (いらっしゃいます / なさいます / 〜ていただけないでしょうか)."
+        ]
       }
     },
     {
@@ -14320,7 +15199,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l20-scene-i-6.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "電気店で、メアリーさんと店員が話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l20-scene-i-intro.opus",
+          "introEn": "Mary and a store clerk are talking at an electronics store.",
+          "hasAudio": true
         },
         {
           "id": "l20-scene-ii",
@@ -14391,7 +15274,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l20-scene-ii-7.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "街の道で、メアリーさんとおじいさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l20-scene-ii-intro.opus",
+          "introEn": "Mary and an elderly man are talking on the street.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -14827,6 +15714,104 @@
         "grammarCount": 6,
         "dialogueCount": 2,
         "practiceCount": 49
+      },
+      "reading": {
+        "title": "猫の皿",
+        "titleReading": "ねこのさら (The Cat's Plate — Rakugo)",
+        "format": "story",
+        "readingPoints": [
+          "Enjoy one of Japan's most famous traditional comic monologues (落語), noting how respectful/humble expressions highlight the teahouse owner's clever turnabout."
+        ],
+        "warmupQuestions": [
+          "日本の伝統的な話芸「落語（らくご）」を知っていますか。"
+        ],
+        "vocabWordBank": [
+          "ア. 落語家",
+          "イ. 身ぶり",
+          "ウ. 茶店",
+          "エ. えさ",
+          "オ. 両",
+          "カ. あんなに",
+          "キ. だます",
+          "ク. 抱く",
+          "ケ. にこにこする",
+          "コ. 絶対に",
+          "サ. がっかりする",
+          "シ. ひっかく"
+        ],
+        "vocabChecks": [
+          {
+            "id": "genki2-l20-vc-1",
+            "prompt": "（　）は一人でいろいろな声や身ぶりを使って話をします。 (comic storyteller)",
+            "answer": "落語家"
+          },
+          {
+            "id": "genki2-l20-vc-2",
+            "prompt": "主人を（　）て、あの高い皿をもらおうと考えました。 (to deceive)",
+            "answer": "だます"
+          },
+          {
+            "id": "genki2-l20-vc-3",
+            "prompt": "主人は（　）に皿を渡しませんでした。 (definitely / never)",
+            "answer": "絶対に"
+          },
+          {
+            "id": "genki2-l20-vc-4",
+            "prompt": "皿はもらえないし、猫に（　）し、男はがっかりしました。 (scratch)",
+            "answer": "ひっかく"
+          }
+        ],
+        "paragraphs": [
+          {
+            "ja": "落語は今から三百年以上前の江戸時代に始まりました。この時代にたくさんの人の前でおもしろい話をして、お金をもらう人がいました。このおもしろい話を落語と言い、落語をする人を落語家と言います。落語家は一人でいろいろな声や身ぶりを使って、おもしろい話をします。今でも落語はとても人気があります。江戸時代の落語の一つ、「猫の皿」を読んでみましょう。",
+            "en": "Rakugo began over 300 years ago in the Edo period. Storytellers perform solo using shifting voices and gestures with just a fan and cloth. Let's read the classic Edo story 'The Cat's Plate.'",
+            "format": "story"
+          },
+          {
+            "ja": "ある所に、一人の男がいました。男はいなかに行って古い物を買い、江戸でそれを高い値段で売っていました。ある日、男は川の近くにある茶店に入りました。男は茶店でお茶を飲みながら、外を見ていました。その時、猫が歩いてきて、えさが入った皿の前で止まりました。男はびっくりしました。その皿はとてもめずらしい物で、一枚三百両もする皿だったのです。",
+            "en": "An antique dealer who bought old items in the countryside to sell high in Edo stopped at a riverside teahouse. Noticing a cat eating from a saucer, he gasped—the dish was a rare antique worth 300 ryo!",
+            "format": "story"
+          },
+          {
+            "ja": "男は思いました。「茶店の主人はあの皿がいくらか知らないんだ。だからあんなに高い物を猫の皿に使っているんだ。そうだ！主人をだまして、あの皿をいただこう！」\n男は猫を抱き、にこにこしながら主人に言いました。「かわいい猫だね。私は猫が大好きなんだ。前に猫を飼っていたけど、どこかに行っちゃって……。ご主人、この猫くれないか。」\n「無理でございます。この猫は私の家族みたいで、とてもかわいいんです。」と主人は言いました。「じゃあ、三両払うから、どうだ？」 三両というお金はとても大きいお金です。「わかりました。猫をさしあげましょう。」 茶店の主人はうれしそうに言いました。",
+            "en": "Thinking the owner didn't know the plate's value, the dealer pretended to love the cat and offered a huge sum—3 ryo—just to buy the cat, figuring the dirty plate would come free. The owner happily agreed.",
+            "format": "story"
+          },
+          {
+            "ja": "「やった！」 男は心の中で笑いました。そして主人に三両払って、言いました。「この猫の皿もいっしょに持っていくよ。」「それはさしあげられません。」 主人は言いました。「どうして。こんなきたない皿。いいだろう。」 男は何度も頼みましたが、主人は絶対に皿を譲りませんでした。男はがっかりしました。その時、猫が男をひっかきました。「痛い！何だ、この猫！こんな猫、いらないよ！」",
+            "en": "When the dealer tried to take the saucer too, the owner flatly refused! Frustrated—and scratched by the angry cat—the dealer shouted he didn't want the cat after all.",
+            "format": "story"
+          },
+          {
+            "ja": "皿はもらえないし、猫はひっかくし、最悪です。男は主人に聞いてみました。「どうしてその皿を渡したくないんだ。」「これはとてもめずらしい皿で、一枚三百両もいたします。家に置くとあぶないので、こちらに持ってきたんです。」\n主人は話を続けました。「それに、ここに皿を置いておくと、時々猫が三両で売れるんですよ。」",
+            "en": "Demanding why the owner wouldn't part with the 'dirty plate,' the owner smiled: 'It's a priceless 300-ryo antique I keep here safely... and besides, leaving it here lets me sell the cat for 3 ryo every now and then!'",
+            "format": "story"
+          }
+        ],
+        "sourceCredit": "GENKI II (3rd ed.) Reading & Writing — Lesson 20 (II)",
+        "comprehensionQuestions": [
+          {
+            "id": "genki2-l20-rq-1",
+            "type": "open",
+            "prompt": "1. 男はどんな仕事をしていましたか。 / 2. 茶店にあった皿の値段はいくらですか。",
+            "answer": "1. いなかに行って古い物を買い、江戸で高い値段で売っていました。 / 2. 一枚三百両です。"
+          },
+          {
+            "id": "genki2-l20-rq-2",
+            "type": "open",
+            "prompt": "3. どうして男は猫をほしがったのですか。 / 4. いくらで猫を買いましたか。皿は持って帰りましたか。",
+            "answer": "3. 主人をだまして高い皿もいっしょにもらおうと思ったからです。 / 4. 三両で買いました。いいえ、主人が渡さなかったので皿は持って帰れませんでした。"
+          },
+          {
+            "id": "genki2-l20-rq-3",
+            "type": "open",
+            "prompt": "6. どうして主人は皿を茶店に置いておくのですか。 / 7. 主人と男と、どちらがかしい (clever) ですか。",
+            "answer": "6. 高価で家に置くと危ないのと、ここに置いておくと時々猫が三両で売れるからです。 / 7. 茶店の主人のほうがかしこいです。"
+          }
+        ],
+        "challengePrompts": [
+          "Read one of the four-panel comic strips from the textbook (or tell a humorous twist ending story you know) and write it in Japanese."
+        ]
       }
     },
     {
@@ -16094,7 +17079,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l21-scene-i-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "ジョンさんが大家さんの家へ走って行き、どろぼうについて話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l21-scene-i-intro.opus",
+          "introEn": "John is running to the landlord’s house to tell him about the thief.",
+          "hasAudio": true
         },
         {
           "id": "l21-scene-ii",
@@ -16165,7 +17154,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l21-scene-ii-7.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "ジョンさんのアパートで、警察官とジョンさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l21-scene-ii-intro.opus",
+          "introEn": "At John’s apartment, a police officer and John are talking.",
+          "hasAudio": true
         },
         {
           "id": "l21-scene-iii",
@@ -16212,7 +17205,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l21-scene-iii-4.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "数日後、大家さんとジョンさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l21-scene-iii-intro.opus",
+          "introEn": "A few days later, the landlord and John are talking.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -16712,6 +17709,102 @@
         "grammarCount": 5,
         "dialogueCount": 3,
         "practiceCount": 56
+      },
+      "reading": {
+        "title": "厄年",
+        "titleReading": "やくどし (Unlucky Ages & A Break-In)",
+        "format": "article",
+        "readingPoints": [
+          "Cultural Note: 厄年 (yakudoshi) are traditional 'unlucky ages' (men 25/42/61, women 19/33/37) when people visit shrines for protective charms (お守り).",
+          "Notice passive-adversative verbs (飼っていた犬に死なれました / どろぼうに入られました) expressing unfortunate events happening to the narrator."
+        ],
+        "warmupQuestions": [
+          "1. あなたの国にはどんな迷信（めいしん）がありますか。",
+          "2. 今までに悪いことがたくさん起こった時がありましたか。その時どうしましたか。"
+        ],
+        "vocabWordBank": [
+          "ア. 迷信",
+          "イ. 起こる",
+          "ウ. 入院する",
+          "エ. 占い",
+          "オ. 気にする",
+          "カ. 一生懸命",
+          "キ. ぜいたくをする",
+          "ク. めったに〜ない",
+          "ケ. ところが",
+          "コ. 楽しみ",
+          "サ. 通う",
+          "シ. 不便な",
+          "ス. お守り"
+        ],
+        "vocabChecks": [
+          {
+            "id": "genki2-l21-vc-1",
+            "prompt": "私は占いや（　）が大きらいです。 (superstition)",
+            "answer": "迷信"
+          },
+          {
+            "id": "genki2-l21-vc-2",
+            "prompt": "友だちは重い病気になって（　）しなければいけませんでした。 (be hospitalized)",
+            "answer": "入院する"
+          },
+          {
+            "id": "genki2-l21-vc-3",
+            "prompt": "バスは一時間に一台しか来ないので、とても（　）です。 (inconvenient)",
+            "answer": "不便な"
+          },
+          {
+            "id": "genki2-l21-vc-4",
+            "prompt": "今度、弟か妹に（　）を送ってもらおうと思います。 (charm / amulet)",
+            "answer": "お守り"
+          }
+        ],
+        "paragraphs": [
+          {
+            "ja": "「厄年」という言葉を聞いたことがありますか。昔から多くの日本人は、厄年に悪いことがよく起こると信じています。男の人の厄年は二十五歳と四十二歳と六十一歳、女の人の厄年は十九歳と三十三歳と三十七歳です。これはただの迷信だと言う人もいますが、厄年に大変なことを経験する人も多いそうです。ある友だちは台風で家が壊れてしまいました。ある友だちは飼っていた犬に死なれました。また、ある友だちは急に重い病気になって入院しなければいけませんでした。私は今年が厄年です。友だちは気をつけたほうがいいと言いましたが、私は占いや迷信が大きらいなので、初めはぜんぜん気にしていませんでした。でも……",
+            "en": "Have you heard of yakudoshi (unlucky years)? Traditionally, Japanese believe misfortunes strike men at 25/42/61 and women at 19/33/37—houses ruined by typhoons, pets passing, sudden illness. This year is my yakudoshi, though disliking superstition I paid no attention at first. Yet...",
+            "format": "article"
+          },
+          {
+            "ja": "私は今、オーストラリアで勉強しています。外国で勉強するのは長い間の夢でした。日本で大学を卒業してから、一生懸命仕事をしてお金をためました。そして、去年ここに来ました。ここには若い日本人の留学生がたくさんいます。みんな親にお金を送ってもらって、いいアパートに住んで、いい車に乗っています。休みには、いろいろな所に旅行に行ったりしています。私はそんなぜいたくができません。安いアパートに住んで、めったに外で食事をしたり、旅行に行ったりしません。でも、夢がかなったので、毎日がとても幸せでした。ほかの日本人をうらやましいと思ったことはありませんでした。",
+            "en": "I'm studying in Australia after saving hard post-graduation. Unlike wealthy Japanese students supported by parents, I live frugally in a cheap apartment, rarely dine out or travel—but living my dream made me completely happy.",
+            "format": "article"
+          },
+          {
+            "ja": "ところが、きのう大変なことがありました。アパートに帰った時、ドアのかぎが壊され、部屋がめちゃくちゃになっていたのです。びっくりして何が起こったのかわかりませんでした。でも、すぐ「どろぼうに入られた。」と気がつきました。いろいろな物を取られました。パソコン、カメラ、時計、そして自転車も。ネットで日本の家族と話したり、ビデオを見たりするのは、私の楽しみでした。カメラにはオーストラリアで初めて行った旅行の写真が入っていました。自転車は、学校に通う時使っていました。今日からバスで通わなければいけません。バスはよく遅れるし、一時間に一台しか来ないから、とても不便です。",
+            "en": "However, yesterday I came home to a broken lock and trashed room—robbed! My laptop, camera with first-trip photos, watch, and bicycle were all stolen. Now I must take a slow, once-an-hour bus to school.",
+            "format": "article"
+          },
+          {
+            "ja": "「どうしてどろぼうは私のアパートに入ったんだろう。どうしてお金持ちの日本人のアパートに入らなかったんだろう。」と思ってしまいました。日本人の友だちに話したら、「厄年だから、やっぱり悪いことが起こったんだよ。」と言われました。今、とても心配です。また悪いことが起こるかもしれません。今度、弟か妹にお守りを送ってもらおうと思います。みなさんは厄年を信じますか。",
+            "en": "Wondering why my cheap apartment was targeted, a Japanese friend insisted it was because of yakudoshi. Now worried more bad luck might strike, I plan to ask my sibling to send me a protective charm. Do you believe in yakudoshi?",
+            "format": "article"
+          }
+        ],
+        "sourceCredit": "GENKI II (3rd ed.) Reading & Writing — Lesson 21 (II)",
+        "comprehensionQuestions": [
+          {
+            "id": "genki2-l21-rq-1",
+            "type": "open",
+            "prompt": "1. 厄年にこの人の友だちはどんなことを経験しましたか（三つ）。 / 2. オーストラリアに行く前、厄年を信じていましたか。",
+            "answer": "1. (1)台風で家が壊れた / (2)飼っていた犬に死なれた / (3)急に重い病気になって入院した。 / 2. いいえ、占いや迷信がきらいだったので気にしていませんでした。"
+          },
+          {
+            "id": "genki2-l21-rq-2",
+            "type": "open",
+            "prompt": "3. この人の夢は何でしたか。 / 4. 若い日本人の留学生とはどんなところが違いますか。",
+            "answer": "3. 外国で勉強することです。 / 4. 他の学生は親にお金を送ってもらいぜいたくな生活をしているが、この人は自分で働いて貯めたお金で質素に生活している。"
+          },
+          {
+            "id": "genki2-l21-rq-3",
+            "type": "open",
+            "prompt": "5. きのう何があり、何を取られましたか。 / 7. 今日からどうやって学校に通いますか。 / 9. 今、厄年を信じていますか。",
+            "answer": "5. どろぼうに入られ、パソコン・カメラ・時計・自転車を取られました。 / 7. バスで通います。 / 9. 少し心配になって、お守りを送ってもらおうと思っています。"
+          }
+        ],
+        "challengePrompts": [
+          "Write a short essay in Japanese about an unfortunate or surprising bad experience that happened to you."
+        ]
       }
     },
     {
@@ -18012,7 +19105,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l22-scene-i-5.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "メアリーさんのホストマザーとお母さんとまなさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l22-scene-i-intro.opus",
+          "introEn": "Mary’s host mother, her own mother, and Mana are talking.",
+          "hasAudio": true
         },
         {
           "id": "l22-scene-ii",
@@ -18051,7 +19148,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l22-scene-ii-3.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "メアリーさんの部屋で、まなさんとメアリーさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l22-scene-ii-intro.opus",
+          "introEn": "Mana and Mary are talking in Mary’s room.",
+          "hasAudio": true
         },
         {
           "id": "l22-scene-iii",
@@ -18098,7 +19199,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l22-scene-iii-4.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "次の日、メアリーさんとたけしさんがデートしながら話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l22-scene-iii-intro.opus",
+          "introEn": "The next day, Mary and Takeshi are talking while on a date.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -18607,6 +19712,124 @@
         "grammarCount": 6,
         "dialogueCount": 3,
         "practiceCount": 60
+      },
+      "reading": {
+        "title": "桜さんの日記 & 涼からの手紙",
+        "titleReading": "さくらさんのにっき・りょうからのてがみ",
+        "format": "story",
+        "readingPoints": [
+          "Read a multi-entry diary spanning March to May alongside an embedded confession letter, paying close attention to causative/receiving expressions (紹介する予定 / 案内してあげた / 忘れられなかった)."
+        ],
+        "warmupQuestions": [
+          "あなたは日記を書きますか。友だちにだれか紹介してもらったことがありますか。"
+        ],
+        "vocabWordBank": [
+          "ア. うらやましがる",
+          "イ. 相変わらず",
+          "ウ. タイプ",
+          "エ. うまくいく",
+          "オ. メッセージ",
+          "カ. 待ち遠しい",
+          "キ. なんだか",
+          "ク. しかたがない",
+          "ケ. ホーム",
+          "コ. 親友",
+          "サ. 勇気",
+          "シ. 逃げる",
+          "ス. 代わりに",
+          "セ. 二日間"
+        ],
+        "vocabChecks": [
+          {
+            "id": "genki2-l22-vc-1",
+            "prompt": "涼は（　）仕事が忙しそうだ。 (as usual)",
+            "answer": "相変わらず"
+          },
+          {
+            "id": "genki2-l22-vc-2",
+            "prompt": "黒木さんは夏菜と（　）といいけど。 (to go well)",
+            "answer": "うまくいく"
+          },
+          {
+            "id": "genki2-l22-vc-3",
+            "prompt": "どうして言ってくれないんだろう。一番の（　）なのに。 (best friend)",
+            "answer": "親友"
+          },
+          {
+            "id": "genki2-l22-vc-4",
+            "prompt": "ずっと言わなきゃと思っていたんだけど、（　）がなくて逃げていた。 (courage)",
+            "answer": "勇気"
+          }
+        ],
+        "paragraphs": [
+          {
+            "ja": "【読み物1：桜さんの日記】 ■ 三月二十一日(日)\n涼に会いに東京に行った。彼が東京の銀行に就職してからもう二年がたつ。大学の時は毎日会っていたのに、今は私が東京に行ったり、彼が大阪に来たりして、一か月に一回ぐらいしか会えない。夏菜はいつも私たちのことをうらやましがっているけど、東京まで会いに行くのは大変。早く大阪に帰ってきてほしい。",
+            "en": "Sakura's Diary — Sun, Mar 21: Went to Tokyo to see Ryo. It's been two years since he joined a Tokyo bank; now we only see each other once a month. Best friend Kana is envious of us, though traveling is tough.",
+            "format": "story"
+          },
+          {
+            "ja": "■ 四月二十三日(金)\n今日は涼が大阪に来て、夕方お酒を飲みに行った。涼は相変わらず仕事が忙しそうだ。涼の同僚の黒木さんが彼女を探していると聞いた。東京に行った時、涼に紹介してもらったけど、すごくおもしろくていい人だ。黒木さんは夏菜のように静かな人がタイプかもしれない。今度二人を会わせようと思う。夏菜が東京に行った時、涼が黒木さんを紹介する予定。うまくいくといいけど。",
+            "en": "Fri, Apr 23: Ryo visited Osaka. I heard his coworker Kuroki (who I met once and liked) is looking for a girlfriend—maybe someone quiet like Kana! We planned for Ryo to introduce Kuroki when Kana visits Tokyo.",
+            "format": "story"
+          },
+          {
+            "ja": "■ 五月十二日(水)\n今日の夏菜はちょっと変だった。東京のことを聞いてみたが、あまり話してくれなかった。黒木さんに急に用事ができて、会えなかったと言っただけで、後は話したくなさそうだった。夜、涼にメッセージを送ったけど、返事がなかった。涼ならいろいろ教えてくれると思ったのに、残念。仕事が忙しいんだろう。でも、週末は大阪で会える。今から待ち遠しい。",
+            "en": "Wed, May 12: Kana acted strangely today, only saying Kuroki had urgent business and couldn't meet, avoiding details. Ryo didn't reply to my message either—probably busy at work. Still, we'll meet this weekend!",
+            "format": "story"
+          },
+          {
+            "ja": "■ 五月十四日(金)\n今日も残業で疲れた。それに「急に出張が入って大阪に行けなくなった」という涼のメッセージが携帯に入っていた。なんだか落ち込んでしまった。仕事だからしかたがないけど。帰る時、駅のホームで夏菜を見た。男の人といっしょに楽しそうに話していた。顔は見えなかったけど、背が高い男の人だった。彼氏ができたのかな。どうして私に言ってくれないんだろう。一番の親友なのに。\n■ 五月二十二日(土)\n今日涼から手紙が来た。……",
+            "en": "Fri, May 14: Tired from overtime, and Ryo texted he suddenly had a business trip and couldn't come to Osaka. Heading home, I saw Kana smiling on the station platform with a tall man—didn't see his face, though. Why wouldn't my best friend tell me? / Sat, May 22: Today a letter arrived from Ryo...",
+            "format": "story"
+          },
+          {
+            "ja": "【読み物2：涼からの手紙】 桜へ\n桜に手紙を書くのは本当にひさしぶりだね。ぼくは桜にうそをついていた。ずっと言わなきゃいけないと思っていたんだけど、勇気がなくて今まで逃げていた。うまく説明できるといいんだけど……。夏菜さんが東京に来た時、黒木は急に用事ができて、来られなくなってしまった。それで、ぼくが代わりに二日間東京を案内してあげたんだ。美術館に行ったり、東京ディズニーランドに行ったりして、楽しかった。彼女が大阪に帰った後も、彼女のことが忘れられなかった。先週の週末、「出張で大阪に行けない」と言ったけど、本当は大阪で夏菜さんに会っていたんだ。約束を守れなくてごめん。",
+            "en": "Ryo's Letter — Dear Sakura: I lied to you and lacked the courage to tell you. When Kuroki couldn't meet Kana in Tokyo, I showed her around for two days instead—museums, Tokyo Disneyland. Afterward I couldn't forget her. Last weekend when I claimed I had a business trip, I actually went to Osaka to see Kana. I'm sorry I couldn't keep my promise.",
+            "format": "letter"
+          }
+        ],
+        "sourceCredit": "GENKI II (3rd ed.) Reading & Writing — Lesson 22 (II)",
+        "comprehensionQuestions": [
+          {
+            "id": "genki2-l22-rq-1",
+            "type": "true-false",
+            "prompt": "涼は今、東京に住んでいる。",
+            "answer": "○"
+          },
+          {
+            "id": "genki2-l22-rq-2",
+            "type": "true-false",
+            "prompt": "いつも涼と桜は東京で会っていた。",
+            "answer": "×"
+          },
+          {
+            "id": "genki2-l22-rq-3",
+            "type": "true-false",
+            "prompt": "涼と黒木は同じ銀行で働いている。",
+            "answer": "○"
+          },
+          {
+            "id": "genki2-l22-rq-4",
+            "type": "true-false",
+            "prompt": "夏菜は東京で黒木に会った。",
+            "answer": "×"
+          },
+          {
+            "id": "genki2-l22-rq-5",
+            "type": "true-false",
+            "prompt": "涼は出張に行っていたから、桜に会えなかった。",
+            "answer": "×"
+          },
+          {
+            "id": "genki2-l22-rq-6",
+            "type": "open",
+            "prompt": "1. 桜が夏菜に東京のことを聞いた時、夏菜はどうしてあまり話したがらなかったのですか。 / 2. 涼は桜にどんなうそをつきましたか。どうしてですか。",
+            "answer": "1. 黒木には会えず、代わりに涼に二日間東京を案内してもらって親しくなったからです。 / 2. 「出張で大阪に行けない」とうそをつきました。実は大阪で夏菜に会っていたからです。"
+          }
+        ],
+        "challengePrompts": [
+          "二か月後の桜さんの日記（または自分の日記）を日本語で書いてみましょう。"
+        ]
       }
     },
     {
@@ -19888,7 +21111,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l23-scene-i-6.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "メアリーさんとホストファミリーが最後の晩ご飯を食べながら話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l23-scene-i-intro.opus",
+          "introEn": "Mary and her host family are talking while eating their last dinner together.",
+          "hasAudio": true
         },
         {
           "id": "l23-scene-ii",
@@ -19951,7 +21178,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l23-scene-ii-6.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "空港への車の中で、たけしさんとメアリーさんが話しています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l23-scene-ii-intro.opus",
+          "introEn": "In the car on the way to the airport, Takeshi and Mary are talking.",
+          "hasAudio": true
         },
         {
           "id": "l23-scene-iii",
@@ -19998,7 +21229,11 @@
               "audioSrc": "/audio/books/dialogues/genki-2/l23-scene-iii-4.opus",
               "hasAudio": true
             }
-          ]
+          ],
+          "introJa": "空港で、たけしさんとメアリーさんがお別れの挨拶をしています。",
+          "introAudioSrc": "/audio/books/dialogues/genki-2/l23-scene-iii-intro.opus",
+          "introEn": "At the airport, Takeshi and Mary are saying goodbye to each other.",
+          "hasAudio": true
         }
       ],
       "practice": [
@@ -20576,6 +21811,113 @@
         "grammarCount": 6,
         "dialogueCount": 3,
         "practiceCount": 68
+      },
+      "reading": {
+        "title": "顔文字と絵文字",
+        "titleReading": "かおもじとえもじ (Emoticons & Emoji)",
+        "format": "article",
+        "readingPoints": [
+          "Notice how Japanese kaomoji express emotion vertically through the eyes (e.g. (^_^) / (>_<)), whereas Western emoticons lie horizontally and emphasize the mouth (:-D / :-O).",
+          "Cultural difference highlight: 🙏 means 'please / sorry' in Japanese vs. 'praying' in English; 😘 is casual family/friend goodbye in France/Spain vs. romantic signal in Japan."
+        ],
+        "warmupQuestions": [
+          "あなたはメールやSNSで顔文字 (例: (^o^) / (>_<)) や絵文字を使いますか。どうして使いますか。"
+        ],
+        "vocabWordBank": [
+          "ア. 顔文字",
+          "イ. 絵文字",
+          "ウ. SNS",
+          "エ. 表す",
+          "オ. このように",
+          "カ. 記号",
+          "キ. 一方",
+          "ク. 表情",
+          "ケ. 感情",
+          "コ. 世界中",
+          "サ. 縦",
+          "シ. 横",
+          "ス. ことわざ",
+          "セ. 答え",
+          "ソ. あいさつ"
+        ],
+        "vocabChecks": [
+          {
+            "id": "genki2-l23-vc-1",
+            "prompt": "顔文字は文字や（　）で作られています。 (symbol)",
+            "answer": "記号"
+          },
+          {
+            "id": "genki2-l23-vc-2",
+            "prompt": "「目は口ほどに物を言う」という日本の（　）があります。 (proverb)",
+            "answer": "ことわざ"
+          },
+          {
+            "id": "genki2-l23-vc-3",
+            "prompt": "（　）、絵文字は顔文字と比べて表情がわかりやすいです。 (on the other hand)",
+            "answer": "一方"
+          },
+          {
+            "id": "genki2-l23-vc-4",
+            "prompt": "同じ絵文字でも文化によって（　）の意味が変わります。 (greeting)",
+            "answer": "あいさつ"
+          }
+        ],
+        "paragraphs": [
+          {
+            "ja": "「顔文字と絵文字」\n今、多くの人がメールやSNSなどのメッセージで顔文字と絵文字を使っています。みなさんも顔文字や絵文字があるメールをもらったり、使ったりしたことがあるでしょう。\n(1) クラスが休講！＼(^o^)／（うれしい）\n(2) クラスが休講！(@_@)（びっくりした）\n(3) クラスが休講！😢（悲しい）\n(4) クラスが休講！😠（怒っている）",
+            "en": "Many people today use kaomoji (text emoticons) and emoji in emails and SNS messages to express emotions clearly—joy, surprise, sadness, anger.",
+            "format": "article"
+          },
+          {
+            "ja": "(1)と(2)は顔文字、(3)と(4)は絵文字です。このように顔文字と絵文字を使えば、自分の気持ちを簡単に伝えられます。では、顔文字と絵文字はどんな違いがあるのでしょうか。\n顔文字は、1万以上あると言われています。顔文字を使って、いろいろな気持ちが伝えられます。でも、顔文字は文字や記号で作られているので、変なものもたくさんあり、もらった人は意味がわからない時もあります。例えば、「ヾ(*ΦωΦ)ノ」はどんな意味かわかりますか。",
+            "en": "There are said to be over 10,000 kaomoji made from characters and symbols—so expressive, yet sometimes cryptic to recipients!",
+            "format": "article"
+          },
+          {
+            "ja": "一方、絵文字は顔文字と比べて表情はとてもわかりやすいです。例えば、😂という絵文字を見たら、「うれしくて泣いている」という感情がすぐわかります。また、絵文字には、食べ物やスポーツなど生活を表すものがたくさんあります。感情以外にいろいろなことが表せて便利です。ところで、絵文字は、日本で作られたものです。知っていましたか。今、「emoji」という言葉は、「Karaoke」のように世界中で使われています。最近の調査の結果によると、絵文字のほうが顔文字より多く使われているそうです。",
+            "en": "By contrast, emoji have clear facial expressions plus foods, sports, and daily icons. Invented in Japan, the word 'emoji' is now used worldwide like 'karaoke,' and recent surveys show emoji are used more widely than kaomoji.",
+            "format": "article"
+          },
+          {
+            "ja": "このように顔文字と絵文字は違いますが、言葉や文化によって使い方や意味の違いも見られます。日本語の顔文字 ((^_^) (>_<) (@_@)) は顔が縦になっていますが、英語の顔文字 (:-D :-< :-O) は横になっています。また、日本語では目で表情を表すものが多いですが、英語では口で表情を表すものが多いです。日本には「目は口ほどに物を言う」ということわざがあります。これは「何も言わなくても、相手の目を見れば、何を考えているかわかる」という意味です。",
+            "en": "Usage varies by language and culture too: Japanese kaomoji are vertical and focus on the eyes ('the eyes speak as loudly as the mouth'), while English emoticons are horizontal and focus on the mouth.",
+            "format": "article"
+          },
+          {
+            "ja": "次に絵文字を見てみましょう。「遅くなる。🙏」と「Hope you get better. 🙏」。日本語の文では、🙏は「お願いします」「ごめんなさい」という意味ですが、英語の文では「お祈りします」という意味で使われています。また、キスを表す絵文字 😘 は、フランスやスペインなどでは家族や友だちに「さようなら」の意味でよく使いますが、日本ではあいさつにキスをしません。今度、SNSで顔文字や絵文字を見たら、「どんな気持ちを伝えたい？」と考えてみましょう。文字だけでは表せない気持ちがもっとわかるかもしれません。",
+            "en": "Similarly, 🙏 means 'sorry/please' in Japanese vs. 'I pray for you' in English, and 😘 serves as a casual goodbye in France/Spain yet can confuse Japanese recipients! Looking closely at emoji/kaomoji reveals nuances words alone miss.",
+            "format": "article"
+          },
+          {
+            "ja": "【げんき著者より】 みなさん『げんき』で日本語を勉強してくれてありがとう。m(__)m 🙏 😂 これからも日本語の勉強、がんばってください。(^_^)/~~ 👋 😘 — げんき著者",
+            "en": "From the GENKI Authors: Thank you everyone for studying Japanese with GENKI! Keep doing your best with Japanese!",
+            "format": "article"
+          }
+        ],
+        "sourceCredit": "GENKI II (3rd ed.) Reading & Writing — Lesson 23 (II)",
+        "comprehensionQuestions": [
+          {
+            "id": "genki2-l23-rq-1",
+            "type": "open",
+            "prompt": "1. どうして顔文字や絵文字を使いますか。 / 2. 調査によると、顔文字と絵文字とどちらのほうがよく使われますか。",
+            "answer": "1. 自分の気持ちや感情を簡単に伝えられるからです。 / 2. 絵文字のほうが多いです。"
+          },
+          {
+            "id": "genki2-l23-rq-2",
+            "type": "open",
+            "prompt": "3. 絵文字はどこで生まれましたか。 / 4. 日本語と英語の顔文字の違いは何ですか（二つ）。",
+            "answer": "3. 日本で作られました。 / 4. ①日本語は縦向き・英語は横向き、②日本語は目で表情を表し、英語は口で表情を表す点です。"
+          },
+          {
+            "id": "genki2-l23-rq-3",
+            "type": "open",
+            "prompt": "5. 🙏という絵文字は、日本語ではどんな意味で使われますか。",
+            "answer": "「お願いします」や「ごめんなさい」という意味で使われます。"
+          }
+        ],
+        "challengePrompts": [
+          "Write a short message to a Japanese friend or classmate using three or more kaomoji/emoji, and write a sample reply."
+        ]
       }
     }
   ]

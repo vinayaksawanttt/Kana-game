@@ -7,6 +7,9 @@ import {
   Bell,
   BookOpen,
   Check,
+  ChevronDown,
+  ChevronUp,
+  ClipboardList,
   Columns2,
   Compass,
   Eye,
@@ -50,6 +53,7 @@ export interface ReadingWorkspaceProps {
 type FontScale = "sm" | "md" | "lg";
 type ReaderLayout = "stacked" | "split";
 type WritingDirection = "horizontal" | "vertical";
+type QaTab = "comprehension" | "vocab" | "warmup";
 
 const FONT_SCALE_CLASSES: Record<FontScale, string> = {
   sm: "text-sm leading-[1.95]",
@@ -268,6 +272,18 @@ export function ReadingWorkspace({
     reading.vocabChecks[0]?.id ?? null
   );
   const [vocabChecked, setVocabChecked] = useState(false);
+
+  const hasComprehension =
+    reading.comprehensionQuestions.length > 0 || (reading.challengePrompts?.length ?? 0) > 0;
+  const hasVocabChecks = reading.vocabChecks.length > 0;
+  const hasWarmupOrPoints =
+    reading.readingPoints.length > 0 || reading.warmupQuestions.length > 0;
+  const hasAnyActivities = hasComprehension || hasVocabChecks || hasWarmupOrPoints;
+
+  const [showQuestionsPanel, setShowQuestionsPanel] = useState(false);
+  const [activeQaTab, setActiveQaTab] = useState<QaTab>(
+    hasComprehension ? "comprehension" : hasVocabChecks ? "vocab" : "warmup"
+  );
 
   useEffect(() => {
     return () => {
@@ -499,6 +515,20 @@ export function ReadingWorkspace({
                 <span>Listen All</span>
               </TextbookButton>
             )}
+
+            {hasAnyActivities && (
+              <TextbookButton
+                variant={showQuestionsPanel ? "primary" : "secondary"}
+                size="sm"
+                onClick={() => setShowQuestionsPanel((prev) => !prev)}
+              >
+                <ClipboardList size={13} />
+                <span>
+                  {showQuestionsPanel ? "Hide Questions & Answers" : "Questions & Answers"}
+                </span>
+                {showQuestionsPanel ? <ChevronUp size={13} /> : <ChevronDown size={13} />}
+              </TextbookButton>
+            )}
           </div>
         </div>
 
@@ -642,153 +672,9 @@ export function ReadingWorkspace({
             </div>
           </div>
         </div>
-
-        {/* Reading Focus & Warmup */}
-        {(reading.readingPoints.length > 0 || reading.warmupQuestions.length > 0) && (
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-            {reading.readingPoints.length > 0 && (
-              <div className="rounded-2xl border border-dashed border-[var(--tb-border-strong)] bg-[var(--tb-bg)]/60 p-4 space-y-2">
-                <p className="flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-[var(--primary-fg)]">
-                  <Lightbulb size={13} />
-                  <span>読むときのポイント (Reading Focus)</span>
-                </p>
-                <ul className="space-y-1.5 text-sm text-[var(--tb-text-primary)] font-japanese">
-                  {reading.readingPoints.map((pt, i) => (
-                    <li key={i} className="leading-relaxed">
-                      ・{pt}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            )}
-
-            {reading.warmupQuestions.length > 0 && (
-              <div className="rounded-2xl border border-[var(--tb-border)] bg-[var(--tb-bg)]/40 p-4 space-y-2">
-                <p className="text-xs font-extrabold uppercase tracking-wider text-[var(--tb-text-secondary)]">
-                  1. 考えてみましょう (Pre-Reading Discussion)
-                </p>
-                <ol className="space-y-1.5 text-sm text-[var(--tb-text-primary)] font-japanese pl-4 list-decimal">
-                  {reading.warmupQuestions.map((q, i) => (
-                    <li key={i} className="leading-relaxed">
-                      {q}
-                    </li>
-                  ))}
-                </ol>
-              </div>
-            )}
-          </div>
-        )}
       </ContentContainer>
 
-      {/* 2. Vocabulary Check (ことばをチェックしましょう) */}
-      {reading.vocabChecks.length > 0 && (
-        <ContentContainer padding="md" className="rounded-3xl border border-[var(--tb-border)] space-y-4">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <div>
-              <h4 className="text-base font-black text-[var(--tb-text-primary)]">
-                2. ことばをチェックしましょう (Vocabulary in Context)
-              </h4>
-              <p className="text-xs text-[var(--tb-text-secondary)]">
-                Select a blank below, then pick the matching word from the bank.
-              </p>
-            </div>
-            <div className="flex items-center gap-2">
-              {vocabChecked && (
-                <StatusBadge
-                  variant={correctVocabCount === reading.vocabChecks.length ? "mastered" : "in-progress"}
-                >
-                  {correctVocabCount} / {reading.vocabChecks.length} Correct
-                </StatusBadge>
-              )}
-              <TextbookButton
-                variant="secondary"
-                size="sm"
-                onClick={() => {
-                  setVocabAnswers({});
-                  setVocabChecked(false);
-                  setActiveVocabId(reading.vocabChecks[0]?.id ?? null);
-                }}
-              >
-                <RotateCcw size={13} />
-                <span>Reset</span>
-              </TextbookButton>
-              <TextbookButton
-                variant="primary"
-                size="sm"
-                onClick={() => setVocabChecked(true)}
-              >
-                <Check size={13} />
-                <span>Check Answers</span>
-              </TextbookButton>
-            </div>
-          </div>
-
-          {normalizedBank.length > 0 && (
-            <div className="flex flex-wrap gap-2 rounded-2xl border border-dashed border-[var(--tb-border)] bg-[var(--tb-bg)]/50 p-3">
-              {normalizedBank.map((chip, idx) => (
-                <button
-                  key={idx}
-                  type="button"
-                  onClick={() => handleAssignVocabWord(chip.value)}
-                  className="tb-focus-ring rounded-xl border border-[var(--tb-border-strong)] bg-[var(--tb-surface)] px-3 py-1.5 font-japanese text-xs font-bold text-[var(--tb-text-primary)] hover:border-[var(--tb-primary)] hover:bg-[var(--tb-accent-soft)] transition-colors cursor-pointer"
-                >
-                  {chip.raw}
-                </button>
-              ))}
-            </div>
-          )}
-
-          <div className="space-y-2.5">
-            {reading.vocabChecks.map((item, idx) => {
-              const userAns = vocabAnswers[item.id] ?? "";
-              const isCorrect = vocabChecked && userAns.trim() === item.answer.trim();
-              const isWrong = vocabChecked && Boolean(userAns) && !isCorrect;
-              const isSelected = activeVocabId === item.id;
-
-              return (
-                <div
-                  key={item.id}
-                  onClick={() => setActiveVocabId(item.id)}
-                  className={`rounded-2xl border p-3 transition-colors cursor-pointer ${
-                    isCorrect
-                      ? "border-emerald-500/50 bg-emerald-500/5"
-                      : isWrong
-                      ? "border-rose-500/50 bg-rose-500/5"
-                      : isSelected
-                      ? "border-[var(--tb-primary)] bg-[var(--tb-accent-soft)]/25"
-                      : "border-[var(--tb-border)] bg-[var(--tb-bg)]/30"
-                  }`}
-                >
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <p className="font-japanese text-sm leading-relaxed text-[var(--tb-text-primary)]">
-                      <span className="font-bold text-[var(--tb-text-secondary)] mr-2">
-                        {idx + 1})
-                      </span>
-                      {item.prompt.split(/[（(][\s　]*[）)]/).map((part, pIdx, arr) => (
-                        <span key={pIdx}>
-                          {part}
-                          {pIdx < arr.length - 1 && (
-                            <span className="inline-block min-w-[4.5rem] mx-1 px-2 py-0.5 rounded-lg border border-dashed border-[var(--tb-border-strong)] bg-[var(--tb-surface)] text-center font-bold text-[var(--primary-fg)]">
-                              {userAns || "　　"}
-                            </span>
-                          )}
-                        </span>
-                      ))}
-                    </p>
-                    {vocabChecked && !isCorrect && (
-                      <span className="text-xs font-bold text-emerald-700 dark:text-emerald-300 font-japanese">
-                        Ans: {item.answer}
-                      </span>
-                    )}
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </ContentContainer>
-      )}
-
-      {/* 3. Authentic Format-Aware Main Reading Sheets (読みましょう) */}
+      {/* Authentic Format-Specific Reading Material (読みましょう) */}
       <ContentContainer
         padding="md"
         className="rounded-3xl border border-[var(--tb-border)] bg-[var(--tb-surface)] space-y-5"
@@ -919,8 +805,249 @@ export function ReadingWorkspace({
         </div>
       </ContentContainer>
 
-      {/* 4 & 5. Comprehension & Writing Challenge */}
-      <ReadingComprehensionPanel reading={reading} />
+      {/* Toggleable Questions & Answers Tabs (hidden by default for distraction-free reading) */}
+      {hasAnyActivities && !showQuestionsPanel && (
+        <ContentContainer
+          padding="sm"
+          className="rounded-2xl border border-dashed border-[var(--tb-border-strong)] bg-[var(--tb-bg)]/50"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-3 px-2 py-1">
+            <div className="space-y-0.5">
+              <p className="text-xs sm:text-sm font-black text-[var(--tb-text-primary)]">
+                問題・ことばチェック・解答 (Questions &amp; Answers)
+              </p>
+              <p className="text-[11px] text-[var(--tb-text-secondary)]">
+                Hidden by default so you can focus on reading. Click to open questions, vocabulary checks, and answers.
+              </p>
+            </div>
+            <TextbookButton
+              variant="primary"
+              size="sm"
+              onClick={() => setShowQuestionsPanel(true)}
+            >
+              <ClipboardList size={13} />
+              <span>Show Questions &amp; Answers</span>
+              <ChevronDown size={13} />
+            </TextbookButton>
+          </div>
+        </ContentContainer>
+      )}
+
+      {hasAnyActivities && showQuestionsPanel && (
+        <div className="space-y-4">
+          <ContentContainer
+            padding="sm"
+            className="rounded-2xl border border-[var(--tb-border)] bg-[var(--tb-surface)]"
+          >
+            <div className="flex flex-wrap items-center justify-between gap-3 px-1">
+              <div className="flex flex-wrap items-center gap-1.5" role="tablist" aria-label="Questions and answers sections">
+                {hasComprehension && (
+                  <button
+                    type="button"
+                    role="tab"
+                    aria-selected={activeQaTab === "comprehension"}
+                    onClick={() => setActiveQaTab("comprehension")}
+                    className={`tb-focus-ring rounded-xl border px-3 py-1.5 text-xs font-bold cursor-pointer transition-colors ${
+                      activeQaTab === "comprehension"
+                        ? "border-[var(--tb-primary)] bg-[var(--tb-accent-soft)] text-[var(--primary-fg)]"
+                        : "border-[var(--tb-border)] bg-[var(--tb-bg)]/60 text-[var(--tb-text-secondary)] hover:text-[var(--tb-text-primary)]"
+                    }`}
+                  >
+                    答えましょう · Comprehension Q&amp;A ({reading.comprehensionQuestions.length})
+                  </button>
+                )}
+                {hasVocabChecks && (
+                  <button
+                    type="button"
+                    role="tab"
+                    aria-selected={activeQaTab === "vocab"}
+                    onClick={() => setActiveQaTab("vocab")}
+                    className={`tb-focus-ring rounded-xl border px-3 py-1.5 text-xs font-bold cursor-pointer transition-colors ${
+                      activeQaTab === "vocab"
+                        ? "border-[var(--tb-primary)] bg-[var(--tb-accent-soft)] text-[var(--primary-fg)]"
+                        : "border-[var(--tb-border)] bg-[var(--tb-bg)]/60 text-[var(--tb-text-secondary)] hover:text-[var(--tb-text-primary)]"
+                    }`}
+                  >
+                    ことばチェック · Vocabulary Check ({reading.vocabChecks.length})
+                  </button>
+                )}
+                {hasWarmupOrPoints && (
+                  <button
+                    type="button"
+                    role="tab"
+                    aria-selected={activeQaTab === "warmup"}
+                    onClick={() => setActiveQaTab("warmup")}
+                    className={`tb-focus-ring rounded-xl border px-3 py-1.5 text-xs font-bold cursor-pointer transition-colors ${
+                      activeQaTab === "warmup"
+                        ? "border-[var(--tb-primary)] bg-[var(--tb-accent-soft)] text-[var(--primary-fg)]"
+                        : "border-[var(--tb-border)] bg-[var(--tb-bg)]/60 text-[var(--tb-text-secondary)] hover:text-[var(--tb-text-primary)]"
+                    }`}
+                  >
+                    ポイント・予習 · Focus &amp; Warm-up
+                  </button>
+                )}
+              </div>
+
+              <TextbookButton
+                variant="secondary"
+                size="sm"
+                onClick={() => setShowQuestionsPanel(false)}
+              >
+                <ChevronUp size={13} />
+                <span>Hide Q&amp;A</span>
+              </TextbookButton>
+            </div>
+          </ContentContainer>
+
+          {activeQaTab === "comprehension" && hasComprehension && (
+            <ReadingComprehensionPanel reading={reading} />
+          )}
+
+          {activeQaTab === "vocab" && hasVocabChecks && (
+            <ContentContainer padding="md" className="rounded-3xl border border-[var(--tb-border)] space-y-4">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <h4 className="text-base font-black text-[var(--tb-text-primary)]">
+                    ことばをチェックしましょう (Vocabulary in Context)
+                  </h4>
+                  <p className="text-xs text-[var(--tb-text-secondary)]">
+                    Select a blank below, then pick the matching word from the bank.
+                  </p>
+                </div>
+                <div className="flex items-center gap-2">
+                  {vocabChecked && (
+                    <StatusBadge
+                      variant={correctVocabCount === reading.vocabChecks.length ? "mastered" : "in-progress"}
+                    >
+                      {correctVocabCount} / {reading.vocabChecks.length} Correct
+                    </StatusBadge>
+                  )}
+                  <TextbookButton
+                    variant="secondary"
+                    size="sm"
+                    onClick={() => {
+                      setVocabAnswers({});
+                      setVocabChecked(false);
+                      setActiveVocabId(reading.vocabChecks[0]?.id ?? null);
+                    }}
+                  >
+                    <RotateCcw size={13} />
+                    <span>Reset</span>
+                  </TextbookButton>
+                  <TextbookButton
+                    variant="primary"
+                    size="sm"
+                    onClick={() => setVocabChecked(true)}
+                  >
+                    <Check size={13} />
+                    <span>Check Answers</span>
+                  </TextbookButton>
+                </div>
+              </div>
+
+              {normalizedBank.length > 0 && (
+                <div className="flex flex-wrap gap-2 rounded-2xl border border-dashed border-[var(--tb-border)] bg-[var(--tb-bg)]/50 p-3">
+                  {normalizedBank.map((chip, idx) => (
+                    <button
+                      key={idx}
+                      type="button"
+                      onClick={() => handleAssignVocabWord(chip.value)}
+                      className="tb-focus-ring rounded-xl border border-[var(--tb-border-strong)] bg-[var(--tb-surface)] px-3 py-1.5 font-japanese text-xs font-bold text-[var(--tb-text-primary)] hover:border-[var(--tb-primary)] hover:bg-[var(--tb-accent-soft)] transition-colors cursor-pointer"
+                    >
+                      {chip.raw}
+                    </button>
+                  ))}
+                </div>
+              )}
+
+              <div className="space-y-2.5">
+                {reading.vocabChecks.map((item, idx) => {
+                  const userAns = vocabAnswers[item.id] ?? "";
+                  const isCorrect = vocabChecked && userAns.trim() === item.answer.trim();
+                  const isWrong = vocabChecked && Boolean(userAns) && !isCorrect;
+                  const isSelected = activeVocabId === item.id;
+
+                  return (
+                    <div
+                      key={item.id}
+                      onClick={() => setActiveVocabId(item.id)}
+                      className={`rounded-2xl border p-3 transition-colors cursor-pointer ${
+                        isCorrect
+                          ? "border-emerald-500/50 bg-emerald-500/5"
+                          : isWrong
+                          ? "border-rose-500/50 bg-rose-500/5"
+                          : isSelected
+                          ? "border-[var(--tb-primary)] bg-[var(--tb-accent-soft)]/25"
+                          : "border-[var(--tb-border)] bg-[var(--tb-bg)]/30"
+                      }`}
+                    >
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <p className="font-japanese text-sm leading-relaxed text-[var(--tb-text-primary)]">
+                          <span className="font-bold text-[var(--tb-text-secondary)] mr-2">
+                            {idx + 1})
+                          </span>
+                          {item.prompt.split(/[（(][\s　]*[）)]/).map((part, pIdx, arr) => (
+                            <span key={pIdx}>
+                              {part}
+                              {pIdx < arr.length - 1 && (
+                                <span className="inline-block min-w-[4.5rem] mx-1 px-2 py-0.5 rounded-lg border border-dashed border-[var(--tb-border-strong)] bg-[var(--tb-surface)] text-center font-bold text-[var(--primary-fg)]">
+                                  {userAns || "　　"}
+                                </span>
+                              )}
+                            </span>
+                          ))}
+                        </p>
+                        {vocabChecked && !isCorrect && (
+                          <span className="text-xs font-bold text-emerald-700 dark:text-emerald-300 font-japanese">
+                            Ans: {item.answer}
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </ContentContainer>
+          )}
+
+          {activeQaTab === "warmup" && hasWarmupOrPoints && (
+            <ContentContainer padding="md" className="rounded-3xl border border-[var(--tb-border)]">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+                {reading.readingPoints.length > 0 && (
+                  <div className="rounded-2xl border border-dashed border-[var(--tb-border-strong)] bg-[var(--tb-bg)]/60 p-4 space-y-2">
+                    <p className="flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-[var(--primary-fg)]">
+                      <Lightbulb size={13} />
+                      <span>読むときのポイント (Reading Focus)</span>
+                    </p>
+                    <ul className="space-y-1.5 text-sm text-[var(--tb-text-primary)] font-japanese">
+                      {reading.readingPoints.map((pt, i) => (
+                        <li key={i} className="leading-relaxed">
+                          ・{pt}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+
+                {reading.warmupQuestions.length > 0 && (
+                  <div className="rounded-2xl border border-[var(--tb-border)] bg-[var(--tb-bg)]/40 p-4 space-y-2">
+                    <p className="text-xs font-extrabold uppercase tracking-wider text-[var(--tb-text-secondary)]">
+                      1. 考えてみましょう (Pre-Reading Discussion)
+                    </p>
+                    <ol className="space-y-1.5 text-sm text-[var(--tb-text-primary)] font-japanese pl-4 list-decimal">
+                      {reading.warmupQuestions.map((q, i) => (
+                        <li key={i} className="leading-relaxed">
+                          {q}
+                        </li>
+                      ))}
+                    </ol>
+                  </div>
+                )}
+              </div>
+            </ContentContainer>
+          )}
+        </div>
+      )}
     </div>
   );
 }

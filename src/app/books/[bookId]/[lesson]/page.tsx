@@ -247,6 +247,7 @@ export default function BookLessonPage() {
   // Continuous Dialogue Scene Audio states
   const [playingSceneId, setPlayingSceneId] = useState<string | null>(null);
   const [playingLineIndex, setPlayingLineIndex] = useState<number>(-1);
+  const [narratorEnabled, setNarratorEnabled] = useState<boolean>(true);
   const scenePlaybackRunIdRef = useRef<number>(0);
 
   // Stop all continuous dialogue audio playback & active roleplay
@@ -319,16 +320,34 @@ export default function BookLessonPage() {
       return;
     }
 
+    const shouldPlayIntro = Boolean(narratorEnabled && scene.introAudioSrc);
     const runId = ++scenePlaybackRunIdRef.current;
     stopAudio();
     setPlayingSceneId(scene.id);
-    setPlayingLineIndex(0);
+    setPlayingLineIndex(shouldPlayIntro ? -1 : 0);
 
-    // Pre-warm opening lines before starting playback loop
+    // Pre-warm narrator intro & opening lines before starting playback loop
     if (typeof preloadSentenceAudio === "function") {
+      if (shouldPlayIntro && scene.introAudioSrc) {
+        preloadSentenceAudio(scene.introJa || scene.setting || "", scene.introAudioSrc);
+      }
       for (const line of scene.lines.slice(0, 3)) {
         preloadSentenceAudio(line.ja, line.audioSrc);
       }
+    }
+
+    if (shouldPlayIntro && scene.introAudioSrc) {
+      try {
+        await playSentenceAsync(scene.introJa || scene.setting || "", {
+          audioSrc: scene.introAudioSrc,
+          rate: dialoguePlaybackRate,
+        });
+      } catch {
+        // Continue gracefully into dialogue lines
+      }
+      if (scenePlaybackRunIdRef.current !== runId) return;
+      await new Promise((r) => setTimeout(r, 250));
+      if (scenePlaybackRunIdRef.current !== runId) return;
     }
 
     for (let i = 0; i < scene.lines.length; i++) {
@@ -2855,6 +2874,8 @@ export default function BookLessonPage() {
                     kuromojiLineMap={kuromojiLineMap}
                     learningMode={dialogueLearningMode}
                     isCompleted={completedDialogueIds.includes(scene.id)}
+                    narratorEnabled={narratorEnabled}
+                    onToggleNarrator={() => setNarratorEnabled((prev) => !prev)}
                     onToggleComplete={() => toggleDialogueCompleted(scene.id)}
                     onTogglePlayScene={() => void togglePlayFullScene(scene)}
                     onStartRoleplay={() => {
