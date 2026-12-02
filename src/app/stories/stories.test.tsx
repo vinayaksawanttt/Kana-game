@@ -125,7 +125,9 @@ describe("Stories Library Hub & Interactive Reading Room", () => {
       expect(srsItems.some((item) => item.id === "vocab:学校")).toBe(true);
     }, { timeout: 5000 });
 
-    // Complete the 3-question comprehension quiz
+    // Story Quiz is collapsed by default; expand it and complete the 3-question comprehension quiz
+    expect(screen.queryByRole("button", { name: "七時" })).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: /Show Quiz/i }));
     fireEvent.click(screen.getByRole("button", { name: "七時" }));
     fireEvent.click(screen.getByRole("button", { name: "歩いて" }));
     fireEvent.click(screen.getByRole("button", { name: "山下さん" }));

@@ -77,6 +77,71 @@ function cleanTtsText(raw: string): string {
     .trim();
 }
 
+function splitIntoSentences(text: string): string[] {
+  const parts = text
+    .split(/(?<=[。！？!?][」』）】)]*)\s*/)
+    .map((s) => s.trim())
+    .filter((s) => /[\u3040-\u30ff\u4e00-\u9fafA-Za-z0-9]/.test(s));
+  return parts.length > 0 ? parts : [text];
+}
+
+function stitchAudioPartsWithSilence(
+  partPaths: string[],
+  outOpusPath: string,
+  opts: { bassBoost?: boolean; silenceSec?: number } = {}
+) {
+  if (partPaths.length === 1) {
+    encodeAudioToOpus(partPaths[0], outOpusPath, { bassBoost: opts.bassBoost });
+    return;
+  }
+
+  const silenceSec = opts.silenceSec ?? 0.5;
+  const inputArgs: string[] = [];
+  for (const p of partPaths) {
+    inputArgs.push("-i", p);
+  }
+  inputArgs.push("-f", "lavfi", "-t", String(silenceSec), "-i", "anullsrc=r=24000:cl=mono");
+
+  const silenceIdx = partPaths.length;
+  const concatInputs: string[] = [];
+  for (let i = 0; i < partPaths.length; i++) {
+    concatInputs.push(`[${i}:a]`);
+    if (i < partPaths.length - 1) {
+      concatInputs.push(`[${silenceIdx}:a]`);
+    }
+  }
+  const totalSegments = partPaths.length * 2 - 1;
+  const filterGraph = `${concatInputs.join("")}concat=n=${totalSegments}:v=0:a=1${
+    opts.bassBoost ? ",bass=g=5:f=110:w=0.6" : ""
+  }[out]`;
+
+  execFileSync(
+    "ffmpeg",
+    [
+      "-y",
+      "-loglevel",
+      "error",
+      ...inputArgs,
+      "-filter_complex",
+      filterGraph,
+      "-map",
+      "[out]",
+      "-ac",
+      "1",
+      "-ar",
+      "24000",
+      "-c:a",
+      "libopus",
+      "-b:a",
+      "32k",
+      "-vbr",
+      "on",
+      outOpusPath,
+    ],
+    { stdio: "ignore" }
+  );
+}
+
 function encodeAudioToOpus(
   inputPath: string,
   outOpusPath: string,
@@ -112,19 +177,13 @@ function encodeAudioToOpus(
   );
 }
 
-async function synthEdge(
-  text: string,
+async function synthEdgeSegment(
+  sentence: string,
   voiceName: string,
-  outOpusPath: string,
-  speedScale: number,
-  bassBoost: boolean
-): Promise<number> {
-  const ratePct = Math.round((speedScale - 1) * 100);
-  const rateStr = `${ratePct >= 0 ? "+" : ""}${ratePct}%`;
-  const tmpMp3 = `${outOpusPath}.tmp.mp3`;
-
-  const safeText = text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-
+  tmpMp3: string,
+  rateStr: string
+): Promise<void> {
+  const safeText = sentence.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   for (let attempt = 1; attempt <= 6; attempt++) {
     const tts = new MsEdgeTTS();
     try {
@@ -143,9 +202,7 @@ async function synthEdge(
         ),
       ]);
       if (fs.existsSync(tmpMp3) && fs.statSync(tmpMp3).size > 200) {
-        encodeAudioToOpus(tmpMp3, outOpusPath, { bassBoost });
-        fs.unlinkSync(tmpMp3);
-        return fs.statSync(outOpusPath).size;
+        return;
       }
     } catch {
       if (fs.existsSync(tmpMp3)) fs.unlinkSync(tmpMp3);
@@ -161,6 +218,36 @@ async function synthEdge(
   throw new Error(`Edge TTS failed for voice ${voiceName}`);
 }
 
+async function synthEdge(
+  text: string,
+  voiceName: string,
+  outOpusPath: string,
+  speedScale: number,
+  bassBoost: boolean
+): Promise<number> {
+  const ratePct = Math.round((speedScale - 1) * 100);
+  const rateStr = `${ratePct >= 0 ? "+" : ""}${ratePct}%`;
+  const sentences = splitIntoSentences(text);
+  const tmpParts: string[] = [];
+
+  try {
+    for (let i = 0; i < sentences.length; i++) {
+      const tmpMp3 = `${outOpusPath}.part${i}.mp3`;
+      await synthEdgeSegment(sentences[i], voiceName, tmpMp3, rateStr);
+      tmpParts.push(tmpMp3);
+      if (i + 1 < sentences.length) {
+        await new Promise((r) => setTimeout(r, 250));
+      }
+    }
+    stitchAudioPartsWithSilence(tmpParts, outOpusPath, { bassBoost, silenceSec: 0.5 });
+    return fs.statSync(outOpusPath).size;
+  } finally {
+    for (const p of tmpParts) {
+      if (fs.existsSync(p)) fs.unlinkSync(p);
+    }
+  }
+}
+
 async function synthVoicevoxOrAivis(
   baseUrl: string,
   text: string,
@@ -170,35 +257,44 @@ async function synthVoicevoxOrAivis(
   pitchScale: number,
   bassBoost: boolean
 ): Promise<number> {
-  const queryUrl = `${baseUrl}/audio_query?text=${encodeURIComponent(text)}&speaker=${speakerId}`;
-  const queryRes = await fetch(queryUrl, { method: "POST" });
-  if (!queryRes.ok) {
-    throw new Error(`audio_query failed (${queryRes.status}) at ${baseUrl} for speaker ${speakerId}`);
-  }
-  const queryJson = (await queryRes.json()) as Record<string, unknown>;
-  queryJson.speedScale = speedScale;
-  if (pitchScale !== 0) {
-    queryJson.pitchScale = pitchScale;
-  }
+  const sentences = splitIntoSentences(text);
+  const tmpWavs: string[] = [];
 
-  const synthRes = await fetch(`${baseUrl}/synthesis?speaker=${speakerId}`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(queryJson),
-  });
-  if (!synthRes.ok) {
-    throw new Error(`synthesis failed (${synthRes.status}) at ${baseUrl} for speaker ${speakerId}`);
-  }
-
-  const wavBuf = Buffer.from(await synthRes.arrayBuffer());
-  const tmpWav = `${outOpusPath}.tmp.wav`;
-  fs.writeFileSync(tmpWav, wavBuf);
   try {
-    encodeAudioToOpus(tmpWav, outOpusPath, { bassBoost });
+    for (let i = 0; i < sentences.length; i++) {
+      const queryUrl = `${baseUrl}/audio_query?text=${encodeURIComponent(sentences[i])}&speaker=${speakerId}`;
+      const queryRes = await fetch(queryUrl, { method: "POST" });
+      if (!queryRes.ok) {
+        throw new Error(`audio_query failed (${queryRes.status}) at ${baseUrl} for speaker ${speakerId}`);
+      }
+      const queryJson = (await queryRes.json()) as Record<string, unknown>;
+      queryJson.speedScale = speedScale;
+      if (pitchScale !== 0) {
+        queryJson.pitchScale = pitchScale;
+      }
+
+      const synthRes = await fetch(`${baseUrl}/synthesis?speaker=${speakerId}`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(queryJson),
+      });
+      if (!synthRes.ok) {
+        throw new Error(`synthesis failed (${synthRes.status}) at ${baseUrl} for speaker ${speakerId}`);
+      }
+
+      const wavBuf = Buffer.from(await synthRes.arrayBuffer());
+      const tmpWav = `${outOpusPath}.part${i}.wav`;
+      fs.writeFileSync(tmpWav, wavBuf);
+      tmpWavs.push(tmpWav);
+    }
+
+    stitchAudioPartsWithSilence(tmpWavs, outOpusPath, { bassBoost, silenceSec: 0.5 });
+    return fs.statSync(outOpusPath).size;
   } finally {
-    if (fs.existsSync(tmpWav)) fs.unlinkSync(tmpWav);
+    for (const w of tmpWavs) {
+      if (fs.existsSync(w)) fs.unlinkSync(w);
+    }
   }
-  return fs.statSync(outOpusPath).size;
 }
 
 async function synthGemini(
@@ -216,9 +312,11 @@ async function synthGemini(
   const maxRounds = 4;
   let lastError: Error | null = null;
 
+  const pauseGuidance =
+    "Pause naturally for about 0.5 seconds after every sentence-ending punctuation (。！？) so the learner has clear breathing room between sentences.";
   const instruction = direction
-    ? `Direction (${direction.contentType}, mood: ${direction.mood}): ${direction.speakingDirection}`
-    : "Read the following Japanese textbook passage clearly and naturally at a steady learner-friendly pace:";
+    ? `Direction (${direction.contentType}, mood: ${direction.mood}): ${direction.speakingDirection} ${pauseGuidance}`
+    : `Read the following Japanese textbook passage clearly and naturally at a steady learner-friendly pace. ${pauseGuidance}`;
 
   for (let round = 0; round < maxRounds; round++) {
     let anyBucketAvailable = false;

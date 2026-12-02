@@ -358,3 +358,44 @@ export function parseComprehensionQuestion(
     mcqOptions,
   };
 }
+
+/**
+ * Splits a Japanese paragraph body into individual lines/sentences at
+ * sentence-ending punctuation (`。`, `！`, `？`, `!`, `?`, or newlines),
+ * keeping trailing closing quotes/brackets attached.
+ */
+export function splitJapaneseSentences(text: string): string[] {
+  if (!text) return [];
+  const raw = text
+    .split(/(?<=[。！？!?][」』）】)]*)\s*|\n+/)
+    .map((s) => s.trim())
+    .filter(Boolean);
+  return raw.length > 0 ? raw : [text];
+}
+
+/**
+ * Maps normalized audio playback progress `[0, 1]` to the active sentence index
+ * using character length + sentence-end pause weighting.
+ */
+export function estimateSentenceIndexFromProgress(
+  sentences: string[],
+  progress: number
+): number {
+  if (sentences.length <= 1) return 0;
+  const clamped = Math.max(0, Math.min(1, progress));
+  const weights = sentences.map((s, idx) => {
+    const hasPause = idx < sentences.length - 1 && /[。！？!?][」』）】)]*$/.test(s);
+    return Math.max(1, s.length) + (hasPause ? 4 : 0);
+  });
+  const total = weights.reduce((sum, w) => sum + w, 0);
+  if (total <= 0) return 0;
+
+  let acc = 0;
+  for (let i = 0; i < weights.length; i++) {
+    acc += weights[i] / total;
+    if (clamped < acc || i === weights.length - 1) {
+      return i;
+    }
+  }
+  return sentences.length - 1;
+}

@@ -2158,19 +2158,19 @@
         "paragraphs": [
           {
             "ja": "【読み物1：五人の自己紹介】 (1) たなか まいです。かいしゃいんです。",
-            "en": "(1) I am Mai Tanaka. I am an office worker.",
+            "en": "[Reading 1: Five People Introduce Themselves] (1) My name is Mai Tanaka. I’m a company employee.",
             "format": "article",
             "audioSrc": "/audio/books/reading/genki-1/l1-p0.opus"
           },
           {
             "ja": "(2) はらだ りょうです。だいがくせいです。せんこうは れきしです。",
-            "en": "(2) I am Ryo Harada. I am a college student. My major is history.",
+            "en": "(2) My name is Ryo Harada. I am a college student. My major is history.",
             "format": "article",
             "audioSrc": "/audio/books/reading/genki-1/l1-p1.opus"
           },
           {
             "ja": "(3) かとう ゆうとです。だいがくいんせいです。せんこうは けいざいです。",
-            "en": "(3) I am Yuto Kato. I am a graduate student. My major is economics.",
+            "en": "(3) My name is Yuto Kato. I am a college student. My major is economics.",
             "format": "article",
             "audioSrc": "/audio/books/reading/genki-1/l1-p2.opus"
           },
@@ -2182,13 +2182,13 @@
           },
           {
             "ja": "(5) やまだ まことです。だいがくせいです。せんこうは にほんごです。",
-            "en": "(5) I am Makoto Yamada. I am a college student. My major is Japanese.",
+            "en": "(5) My name is Makoto Yamada. I am a college student. My major is Japanese.",
             "format": "article",
             "audioSrc": "/audio/books/reading/genki-1/l1-p4.opus"
           },
           {
             "ja": "【読み物2：あおいの自己紹介（モデル文）】 はじめまして、まえかわ あおいです。にほんじんです。だいがくの いちねんせいです。せんこうは えいごです。よろしくおねがいします。",
-            "en": "Model Self-Introduction: Nice to meet you, I am Aoi Maekawa. I am Japanese. I am a first-year college student. My major is English. Nice to meet you.",
+            "en": "[Reading 2: Aoi’s Self-Introduction (Model Sentence)] Nice to meet you. My name is Aoi Maekawa. I’m Japanese. I’m a freshman in college. My major is English. It’s nice to meet you.",
             "format": "article",
             "audioSrc": "/audio/books/reading/genki-1/l1-p5.opus"
           }
@@ -3971,25 +3971,25 @@
         "paragraphs": [
           {
             "ja": "1. これは わたしの ぼうしじゃないです。キャシーさんの ぼうしです。ニューヨークヤンキースの ぼうしです。",
-            "en": "1. This is not my hat. It is Cathy's hat. It is a New York Yankees hat.",
+            "en": "1. This isn’t my hat. It’s Kathy’s hat. It’s a New York Yankees hat.",
             "format": "article",
             "audioSrc": "/audio/books/reading/genki-1/l2-p0.opus"
           },
           {
             "ja": "2. これは わたしの じてんしゃです。オーストラリアの じてんしゃです。たかいです。",
-            "en": "2. This is my bicycle. It is an Australian bicycle. It is expensive.",
+            "en": "2. This is my bicycle. It’s an Australian bicycle. It’s tall.",
             "format": "article",
             "audioSrc": "/audio/books/reading/genki-1/l2-p1.opus"
           },
           {
             "ja": "3. これは ミシェルさんの ほんです。スペインごの ほんじゃないです。フランスごの ほんです。",
-            "en": "3. This is Michel's book. It is not a Spanish book. It is a French book.",
+            "en": "3. This is Michelle’s book. It’s not a Spanish book. It’s a French book.",
             "format": "article",
             "audioSrc": "/audio/books/reading/genki-1/l2-p2.opus"
           },
           {
             "ja": "4. これは ジャクソンさんの くつです。イタリアの くつじゃないです。アメリカの くつです。",
-            "en": "4. These are Jackson's shoes. They are not Italian shoes. They are American shoes.",
+            "en": "4. These are Mr. Jackson’s shoes. They aren’t Italian shoes. They are American shoes.",
             "format": "article",
             "audioSrc": "/audio/books/reading/genki-1/l2-p3.opus"
           }
@@ -6051,7 +6051,7 @@
         "paragraphs": [
           {
             "ja": "わたしはまいにち七時におきます。うちであさごはんをたべます。八時にだいがくへいきます。九時ににほんごをべんきょうします。十二時半にだいがくでひるごはんをたべます。ときどきコーヒーをのみます。四時にとしょかんでほんをよみます。六時ごろうちへかえります。十時にテレビをみます。十二時ごろねます。",
-            "en": "Every day I wake up at 7:00. I eat breakfast at home. At 8:00 I go to the university. At 9:00 I study Japanese. At 12:30 I eat lunch at the university. Sometimes I drink coffee. At 4:00 I read books at the library. Around 6:00 I go back home. At 10:00 I watch TV. Around 12:00 I go to bed.",
+            "en": "I wake up at 7:00 every day. I eat breakfast at home. I go to college at 8:00. At 9:00 a.m., I study Japanese. At 12:30 p.m., I eat lunch at the university. Sometimes I drink coffee. At 4:00 p.m., I read books at the library. Around 6:00 p.m., I go home. At 10:00 p.m., I watch TV. Around midnight, I go to sleep.",
             "format": "article",
             "audioSrc": "/audio/books/reading/genki-1/l3-p0.opus"
           }
@@ -8016,19 +8016,19 @@
         "paragraphs": [
           {
             "ja": "金曜日に日本人のともだちとこうえんにいきました。こうえんでともだちとはなしました。それから、レストランへいきました。たくさんたべました。",
-            "en": "On Friday, I went to a park with a Japanese friend. We talked at the park. Then, we went to a restaurant and ate a lot.",
+            "en": "On Friday, I went to the park with my Japanese friend. I talked with my friend at the park. Then, we went to a restaurant. We ate a lot.",
             "format": "article",
             "audioSrc": "/audio/books/reading/genki-1/l4-p0.opus"
           },
           {
             "ja": "土曜日は一人でおてらへいきました。たくさんみせがありました。みせでおまんじゅうをかいました。",
-            "en": "On Saturday, I went to a temple by myself. There were many shops there. I bought sweet buns at a shop.",
+            "en": "On Saturday, I went to the temple by myself. There were many shops there. I bought some manju at one of the shops.",
             "format": "article",
             "audioSrc": "/audio/books/reading/genki-1/l4-p1.opus"
           },
           {
             "ja": "日曜日はおそくおきました。おかあさんもおそくおきました。わたしはあさ、ざっしをよみました。それから、おかあさんとひるごはんをたべました。ごごは日本語をべんきょうしました。レポートもかきました。",
-            "en": "On Sunday, I woke up late. My host mother also woke up late. In the morning I read a magazine. Then, I ate lunch with my host mother. In the afternoon I studied Japanese and also wrote a report.",
+            "en": "I woke up late on Sunday. My mom woke up late, too. I read a magazine in the morning. Then, I had lunch with my mom. In the afternoon, I studied Japanese. I also wrote a report.",
             "format": "article",
             "audioSrc": "/audio/books/reading/genki-1/l4-p2.opus"
           }
@@ -9891,31 +9891,31 @@
         "paragraphs": [
           {
             "ja": "【読み物1：山田もえのSNS投稿 (1月6日 17:35)】 今、ウィーンにいます。ここはちょっとさむいです。ウィーンはとてもきれいなまちです。",
-            "en": "Moe Yamada's Post (Jan 6, 17:35): Right now I am in Vienna. It is a little cold here. Vienna is a very pretty town.",
+            "en": "[Reading 1: Moe Yamada’s Social Media Post (January 6, 5:35 p.m.)] I’m in Vienna right now. It’s a little cold here. Vienna is a very beautiful city.",
             "format": "tweet",
             "audioSrc": "/audio/books/reading/genki-1/l5-p0.opus"
           },
           {
             "ja": "きのうはおしろを見ました。ふるかったですが、とてもきれいでした。たくさんしゃしんをとりました。よるはクラシックのコンサートに行きました。よかったです。",
-            "en": "Yesterday I saw a castle. It was old, but very beautiful. I took lots of pictures. At night I went to a classical concert. It was great.",
+            "en": "Yesterday, I visited the castle. It was old, but very beautiful. I took a lot of photos. In the evening, I went to a classical concert. It was wonderful.",
             "format": "tweet",
             "audioSrc": "/audio/books/reading/genki-1/l5-p1.opus"
           },
           {
             "ja": "ウィーンにはカフェがたくさんあります。まいにちカフェでコーヒーを飲みます。ケーキも食べます。すごくおいしいです。",
-            "en": "There are many cafes in Vienna. Every day I drink coffee at a cafe and eat cake too. It's super delicious.",
+            "en": "There are many cafes in Vienna. I drink coffee at a cafe every day. I also eat cake. It’s really delicious.",
             "format": "tweet",
             "audioSrc": "/audio/books/reading/genki-1/l5-p2.opus"
           },
           {
             "ja": "【読み物2：ロバートの沖縄からのはがき】 〒329-2005 さくら市今中3-1-407 川中かおりさま\n\nおかあさん、お元気ですか。今、私はおきなわにいます。ここはあついですが、いい天気です。きのうはともだちといっしょにうみでおよぎました。",
-            "en": "Robert's Postcard (to Kaori Kawanaka): Dear Mother, how are you? I am in Okinawa now. It's hot here, but the weather is nice. Yesterday I swam in the ocean with friends.",
+            "en": "[Reading Material 2: A Postcard from Robert in Okinawa] 3-1-407 Imanaka, Sakura City, 329-2005 To: Kaori Kawanaka\n\nMom, how are you? I’m in Okinawa right now. It’s hot here, but the weather is nice. Yesterday, I went swimming in the ocean with my friends.",
             "format": "letter",
             "audioSrc": "/audio/books/reading/genki-1/l5-p3.opus"
           },
           {
             "ja": "今日は日本の男の人とメキシコの女の人と山に行きました。たいへんでしたが、とてもきれいでした。まいにちたのしいです。おきなわの食べものもだいすきです。では、お元気で。 九月九日 ロバート・スミス",
-            "en": "Today I went to the mountains with a Japanese man and a Mexican woman. It was tough, but very beautiful. Every day is fun. I love Okinawan food too. Well then, take care. September 9 — Robert Smith",
+            "en": "Today, I went hiking with a Japanese man and a Mexican woman. It was tough, but the scenery was beautiful. Every day is fun. I also love Okinawan food. Take care. September 9, Robert Smith",
             "format": "letter",
             "audioSrc": "/audio/books/reading/genki-1/l5-p4.opus"
           }
@@ -11934,37 +11934,37 @@
         "paragraphs": [
           {
             "ja": "【読み物1：でんごんばん（掲示板）】\n■ ホームステイ プログラム：東北のまちでホームステイをしませんか。十二月二十八日(日)〜一月三日(土)。きれいな山と川の近くです。",
-            "en": "Homestay Program: How about doing a homestay in a Tohoku town? Sun, Dec 28 – Sat, Jan 3. Near beautiful mountains and a river.",
+            "en": "[Reading Material 1: Bulletin Board]\n■ Homestay Program: Would you like to participate in a homestay in a town in the Tohoku region? December 28 (Sun) – January 3 (Sat). It’s located near beautiful mountains and rivers.",
             "format": "notice",
             "audioSrc": "/audio/books/reading/genki-1/l6-p0.opus"
           },
           {
             "ja": "■ えいごをおしえてください：日本人の大学生です。misakit@genkinihongo.com　みさき\n■ セール！！ じてんしゃ ¥8,000：あたらしいです。でんわしてください。（よる7時〜11時）山田 597-1651",
-            "en": "Please teach me English (Japanese college student Misaki: misakit@genkinihongo.com). / Bicycle Sale ¥8,000 (like new; call Yamada 597-1651 between 7–11 PM).",
+            "en": "■ Please teach me English: I’m a Japanese college student. misakit@genkinihongo.com, Misaki\n■ Sale!! Bicycle ¥8,000: It’s brand new. Please call me. (7:00 PM–11:00 PM) Yamada 597-1651",
             "format": "notice",
             "audioSrc": "/audio/books/reading/genki-1/l6-p1.opus"
           },
           {
             "ja": "■ ハロウィーン パーティー：ところ：山下先生のうち ／ じかん：6時〜 ／ ともだちをつれてきてもいいですよ！飲みものをもってきてください。",
-            "en": "Halloween Party: Place: Prof. Yamashita's house / Time: from 6:00 / You may bring friends! Please bring drinks.",
+            "en": "■ Halloween Party: Location: Mr. Yamashita’s house / Time: Starting at 6:00 p.m. / Feel free to bring friends! Please bring a drink.",
             "format": "notice",
             "audioSrc": "/audio/books/reading/genki-1/l6-p2.opus"
           },
           {
             "ja": "■ イタリアンレストラン マンジャーレ：ランチ 1,200円（Aセット：サラダ・コーヒー／Bセット：パン・コーヒー）\n■ ギターコンサート：11月12日(金) 6:30〜 ／ 西コンサートホール（西駅3出口を出て左へ3分）",
-            "en": "Italian Restaurant Mangiare: Lunch ¥1,200 (Set A/B). / Guitar Concert: Fri, Nov 12 from 6:30 at West Concert Hall (3 min left out of West Station Exit 3).",
+            "en": "■ Italian Restaurant Mangiare: Lunch 1,200 yen (Set A: Salad and coffee / Set B: Bread and coffee)\n■ Guitar Concert: Friday, November 12, 6:30 p.m. / Nishi Concert Hall (3-minute walk to the left after exiting Exit 3 at Nishi Station)",
             "format": "notice",
             "audioSrc": "/audio/books/reading/genki-1/l6-p3.opus"
           },
           {
             "ja": "【読み物2：私のすきなレストラン】 私のすきなレストランは、イタリアりょうりのマンジャーレです。えきの南口を出て、右へ五分ぐらいです。ちいさいレストランです。シェフはイタリア人のアントニオさんです。アントニオさんはとてもおもしろい人です。",
-            "en": "My favorite restaurant is the Italian restaurant Mangiare. Go out the station's South Exit and it is about 5 minutes to the right. It is a small restaurant. The chef is Antonio, an Italian man, who is very interesting.",
+            "en": "[Reading 2: My Favorite Restaurant] My favorite restaurant is Mangiare, which serves Italian cuisine. It’s about a five-minute walk to the right after exiting the station’s South Exit. It’s a small restaurant. The chef is Antonio, an Italian. Antonio is a very interesting person.",
             "format": "article",
             "audioSrc": "/audio/books/reading/genki-1/l6-p4.opus"
           },
           {
             "ja": "アントニオさんのりょうりはとてもおいしいです。私はよくマンジャーレに行きます。マンジャーレでワインを飲んで、ピザを食べます。アイスクリームもおいしいです。ここでいつもたくさん食べます。りょうりはやすいですから。外国人もたくさんきます。みなさんもきてください。",
-            "en": "Antonio's cooking is delicious. I often go to Mangiare, drink wine, and eat pizza. The ice cream is great too. I always eat a lot here because the food is cheap. Many foreigners also come. Please come visit!",
+            "en": "Antonio’s food is very delicious. I often go to Mangiare. At Mangiare, I drink wine and eat pizza. The ice cream is delicious, too. I always eat a lot there because the food is inexpensive. Many foreigners come there, too. Please come visit, everyone.",
             "format": "article",
             "audioSrc": "/audio/books/reading/genki-1/l6-p5.opus"
           }
@@ -13873,19 +13873,19 @@
         "paragraphs": [
           {
             "ja": "西川京子先生へ\n\n西川先生、お元気ですか。アリゾナはあついですか。日本はすこしさむいです。今、私は日本のかぞくと大学のちかくにすんでいます。ここは小さくて、しずかなまちです。",
-            "en": "Dear Professor Kyoko Nishikawa, how are you? Is Arizona hot? Japan is a little cold. Right now I am living with a Japanese family near my university. It is a small, quiet town.",
+            "en": "To Professor Kyoko Nishikawa\n\nProfessor Nishikawa, how are you? Is it hot in Arizona? It’s a little cold here in Japan. Right now, I’m living with my family near the university. It’s a small, quiet town here.",
             "format": "letter",
             "audioSrc": "/audio/books/reading/genki-1/l7-p0.opus"
           },
           {
             "ja": "私のかぞくは四人です。みんなとてもしんせつで、たのしいです。お父さんはコンピューターの会社ではたらいています。いそがしくて、毎日おそく帰ります。お母さんはとてもおもしろい人です。いっしょによくはなします。いもうとは高校生です。らいねん大学ですから、よくべんきょうします。毎日学校から帰って、すぐじゅくへ行きます。日本の高校生はたいへんですね。",
-            "en": "There are four people in my host family. Everyone is very kind and fun. My host father works at a computer company, is busy, and comes home late every day. My host mother is very entertaining and we talk together often. My host sister is a high school student; because college is next year, she studies hard and goes straight to cram school after school every day.",
+            "en": "My family consists of four people. Everyone is very kind, and we have a lot of fun together. My dad works at a computer company. He’s very busy and comes home late every day. My mom is a really fun person. We talk a lot together. My younger sister is a high school student. She’s going to college next year, so she studies a lot. Every day after school, she goes straight to cram school. High school students in Japan really have it tough.",
             "format": "letter",
             "audioSrc": "/audio/books/reading/genki-1/l7-p1.opus"
           },
           {
             "ja": "おにいさんは東京の大学に行っていますから、あまり会いません。私は今、日本語と日本文学のクラスをとっています。テニスサークルにも入っています。とてもおもしろいです。西川先生はいつ日本に帰りますか。日本で会いましょう。たのしみにしています。からだに気をつけてください。\n\n十一月三日\nメアリー・ハート",
-            "en": "My host brother attends a university in Tokyo, so I don't see him often. Right now I'm taking Japanese and Japanese literature classes, and I joined a tennis club too—it's very fun. When will you return to Japan? Let's meet in Japan. I look forward to it. Please take care of yourself. — Nov 3, Mary Hart",
+            "en": "Since my older brother is attending college in Tokyo, I don’t see him very often. I’m currently taking classes in Japanese language and Japanese literature. I’ve also joined the tennis club. It’s a lot of fun. When are you returning to Japan, Professor Nishikawa? Let’s meet up in Japan. I’m really looking forward to it. Please take care of yourself.\n\nNovember 3\nMary Hart",
             "format": "letter",
             "audioSrc": "/audio/books/reading/genki-1/l7-p2.opus"
           }
@@ -15784,25 +15784,25 @@
         "paragraphs": [
           {
             "ja": "【読み物1：アンケート用紙】 1. 仕事のストレスがありますか。（□はい □いいえ）\n2. よく残業をしますか。（□よくする □ときどきする □ぜんぜんしない）\n3. 仕事の後、何をしますか。\n4. 休みはたいてい何をしますか。",
-            "en": "Survey Questionnaire: 1. Do you have work stress? (Yes/No) / 2. Do you often work overtime? (Often / Sometimes / Never) / 3. What do you do after work? / 4. What do you usually do on your days off?",
+            "en": "[Reading Material 1: Questionnaire] 1. Do you experience stress at work? (□ Yes □ No)\n2. Do you often work overtime? (□ Often □ Sometimes □ Never)\n3. What do you do after work?\n4. What do you usually do on your days off?",
             "format": "survey",
             "audioSrc": "/audio/books/reading/genki-1/l8-p0.opus"
           },
           {
             "ja": "【読み物2：レポート「日本の会社員」（ウデイ・クマール）】 私は電車で毎日会社員を見ます。みんなとても疲れていると思います。この間、新聞で「日本の会社員とストレス」の話を読みました。私はアンケートを作って、会社員十人に聞きました。",
-            "en": "Report: Japanese Office Workers (Uday Kumar) — I see office workers on the train every day. I think they all look very tired. Recently I read a newspaper story about Japanese office workers and stress, so I made a questionnaire and surveyed ten office workers.",
+            "en": "[Reading Material 2: Report “Japanese Office Workers” (Uday Kumar)] I see office workers on the train every day. I think they all look very tired. The other day, I read an article in the newspaper about “Japanese Office Workers and Stress.” I created a survey and asked ten office workers.",
             "format": "survey",
             "audioSrc": "/audio/books/reading/genki-1/l8-p1.opus"
           },
           {
             "ja": "まず、「仕事のストレスがありますか」と聞きました。七人は「はい」と答えました。「仕事が大変で、休みがあまりない」と言っていました。次に、「よく残業をしますか」と聞きました。三人は「よく残業をする」と言っていました。四人は「ときどき残業をする」と言っていました。次に「仕事の後、何をしますか」と聞きました。五人は「何もしない。すぐ家に帰る」と言っていました。二人は「お酒を飲みに行く」と言っていました。最後に「休みはたいてい何をしますか」と聞きました。六人は「疲れているから、家にいる」と言っていました。",
-            "en": "First, I asked about stress: 7 said yes, saying work is tough with few days off. Next, on overtime: 3 work overtime often and 4 sometimes. After work: 5 go straight home without doing anything, and 2 go out drinking. On days off: 6 stay home because they are tired.",
+            "en": "First, I asked, “Do you experience stress at work?” Seven people answered “Yes.” They said, “Work is hard, and I don’t get many days off.” Next, I asked, “Do you often work overtime?” Three people said, “I often work overtime.” Four people said, “I work overtime sometimes.” Next, I asked, “What do you do after work?” Five people said, “Nothing. I go straight home.” Two people said, “I go out for a drink.” Finally, I asked, “What do you usually do on your days off?” Six people said, “I stay home because I’m tired.”",
             "format": "survey",
             "audioSrc": "/audio/books/reading/genki-1/l8-p2.opus"
           },
           {
             "ja": "日本の会社員はたくさん仕事をして、ストレスもあります。だから、休みもあまり出かけません。アンケートをして、日本の会社員はとても大変だと思いました。",
-            "en": "Japanese office workers work a lot and have stress, so they rarely go out on days off. After conducting the survey, I felt that being a Japanese office worker is very demanding.",
+            "en": "Japanese office workers have a lot of work and experience a lot of stress. That’s why they don’t go out much even on their days off. After conducting a survey, I realized that Japanese office workers have it really tough.",
             "format": "survey",
             "audioSrc": "/audio/books/reading/genki-1/l8-p3.opus"
           }
@@ -17399,25 +17399,25 @@
         "paragraphs": [
           {
             "ja": "【読み物1：ソラさんの日記】 11月25日(土) 雨\n今日は朝から雨がふっていた。午前中は友だちにメールを書いて、一時間ぐらい音楽を聞いた。昼ごろメアリーの家へ行った。白くて、大きい家だった。メアリーのホストファミリーの山本さんに会った。お父さんはせが高くて、やせている人だった。",
-            "en": "Sora's Diary (Sat, Nov 25 — Rain): It was raining from morning. In the morning I wrote emails to friends and listened to music for an hour. Around noon I went to Mary's house—a big white house. I met her host family, the Yamamotos. The father was tall and slim.",
+            "en": "[Reading 1: Sora’s Diary] Saturday, November 25. Rain\nIt had been raining since this morning. In the morning, I wrote an email to a friend and listened to music for about an hour. Around noon, I went to Mary’s house. It was a big, white house. I met Mr. Yamamoto, a member of Mary’s host family. Her father was a tall, thin man.",
             "format": "story",
             "audioSrc": "/audio/books/reading/genki-1/l9-p0.opus"
           },
           {
             "ja": "家で晩ご飯を食べた。お母さんは「何もありませんが」と言っていたが、たくさんごちそうがあった。晩ご飯はとてもおいしかった。お母さんは料理がすごく上手だと思う。晩ご飯の後、いろいろな話をした。そして、きれいな着物をもらった。お母さんは少し古いと言っていたが、すごくきれいだ。メアリーのホストファミリーはとてもしんせつで楽しかった。",
-            "en": "We had dinner at home. Even though the mother said 'it's nothing special,' there was a feast! Dinner was delicious—she's an amazing cook. Afterward we talked about many things, and I received a lovely kimono. They were so kind and it was wonderful.",
+            "en": "I had dinner at home. My host mother said, “There’s nothing special,” but there was plenty of food. Dinner was very delicious. I think my host mother is a really good cook. After dinner, we talked about all sorts of things. Then, I was given a beautiful kimono. My host mother said it was a little old, but it’s really beautiful. Mary’s host family was very kind and fun to be with.",
             "format": "story",
             "audioSrc": "/audio/books/reading/genki-1/l9-p1.opus"
           },
           {
             "ja": "【読み物2：山本家へのお礼メール】 From：Sora Kim <sora@genkinihongo.com> ／ 宛先：yamamoto22@genkinihongo.com ／ 件名：ありがとうございました ／ 山本さま\nきのうはどうもありがとうございました。とてもたのしかったです。",
-            "en": "Thank-You Email to the Yamamotos: Thank you so much for yesterday. I had a great time.",
+            "en": "[Reading Material 2: Thank-You Email to the Yamamoto Family] From: Sora Kim <sora@genkinihongo.com> / To: yamamoto22@genkinihongo.com / Subject: Thank You / Dear Mr. and Mrs. Yamamoto,\nThank you so much for yesterday. I had a wonderful time.",
             "format": "email",
             "audioSrc": "/audio/books/reading/genki-1/l9-p2.opus"
           },
           {
             "ja": "りょうではあまり日本のりょうりを食べませんが、お母さんのりょうりはとてもおいしかったです。それから、きものをありがとうございました。とてもきれいなきものですね。かんこくにもあそびに来てください。私はソウルのおもしろいところを知っていますから、あんないします。 ／ ソラ・キム ／ sora@genkinihongo.com",
-            "en": "I don't often eat Japanese food at the dorm, so the mother's cooking was delicious. Also, thank you for the kimono—it is beautiful! Please come visit Korea; I know fun places in Seoul and will show you around. — Sora Kim",
+            "en": "I don’t usually eat Japanese food, but my mom’s cooking was really delicious. Also, thank you so much for the kimono. It’s a very beautiful kimono. Please come visit me in Korea. I know some interesting places in Seoul, so I’ll show you around. / Sora Kim / sora@genkinihongo.com",
             "format": "email",
             "audioSrc": "/audio/books/reading/genki-1/l9-p3.opus"
           }
@@ -19300,25 +19300,25 @@
         "paragraphs": [
           {
             "ja": "むかしむかし、山の中におじいさんとおばあさんが住んでいました。おじいさんとおばあさんはうちでかさを作っていました。あしたはお正月です。新しい年がはじまります。でも、おじいさんとおばあさんはお金がなかったから、お正月のおもちもありませんでした。二人はかさを売って、おもちを買うつもりでした。",
-            "en": "Once upon a time, an old man and old woman lived in the mountains making bamboo hats. Tomorrow was New Year's, yet they had no money and no New Year's rice cakes (mochi). They planned to sell hats to buy mochi.",
+            "en": "Once upon a time, an old man and an old woman lived deep in the mountains. The old man and the old woman made umbrellas at home. Tomorrow is New Year’s Day. A new year is about to begin. But since the old man and the old woman had no money, they didn’t even have any mochi for New Year’s. They planned to sell their umbrellas to buy some mochi.",
             "format": "story",
             "audioSrc": "/audio/books/reading/genki-1/l10-p0.opus"
           },
           {
             "ja": "おじいさんはかさを持って、町に売りに行きました。でも、だれもかさを買いませんでした。おじいさんはかなしくなりました。おじいさんは長い山道を歩いて帰りました。雪がたくさんふっていました。",
-            "en": "The old man went to town to sell the hats, but nobody bought any. Sad, he walked back along the long mountain road in heavy snow.",
+            "en": "The old man took his umbrella and went into town to sell it. But no one bought it. The old man felt sad. He walked home along the long mountain path. It was snowing heavily.",
             "format": "story",
             "audioSrc": "/audio/books/reading/genki-1/l10-p1.opus"
           },
           {
             "ja": "「あっ！おじぞうさんだ！」 雪の中におじぞうさんが六つ立っていました。おじいさんは「おじぞうさん、さむくないですか。」と聞きました。おじぞうさんは何も言いませんでした。「どうぞかさを使ってください。」 おじいさんはおじぞうさんのあたまの上にかさをかぶせました。「一つ、二つ、三つ、四つ、五つ。」 かさは五つでした。一人のおじぞうさんはかさがありませんでした。おじいさんは自分のかさをとりました。「このかさは古いですが、どうぞ。」と言って、おじぞうさんにかぶせました。",
-            "en": "'Ah, Jizo statues!' Six Jizo statues stood in the snow. Pitying them in the cold, he put his five hats on five of them, then took off his own old bamboo hat and placed it on the sixth.",
+            "en": "“Oh! It’s a Jizō statue!” Six Jizō statues stood in the snow. The old man asked, “Jizō, aren’t you cold?” The Jizō statue said nothing. “Please take this umbrella.” The old man placed the umbrella over the Jizō statue’s head. “One, two, three, four, five.” There were five umbrellas. One of the Ojizō statues didn’t have an umbrella. The old man took off his own umbrella. “This umbrella is old, but please take it,” he said, and placed it over the Ojizō statue’s head.",
             "format": "story",
             "audioSrc": "/audio/books/reading/genki-1/l10-p2.opus"
           },
           {
             "ja": "うちに帰って、おじいさんはおばあさんにおじぞうさんの話をしました。おばあさんは「おじいさん、いいことをしましたね。」と言いました。その夜おそく、おじいさんはだれかの声を聞きました。「おじいさん、おじいさん。」 おじいさんは戸を開けて、びっくりしました。六人のおじぞうさんが立っていました。おじぞうさんはお正月のおもちをたくさん持っていました。お正月の朝になりました。おじいさんとおばあさんはおもちをたくさん食べました。二人はとてもしあわせでした。",
-            "en": "Back home, his wife praised his kind deed. Late that night a voice called outside the door; opening it, he saw the six Jizo statues who had brought heaps of New Year's mochi. On New Year's morning, the couple ate plenty of mochi and lived happily.",
+            "en": "When he got home, Grandpa told Grandma the story about the little Jizo statues. Grandma said, “Grandpa, that was a good thing to do.” Late that night, Grandpa heard someone calling, “Grandpa, Grandpa.” Grandpa opened the door and was surprised. Six little Jizo statues were standing there. They were holding lots of New Year’s mochi. New Year’s morning arrived. Grandpa and Grandma ate lots of mochi. They were both very happy.",
             "format": "story",
             "audioSrc": "/audio/books/reading/genki-1/l10-p3.opus"
           }
@@ -20807,37 +20807,37 @@
         "paragraphs": [
           {
             "ja": "【読み物1：友だち・メンバー募集掲示板】 ■ いっしょにボランティアをしませんか（ひろクン）\nつくば市のボランティアサークルです。週末に近所の病院でボランティアをしています。子どもに勉強を教えたり、いっしょに歌を歌ったりしています。子どもが大好きな人、ボランティアを始めませんか。",
-            "en": "Let's volunteer together! (Hiro-kun) — Volunteer circle in Tsukuba City helping at a neighborhood hospital on weekends, tutoring children and singing songs together.",
+            "en": "[Reading Material 1: Friends & Members Wanted Bulletin Board] ■ Would you like to volunteer with us? (Hiro-kun)\nWe’re a volunteer group in Tsukuba City. We volunteer at a local hospital on weekends. We help children with their homework and sing songs together. If you love children, why not start volunteering with us?",
             "format": "ad",
             "audioSrc": "/audio/books/reading/genki-1/l11-p0.opus"
           },
           {
             "ja": "■ アウトドアが好きな人（ゆう）\n会社員です。川口市に住んでいます。アウトドアが好きで、休みの日には車で近くの山や川に行きます。将来は外国の山に登りたいと思っています。山に登るのが好きな人、メールください。",
-            "en": "People who love the outdoors (Yu) — Office worker in Kawaguchi City. Drives to nearby mountains/rivers on days off and hopes to climb mountains abroad someday.",
+            "en": "■ A Person Who Loves the Outdoors (Yu)\nI’m an office worker. I live in Kawaguchi City. I love the outdoors, and on my days off, I drive to nearby mountains and rivers. In the future, I’d like to climb mountains in other countries. If you enjoy mountain climbing, please email me.",
             "format": "ad",
             "audioSrc": "/audio/books/reading/genki-1/l11-p1.opus"
           },
           {
             "ja": "■ 映画について話しませんか？（貞子）\n22歳の大学生です。ホラー映画が大好きです。週末はバイトがあるから、いつも平日に一人で映画を見に行きます。いっしょに映画を見て、話しませんか？将来はホラー映画を作りたいです。",
-            "en": "Want to talk about movies? (Sadako) — 22yo university student who loves horror films. Works weekends, so always sees movies on weekdays alone; dreams of directing horror movies.",
+            "en": "■ How about we talk about movies? (Sadako)\nI’m a 22-year-old college student. I love horror movies. Since I work part-time on weekends, I always go see movies by myself on weekdays. How about we watch a movie together and chat? I want to make horror movies in the future.",
             "format": "ad",
             "audioSrc": "/audio/books/reading/genki-1/l11-p2.opus"
           },
           {
             "ja": "■ いっしょにバンドをやりませんか（カオリン）\nロックが好きな明るい女の子です。ギターをひくのが好きで、将来は歌手になりたいと思っています。私といっしょにバンドをやりませんか。それからコンサートもいっしょに行きましょう！",
-            "en": "Let's start a band together! (Kaorin) — Cheerful rock-loving girl who plays guitar and dreams of becoming a singer.",
+            "en": "■ Would you like to start a band with me? (Kaorin)\nI’m a cheerful girl who loves rock music. I enjoy playing the guitar, and I hope to become a singer someday. Would you like to start a band with me? And let’s go to concerts together, too!",
             "format": "ad",
             "audioSrc": "/audio/books/reading/genki-1/l11-p3.opus"
           },
           {
             "ja": "【読み物2：エバさんからゆうさんへのメッセージ】 From：エバ ／ 宛先：ゆうさん ／ 件名：アウトドアが好きです ／ はじめまして。\n私はメキシコ人の留学生です。一月に日本に来ました。今、日本語や日本文化を勉強しています。",
-            "en": "Eva's Message to Yu: Nice to meet you. I am an exchange student from Mexico who arrived in January and am studying Japanese language and culture.",
+            "en": "[Reading Material 2: A Message from Eva to Yu] From: Eva / To: Yu / Subject: I Like the Outdoors / Nice to meet you.\nI am an international student from Mexico. I came to Japan in January. I am currently studying the Japanese language and Japanese culture.",
             "format": "email",
             "audioSrc": "/audio/books/reading/genki-1/l11-p4.opus"
           },
           {
             "ja": "私もアウトドアが大好きで、山に登ったり、つりをしたりするのが好きです。旅行も好きです。日本では、まだあまり旅行していませんが、これからいろいろな所に行くつもりです。古いお寺や神社を見たいと思っています。日本の有名なお祭りも見たいです。日本人の友だちをたくさん作って、日本語でいろいろなことを話したいと思っています。よかったら、お返事ください。 ／ エバ",
-            "en": "I love the outdoors—hiking, fishing, and traveling. I plan to visit old temples, shrines, and famous festivals in Japan, and make many Japanese friends to talk with. Please reply if you'd like! — Eva",
+            "en": "I also love the outdoors; I enjoy hiking and fishing. I also love traveling. I haven’t traveled much in Japan yet, but I plan to visit various places in the future. I’d like to see old temples and shrines. I’d also like to experience some of Japan’s famous festivals. I hope to make lots of Japanese friends and talk about all kinds of things in Japanese. Please feel free to reply if you’d like. / Eva",
             "format": "email",
             "audioSrc": "/audio/books/reading/genki-1/l11-p5.opus"
           }
@@ -22707,31 +22707,31 @@
         "paragraphs": [
           {
             "ja": "七月七日は七夕です。これは七夕の話です。\n昔々、天に神さまが住んでいました。娘が一人いて、名前はおりひめでした。おりひめはとてもまじめで、毎日、朝早く起きてはたを織っていました。",
-            "en": "July 7 is Tanabata. This is the story of Tanabata. Long ago a god lived in heaven with his daughter Orihime, who was diligent and woke early every morning to weave.",
+            "en": "July 7th is Tanabata. This is the story of Tanabata.\nOnce upon a time, a god lived in heaven. He had a daughter named Orihime. Orihime was very diligent; every day, she would wake up early in the morning and weave cloth.",
             "format": "story",
             "audioSrc": "/audio/books/reading/genki-1/l12-p0.opus"
           },
           {
             "ja": "ある日、神さまは思いました。「おりひめはもう大人だ。結婚したほうがいい。」 神さまはまじめな男の人を見つけました。天の川の向こうに住んでいる人で、名前はひこぼしでした。ひこぼしは牛を使って、畑で働いていました。",
-            "en": "One day he decided Orihime should marry and found a diligent man named Hikoboshi across the Milky Way, who farmed using cattle.",
+            "en": "One day, the gods thought, “Orihime is all grown up now. She should get married.” The gods found a serious young man named Hikoboshi, who lived on the other side of the Milky Way. Hikoboshi used oxen to work in the fields.",
             "format": "story",
             "audioSrc": "/audio/books/reading/genki-1/l12-p1.opus"
           },
           {
             "ja": "おりひめとひこぼしは結婚しました。二人はとても好きになりました。いつもいっしょにいて、ぜんぜん働きませんでした。神さまは怒りました。でも二人は仕事をしませんでした。神さまはとても怒って、おりひめを家に連れて帰りました。二人は別れなければいけませんでした。おりひめはひこぼしに会いたくて、毎日泣いていました。",
-            "en": "They married and grew so fond of each other that they stopped working altogether. Furious, the god separated them and brought Orihime home; longing for Hikoboshi, she cried every day.",
+            "en": "Orihime and Hikoboshi got married. They fell deeply in love. They spent all their time together and didn’t work at all. The gods became angry. But the couple still refused to work. The gods became very angry and took Orihime back home. The couple had to part ways. Orihime missed Hikoboshi so much that she cried every day.",
             "format": "story",
             "audioSrc": "/audio/books/reading/genki-1/l12-p2.opus"
           },
           {
             "ja": "神さまは二人がかわいそうだと思って、言いました。「おりひめ、ひこぼし、あなたたちは一年に一度だけ会ってもいい。それは七月七日の夜だ。おりひめ、あなたはその日、天の川の向こうに行ってもいい。でも、朝までに帰らなければいけない。」\n一年に一度、七夕の夜におりひめとひこぼしは会います。二人の願いはかなうのです。",
-            "en": "Taking pity on them, he allowed them to meet once a year on the night of July 7 across the Milky Way, returning before dawn. Once a year on Tanabata night, their wish comes true.",
+            "en": "The gods took pity on the two of them and said, “Orihime and Hikoboshi, you may meet only once a year. That will be on the night of July 7th. Orihime, on that day, you may cross the Milky Way. But you must return before morning.”\nOnce a year, on the night of Tanabata, Orihime and Hikoboshi meet. Their wish comes true.",
             "format": "story",
             "audioSrc": "/audio/books/reading/genki-1/l12-p3.opus"
           },
           {
             "ja": "この日、私たちは赤や青などいろいろな色のたんざくに願いを書きます。七夕の日の願いはかなうと人々は言います。ある子供は「いい成績を取りたい」と書きます。ある人は「すてきな人に会いたい」と書きます。あなたは七夕の日にどんな願いを書きますか。",
-            "en": "On this day people write wishes on colorful paper strips (tanzaku)—students wish for good grades, others wish to meet someone wonderful. What wish would you write?",
+            "en": "On this day, we write our wishes on tanzaku strips of various colors, such as red and blue. People say that wishes made on Tanabata come true. One child writes, “I want to get good grades.” Another person writes, “I want to meet someone wonderful.” What kind of wish will you write on Tanabata?",
             "format": "story",
             "audioSrc": "/audio/books/reading/genki-1/l12-p4.opus"
           }

@@ -27,6 +27,7 @@ import { AudioButton } from "@/components/ui/AudioButton";
 import {
   extractEmailParts,
   parseParagraphDecorations,
+  splitJapaneseSentences,
 } from "../engine/readingParser";
 
 export interface IndexedParagraph {
@@ -49,6 +50,7 @@ export interface ReadingFormatSheetProps {
   readParagraphs: Record<number, boolean>;
   likedPosts: Record<number, boolean>;
   playingParaIdx: number | null;
+  playingSentenceIdx: number | null;
   renderJapaneseText: (text: string) => ReactNode;
   onTogglePeekEn: (idx: number) => void;
   onToggleRead: (idx: number) => void;
@@ -113,6 +115,7 @@ export function ReadingFormatSheet({
   readParagraphs,
   likedPosts,
   playingParaIdx,
+  playingSentenceIdx,
   renderJapaneseText,
   onTogglePeekEn,
   onToggleRead,
@@ -124,10 +127,11 @@ export function ReadingFormatSheet({
     format === "email" ? extractEmailParts(items.map((item) => item.para)) : null;
 
   const paraElementsRef = useRef<Map<number, HTMLElement>>(new Map());
+  const activeLineRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
     if (playingParaIdx === null) return;
-    const activeEl = paraElementsRef.current.get(playingParaIdx);
+    const activeEl = activeLineRef.current ?? paraElementsRef.current.get(playingParaIdx);
     if (!activeEl) return;
     const bounds = activeEl.getBoundingClientRect();
     if (writingDirection === "vertical") {
@@ -137,7 +141,30 @@ export function ReadingFormatSheet({
     } else if (bounds.top < 80 || bounds.bottom > window.innerHeight - 100) {
       activeEl.scrollIntoView?.({ behavior: "smooth", block: "center" });
     }
-  }, [playingParaIdx, writingDirection]);
+  }, [playingParaIdx, playingSentenceIdx, writingDirection]);
+
+  const renderSentenceLines = (body: string, isPlayingPara: boolean) => {
+    const sentences = splitJapaneseSentences(body);
+    return sentences.map((sent, sIdx) => {
+      const isActiveLine =
+        isPlayingPara && (playingSentenceIdx === null ? sIdx === 0 : playingSentenceIdx === sIdx);
+      return (
+        <span
+          key={sIdx}
+          ref={(el) => {
+            if (isActiveLine) activeLineRef.current = el;
+          }}
+          className={`rounded px-1 transition-all duration-200 ${
+            isActiveLine
+              ? "bg-[var(--tb-accent-soft)] text-[var(--tb-text-primary)] ring-2 ring-[var(--tb-primary)]/35"
+              : ""
+          }`}
+        >
+          {renderJapaneseText(sent)}
+        </span>
+      );
+    });
+  };
 
   const renderFormatHeader = () => {
     switch (format) {
@@ -364,11 +391,7 @@ export function ReadingFormatSheet({
                     }}
                     onClick={() => onPlayFromParagraph(visiblePos)}
                     title="Click paragraph to listen from here"
-                    className={`px-3 py-1 border-l border-dashed border-[var(--tb-border)]/60 cursor-pointer transition-all duration-200 ${
-                      isPlaying
-                        ? "bg-[var(--tb-accent-soft)] text-[var(--tb-text-primary)] ring-2 ring-[var(--tb-primary)]/35 rounded-lg"
-                        : "hover:bg-[var(--tb-accent-soft)]/25"
-                    }`}
+                    className="px-3 py-1 border-l border-dashed border-[var(--tb-border)]/60 cursor-pointer transition-colors hover:bg-[var(--tb-accent-soft)]/20"
                   >
                     {parsed.sectionBanner && (
                       <p className="font-japanese text-xs font-black text-[var(--primary-fg)] mb-2">
@@ -392,7 +415,7 @@ export function ReadingFormatSheet({
                             {parsed.speaker}：
                           </strong>
                         )}
-                        {renderJapaneseText(parsed.body)}
+                        {renderSentenceLines(parsed.body, isPlaying)}
                       </p>
                     )}
                   </div>
@@ -448,9 +471,7 @@ export function ReadingFormatSheet({
                   if (el) paraElementsRef.current.set(idx, el);
                   else paraElementsRef.current.delete(idx);
                 }}
-                className={`p-4 sm:p-5 transition-colors duration-200 ${
-                  isPlaying ? "bg-[var(--tb-accent-soft)]/30" : ""
-                }`}
+                className="p-4 sm:p-5 transition-colors duration-200"
               >
                 <div className="flex gap-3">
                   <div className="flex flex-col items-center shrink-0">
@@ -505,13 +526,9 @@ export function ReadingFormatSheet({
 
                     <p
                       lang="ja"
-                      className={`font-japanese ${fontScaleClass} text-[var(--tb-text-primary)] transition-all duration-200 ${
-                        isPlaying
-                          ? "rounded-lg bg-[var(--tb-accent-soft)] px-2.5 py-1.5 -mx-2.5 ring-2 ring-[var(--tb-primary)]/35"
-                          : ""
-                      }`}
+                      className={`font-japanese ${fontScaleClass} text-[var(--tb-text-primary)]`}
                     >
-                      {renderJapaneseText(parsed.body)}
+                      {renderSentenceLines(parsed.body, isPlaying)}
                     </p>
 
                     <div className="flex flex-wrap gap-1.5 text-xs font-bold text-cyan-600 dark:text-cyan-400">
@@ -631,9 +648,7 @@ export function ReadingFormatSheet({
                 if (el) paraElementsRef.current.set(idx, el);
                 else paraElementsRef.current.delete(idx);
               }}
-              className={`group py-4 first:pt-0 last:pb-0 break-inside-avoid transition-colors duration-200 ${
-                isPlaying ? "bg-[var(--tb-accent-soft)]/25 -mx-3 px-3 rounded-xl" : ""
-              }`}
+              className="group py-4 first:pt-0 last:pb-0 break-inside-avoid transition-colors duration-200"
             >
               {/* Section Banner (`読み物1: ...`) */}
               {parsed.sectionBanner && (
@@ -699,7 +714,7 @@ export function ReadingFormatSheet({
                   >
                     <p
                       lang="ja"
-                      className={`font-japanese ${fontScaleClass} text-[var(--tb-text-primary)] transition-all duration-200 ${
+                      className={`font-japanese ${fontScaleClass} text-[var(--tb-text-primary)] ${
                         format === "story" ? "indent-[1em]" : ""
                       } ${
                         format === "newspaper" && localPos === 0
@@ -709,13 +724,9 @@ export function ReadingFormatSheet({
                         format === "roundtable" && parsed.speaker
                           ? "border-l-2 border-violet-500/35 pl-3"
                           : ""
-                      } ${
-                        isPlaying
-                          ? "rounded-lg bg-[var(--tb-accent-soft)] px-2.5 py-1.5 -mx-2.5 ring-2 ring-[var(--tb-primary)]/35"
-                          : ""
                       }`}
                     >
-                      {renderJapaneseText(parsed.body)}
+                      {renderSentenceLines(parsed.body, isPlaying)}
                     </p>
 
                     {showEnForPara && para.en && (

@@ -10,6 +10,8 @@ import {
   BookmarkPlus,
   BookOpen,
   CheckCircle2,
+  ChevronDown,
+  ChevronUp,
   Clock,
   Columns3,
   HelpCircle,
@@ -129,6 +131,7 @@ function StoryReadingRoomContent() {
   const [savingSrs, setSavingSrs] = useState(false);
 
   const [quizAnswers, setQuizAnswers] = useState<Record<number, number>>({});
+  const [showQuiz, setShowQuiz] = useState(false);
   const [isCompleted, setIsCompleted] = useState(false);
 
   useEffect(() => {
@@ -920,7 +923,12 @@ function StoryReadingRoomContent() {
             aria-label="Comprehension Check"
             className="scroll-mt-24 rounded-2xl border border-[var(--line)] bg-[var(--surface)] p-6 shadow-[var(--card-shadow)] md:p-8"
           >
-            <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[var(--line)] pb-5">
+            <div
+              onClick={() => setShowQuiz((prev) => !prev)}
+              className={`flex flex-wrap items-center justify-between gap-4 cursor-pointer select-none ${
+                showQuiz ? "border-b border-[var(--line)] pb-5" : ""
+              }`}
+            >
               <div>
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-[var(--sakura-light)] px-3 py-1 text-[11px] font-bold tracking-[0.16em] text-[var(--primary)] uppercase">
                   <BookOpen className="size-3.5" /> Comprehension Check · 理解度チェック
@@ -928,27 +936,57 @@ function StoryReadingRoomContent() {
                 <h2 className="mt-2 text-xl font-bold tracking-tight text-[var(--ink)] sm:text-2xl">
                   Story Quiz ({answeredQuizCount}/{totalQuizQuestions})
                 </h2>
+                {!showQuiz && (
+                  <p className="mt-1 text-xs text-[var(--muted)]">
+                    Hidden by default so you can focus on reading. Click to open comprehension questions.
+                  </p>
+                )}
               </div>
 
-              {answeredQuizCount > 0 && (
-                <div className="flex items-center gap-3">
-                  <span className="rounded-full border border-[var(--line)] bg-[var(--paper-tint)] px-4 py-1.5 text-xs font-bold text-[var(--ink)] shadow-xs">
-                    Score: {correctQuizCount} / {totalQuizQuestions}
-                  </span>
-                  <button
-                    type="button"
-                    onClick={handleResetQuiz}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-[var(--line)] bg-[var(--surface)] px-3.5 py-1.5 text-xs font-semibold text-[var(--muted)] shadow-xs transition hover:border-[var(--primary)] hover:text-[var(--ink)]"
+              <div className="flex flex-wrap items-center gap-2.5">
+                {answeredQuizCount > 0 && (
+                  <div
+                    className="flex items-center gap-2.5"
+                    onClick={(e) => e.stopPropagation()}
                   >
-                    <RotateCcw className="size-3.5" />
-                    Retry Quiz
-                  </button>
-                </div>
-              )}
+                    <span className="rounded-full border border-[var(--line)] bg-[var(--paper-tint)] px-4 py-1.5 text-xs font-bold text-[var(--ink)] shadow-xs">
+                      Score: {correctQuizCount} / {totalQuizQuestions}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={handleResetQuiz}
+                      className="inline-flex items-center gap-1.5 rounded-full border border-[var(--line)] bg-[var(--surface)] px-3.5 py-1.5 text-xs font-semibold text-[var(--muted)] shadow-xs transition hover:border-[var(--primary)] hover:text-[var(--ink)] cursor-pointer"
+                    >
+                      <RotateCcw className="size-3.5" />
+                      Retry Quiz
+                    </button>
+                  </div>
+                )}
+
+                <button
+                  type="button"
+                  aria-expanded={showQuiz}
+                  aria-controls="story-quiz-body"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    setShowQuiz((prev) => !prev);
+                  }}
+                  className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-bold shadow-xs transition cursor-pointer ${
+                    showQuiz
+                      ? "border-[var(--line)] bg-[var(--paper-tint)] text-[var(--ink)] hover:border-[var(--primary)]"
+                      : "border-transparent bg-[var(--primary)] text-white hover:bg-[var(--primary-hover)]"
+                  }`}
+                >
+                  <span>{showQuiz ? "Hide Quiz" : "Show Quiz"}</span>
+                  {showQuiz ? <ChevronUp className="size-4" /> : <ChevronDown className="size-4" />}
+                </button>
+              </div>
             </div>
 
-            {/* Visual Quiz Progress Bar */}
-            <div className="mt-4 h-1.5 w-full overflow-hidden rounded-full bg-[var(--line)]/50">
+            {showQuiz && (
+              <div id="story-quiz-body">
+                {/* Visual Quiz Progress Bar */}
+                <div className="mt-4 h-1.5 w-full overflow-hidden rounded-full bg-[var(--line)]/50">
               <div
                 className="h-full rounded-full bg-gradient-to-r from-[var(--sakura)] to-[var(--primary)] transition-all duration-500 ease-out"
                 style={{
@@ -1173,6 +1211,8 @@ function StoryReadingRoomContent() {
                 );
               })}
             </div>
+              </div>
+            )}
           </section>
         )}
       </div>

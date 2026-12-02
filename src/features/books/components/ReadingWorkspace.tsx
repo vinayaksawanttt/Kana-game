@@ -35,7 +35,12 @@ import type {
   BookVocabItem,
 } from "@/data/books";
 import { AudioButton } from "@/components/ui/AudioButton";
-import { detectPassageGroups } from "../engine/readingParser";
+import {
+  detectPassageGroups,
+  estimateSentenceIndexFromProgress,
+  parseParagraphDecorations,
+  splitJapaneseSentences,
+} from "../engine/readingParser";
 import { ReadingComprehensionPanel } from "./ReadingComprehensionPanel";
 import {
   ReadingFormatSheet,
@@ -264,8 +269,10 @@ export function ReadingWorkspace({
 
   // Continuous audio playback state
   const [playingParaIdx, setPlayingParaIdx] = useState<number | null>(null);
+  const [playingSentenceIdx, setPlayingSentenceIdx] = useState<number | null>(null);
   const playbackCancelledRef = useRef(false);
   const activeAudioRef = useRef<HTMLAudioElement | null>(null);
+  const pauseTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   // Vocabulary check state
   const [vocabAnswers, setVocabAnswers] = useState<Record<string, string>>({});
@@ -289,6 +296,10 @@ export function ReadingWorkspace({
   useEffect(() => {
     return () => {
       playbackCancelledRef.current = true;
+      if (pauseTimerRef.current) {
+        clearTimeout(pauseTimerRef.current);
+        pauseTimerRef.current = null;
+      }
       if (activeAudioRef.current) {
         activeAudioRef.current.pause();
         activeAudioRef.current = null;
@@ -372,6 +383,11 @@ export function ReadingWorkspace({
   const stopPassagePlayback = () => {
     playbackCancelledRef.current = true;
     setPlayingParaIdx(null);
+    setPlayingSentenceIdx(null);
+    if (pauseTimerRef.current) {
+      clearTimeout(pauseTimerRef.current);
+      pauseTimerRef.current = null;
+    }
     if (activeAudioRef.current) {
       activeAudioRef.current.pause();
       activeAudioRef.current = null;
@@ -381,17 +397,84 @@ export function ReadingWorkspace({
     }
   };
 
-  const speakFallback = (text: string, onEnd: () => void, onError: () => void) => {
+  const speakSentencesFallback = (
+    sentences: string[],
+    onEnd: () => void,
+    onError: () => void
+  ) => {
     if (typeof window === "undefined" || !("speechSynthesis" in window)) {
       onError();
       return;
     }
-    const utter = new SpeechSynthesisUtterance(text);
-    utter.lang = "ja-JP";
-    utter.rate = 0.95;
-    utter.onend = onEnd;
-    utter.onerror = onError;
-    window.speechSynthesis.speak(utter);
+    if (sentences.length === 0) {
+      onEnd();
+      return;
+    }
+
+    const speakIdx = (sIdx: number) => {
+      if (playbackCancelledRef.current || sIdx >= sentences.length) {
+        if (!playbackCancelledRef.current) onEnd();
+        return;
+      }
+      setPlayingSentenceIdx(sIdx);
+      const utter = new SpeechSynthesisUtterance(sentences[sIdx]);
+      utter.lang = "ja-JP";
+      utter.rate = 0.95;
+      utter.onend = () => {
+        if (playbackCancelledRef.current) return;
+        if (sIdx + 1 < sentences.length) {
+          pauseTimerRef.current = setTimeout(() => {
+            pauseTimerRef.current = null;
+            speakIdx(sIdx + 1);
+          }, 450);
+        } else {
+          onEnd();
+        }
+      };
+      utter.onerror = onError;
+      window.speechSynthesis.speak(utter);
+    };
+
+    speakIdx(0);
+  };
+
+  const playParagraphAudio = (
+    para: BookReadingSection["paragraphs"][number],
+    format: BookReadingFormat,
+    onDone: () => void,
+    onFail: () => void
+  ) => {
+    const bodyText = parseParagraphDecorations(para.ja, format).body || para.ja;
+    const sentences = splitJapaneseSentences(bodyText);
+    setPlayingSentenceIdx(0);
+
+    if (para.audioSrc) {
+      const audio = new Audio(para.audioSrc);
+      activeAudioRef.current = audio;
+      audio.ontimeupdate = () => {
+        if (playbackCancelledRef.current || !audio.duration || Number.isNaN(audio.duration)) return;
+        const nextIdx = estimateSentenceIndexFromProgress(
+          sentences,
+          audio.currentTime / audio.duration
+        );
+        setPlayingSentenceIdx((prev) => (prev === nextIdx ? prev : nextIdx));
+      };
+      audio.onended = () => {
+        activeAudioRef.current = null;
+        onDone();
+      };
+      audio.onerror = () => {
+        activeAudioRef.current = null;
+        speakSentencesFallback(sentences, onDone, onFail);
+      };
+      void audio.play().catch(() => {
+        activeAudioRef.current = null;
+        onFail();
+      });
+      return;
+    }
+
+    speakSentencesFallback(sentences, onDone, onFail);
   };
 
   const playSingleParagraph = (idx: number) => {
@@ -401,35 +484,24 @@ export function ReadingWorkspace({
     playbackCancelledRef.current = false;
     setPlayingParaIdx(idx);
 
-    if (para.audioSrc) {
-      const audio = new Audio(para.audioSrc);
-      activeAudioRef.current = audio;
-      audio.onended = () => {
+    const effectiveFmt: BookReadingFormat =
+      formatOverride === "auto" ? para.format || activeFormat : activeFormat;
+
+    const clearPlaying = () => {
+      setPlayingParaIdx(null);
+      setPlayingSentenceIdx(null);
+    };
+
+    playParagraphAudio(
+      para,
+      effectiveFmt,
+      () => {
         if (!playbackCancelledRef.current) {
           setReadParagraphs((prev) => ({ ...prev, [idx]: true }));
         }
-        setPlayingParaIdx(null);
-        activeAudioRef.current = null;
-      };
-      audio.onerror = () => {
-        activeAudioRef.current = null;
-        speakFallback(
-          para.ja,
-          () => setPlayingParaIdx(null),
-          () => setPlayingParaIdx(null)
-        );
-      };
-      void audio.play().catch(() => {
-        activeAudioRef.current = null;
-        setPlayingParaIdx(null);
-      });
-      return;
-    }
-
-    speakFallback(
-      para.ja,
-      () => setPlayingParaIdx(null),
-      () => setPlayingParaIdx(null)
+        clearPlaying();
+      },
+      clearPlaying
     );
   };
 
@@ -438,37 +510,30 @@ export function ReadingWorkspace({
     playbackCancelledRef.current = false;
 
     const queue = visibleParagraphs.slice(startPosInVisible);
+    const clearPlaying = () => {
+      setPlayingParaIdx(null);
+      setPlayingSentenceIdx(null);
+    };
+
     const speakNext = (pos: number) => {
       if (playbackCancelledRef.current || pos >= queue.length) {
-        setPlayingParaIdx(null);
+        clearPlaying();
         return;
       }
       const item = queue[pos];
+      const effectiveFmt: BookReadingFormat =
+        formatOverride === "auto" ? item.para.format || activeFormat : activeFormat;
       setPlayingParaIdx(item.idx);
-      const advance = () => {
-        setReadParagraphs((prev) => ({ ...prev, [item.idx]: true }));
-        speakNext(pos + 1);
-      };
 
-      if (item.para.audioSrc) {
-        const audio = new Audio(item.para.audioSrc);
-        activeAudioRef.current = audio;
-        audio.onended = () => {
-          activeAudioRef.current = null;
-          advance();
-        };
-        audio.onerror = () => {
-          activeAudioRef.current = null;
-          speakFallback(item.para.ja, advance, () => setPlayingParaIdx(null));
-        };
-        void audio.play().catch(() => {
-          activeAudioRef.current = null;
-          setPlayingParaIdx(null);
-        });
-        return;
-      }
-
-      speakFallback(item.para.ja, advance, () => setPlayingParaIdx(null));
+      playParagraphAudio(
+        item.para,
+        effectiveFmt,
+        () => {
+          setReadParagraphs((prev) => ({ ...prev, [item.idx]: true }));
+          speakNext(pos + 1);
+        },
+        clearPlaying
+      );
     };
 
     speakNext(0);
@@ -862,6 +927,7 @@ export function ReadingWorkspace({
               readParagraphs={readParagraphs}
               likedPosts={likedPosts}
               playingParaIdx={playingParaIdx}
+              playingSentenceIdx={playingSentenceIdx}
               renderJapaneseText={renderJapaneseText}
               onTogglePeekEn={(idx) =>
                 setPeekedEn((prev) => ({ ...prev, [idx]: !prev[idx] }))

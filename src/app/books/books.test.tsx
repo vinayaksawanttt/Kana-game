@@ -1443,9 +1443,9 @@ describe("Textbooks UI Routes (/books & /books/[bookId]/[lesson])", () => {
 
       // Toggle English translations off and back on (directly on reading material)
       fireEvent.click(await screen.findByRole("button", { name: /Hide English/i }));
-      expect(screen.queryByText(/what foreign travelers/i)).toBeNull();
+      expect(screen.queryByText(/foreign travelers visiting Japan/i)).toBeNull();
       fireEvent.click(screen.getByRole("button", { name: /Show English/i }));
-      expect(screen.getByText(/what foreign travelers/i)).toBeTruthy();
+      expect(screen.getByText(/foreign travelers visiting Japan/i)).toBeTruthy();
 
       // Questions & warmup are hidden by default until clicking Show Questions & Answers
       expect(screen.queryByText(/読むときのポイント/i)).toBeNull();

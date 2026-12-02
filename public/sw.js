@@ -1,6 +1,6 @@
 // Auto-generated Service Worker by scripts/build-sw.ts
 // Cache Name with bundle hash
-const CACHE_NAME = "nihongo-v1-" + "5f4b5733d46a";
+const CACHE_NAME = "nihongo-v1-" + "2f742c3e44ed";
 
 const CORE_PRECACHE = [
   "/",
