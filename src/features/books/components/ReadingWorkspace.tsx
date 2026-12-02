@@ -265,6 +265,7 @@ export function ReadingWorkspace({
   // Continuous audio playback state
   const [playingParaIdx, setPlayingParaIdx] = useState<number | null>(null);
   const playbackCancelledRef = useRef(false);
+  const activeAudioRef = useRef<HTMLAudioElement | null>(null);
 
   // Vocabulary check state
   const [vocabAnswers, setVocabAnswers] = useState<Record<string, string>>({});
@@ -288,6 +289,10 @@ export function ReadingWorkspace({
   useEffect(() => {
     return () => {
       playbackCancelledRef.current = true;
+      if (activeAudioRef.current) {
+        activeAudioRef.current.pause();
+        activeAudioRef.current = null;
+      }
       if (typeof window !== "undefined" && "speechSynthesis" in window) {
         window.speechSynthesis.cancel();
       }
@@ -367,14 +372,69 @@ export function ReadingWorkspace({
   const stopPassagePlayback = () => {
     playbackCancelledRef.current = true;
     setPlayingParaIdx(null);
+    if (activeAudioRef.current) {
+      activeAudioRef.current.pause();
+      activeAudioRef.current = null;
+    }
     if (typeof window !== "undefined" && "speechSynthesis" in window) {
       window.speechSynthesis.cancel();
     }
   };
 
+  const speakFallback = (text: string, onEnd: () => void, onError: () => void) => {
+    if (typeof window === "undefined" || !("speechSynthesis" in window)) {
+      onError();
+      return;
+    }
+    const utter = new SpeechSynthesisUtterance(text);
+    utter.lang = "ja-JP";
+    utter.rate = 0.95;
+    utter.onend = onEnd;
+    utter.onerror = onError;
+    window.speechSynthesis.speak(utter);
+  };
+
+  const playSingleParagraph = (idx: number) => {
+    const para = reading.paragraphs[idx];
+    if (!para) return;
+    stopPassagePlayback();
+    playbackCancelledRef.current = false;
+    setPlayingParaIdx(idx);
+
+    if (para.audioSrc) {
+      const audio = new Audio(para.audioSrc);
+      activeAudioRef.current = audio;
+      audio.onended = () => {
+        if (!playbackCancelledRef.current) {
+          setReadParagraphs((prev) => ({ ...prev, [idx]: true }));
+        }
+        setPlayingParaIdx(null);
+        activeAudioRef.current = null;
+      };
+      audio.onerror = () => {
+        activeAudioRef.current = null;
+        speakFallback(
+          para.ja,
+          () => setPlayingParaIdx(null),
+          () => setPlayingParaIdx(null)
+        );
+      };
+      void audio.play().catch(() => {
+        activeAudioRef.current = null;
+        setPlayingParaIdx(null);
+      });
+      return;
+    }
+
+    speakFallback(
+      para.ja,
+      () => setPlayingParaIdx(null),
+      () => setPlayingParaIdx(null)
+    );
+  };
+
   const playFromParagraph = (startPosInVisible: number) => {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-    window.speechSynthesis.cancel();
+    stopPassagePlayback();
     playbackCancelledRef.current = false;
 
     const queue = visibleParagraphs.slice(startPosInVisible);
@@ -385,17 +445,30 @@ export function ReadingWorkspace({
       }
       const item = queue[pos];
       setPlayingParaIdx(item.idx);
-      const utter = new SpeechSynthesisUtterance(item.para.ja);
-      utter.lang = "ja-JP";
-      utter.rate = 0.95;
-      utter.onend = () => {
+      const advance = () => {
         setReadParagraphs((prev) => ({ ...prev, [item.idx]: true }));
         speakNext(pos + 1);
       };
-      utter.onerror = () => {
-        setPlayingParaIdx(null);
-      };
-      window.speechSynthesis.speak(utter);
+
+      if (item.para.audioSrc) {
+        const audio = new Audio(item.para.audioSrc);
+        activeAudioRef.current = audio;
+        audio.onended = () => {
+          activeAudioRef.current = null;
+          advance();
+        };
+        audio.onerror = () => {
+          activeAudioRef.current = null;
+          speakFallback(item.para.ja, advance, () => setPlayingParaIdx(null));
+        };
+        void audio.play().catch(() => {
+          activeAudioRef.current = null;
+          setPlayingParaIdx(null);
+        });
+        return;
+      }
+
+      speakFallback(item.para.ja, advance, () => setPlayingParaIdx(null));
     };
 
     speakNext(0);
@@ -800,6 +873,7 @@ export function ReadingWorkspace({
                 setLikedPosts((prev) => ({ ...prev, [idx]: !prev[idx] }))
               }
               onPlayFromParagraph={playFromParagraph}
+              onPlayParagraph={playSingleParagraph}
             />
           ))}
         </div>

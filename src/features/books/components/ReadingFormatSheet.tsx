@@ -1,6 +1,6 @@
 "use client";
 
-import type { ReactNode } from "react";
+import { useEffect, useRef, type ReactNode } from "react";
 import {
   BarChart3,
   Bell,
@@ -54,6 +54,7 @@ export interface ReadingFormatSheetProps {
   onToggleRead: (idx: number) => void;
   onToggleLike: (idx: number) => void;
   onPlayFromParagraph: (visiblePos: number) => void;
+  onPlayParagraph?: (idx: number) => void;
 }
 
 const SPEAKER_BADGE_COLORS = [
@@ -117,9 +118,26 @@ export function ReadingFormatSheet({
   onToggleRead,
   onToggleLike,
   onPlayFromParagraph,
+  onPlayParagraph,
 }: ReadingFormatSheetProps) {
   const emailParts =
     format === "email" ? extractEmailParts(items.map((item) => item.para)) : null;
+
+  const paraElementsRef = useRef<Map<number, HTMLElement>>(new Map());
+
+  useEffect(() => {
+    if (playingParaIdx === null) return;
+    const activeEl = paraElementsRef.current.get(playingParaIdx);
+    if (!activeEl) return;
+    const bounds = activeEl.getBoundingClientRect();
+    if (writingDirection === "vertical") {
+      if (bounds.left < 40 || bounds.right > window.innerWidth - 40) {
+        activeEl.scrollIntoView?.({ behavior: "smooth", inline: "center", block: "nearest" });
+      }
+    } else if (bounds.top < 80 || bounds.bottom > window.innerHeight - 100) {
+      activeEl.scrollIntoView?.({ behavior: "smooth", block: "center" });
+    }
+  }, [playingParaIdx, writingDirection]);
 
   const renderFormatHeader = () => {
     switch (format) {
@@ -340,10 +358,16 @@ export function ReadingFormatSheet({
                 return (
                   <div
                     key={idx}
+                    ref={(el) => {
+                      if (el) paraElementsRef.current.set(idx, el);
+                      else paraElementsRef.current.delete(idx);
+                    }}
                     onClick={() => onPlayFromParagraph(visiblePos)}
                     title="Click paragraph to listen from here"
-                    className={`px-3 py-1 border-l border-dashed border-[var(--tb-border)]/60 cursor-pointer transition-colors ${
-                      isPlaying ? "bg-[var(--tb-accent-soft)]/50 rounded-lg" : "hover:bg-[var(--tb-accent-soft)]/20"
+                    className={`px-3 py-1 border-l border-dashed border-[var(--tb-border)]/60 cursor-pointer transition-all duration-200 ${
+                      isPlaying
+                        ? "bg-[var(--tb-accent-soft)] text-[var(--tb-text-primary)] ring-2 ring-[var(--tb-primary)]/35 rounded-lg"
+                        : "hover:bg-[var(--tb-accent-soft)]/25"
                     }`}
                   >
                     {parsed.sectionBanner && (
@@ -420,8 +444,12 @@ export function ReadingFormatSheet({
             return (
               <div
                 key={idx}
-                className={`p-4 sm:p-5 transition-colors ${
-                  isPlaying ? "bg-cyan-500/[0.07]" : ""
+                ref={(el) => {
+                  if (el) paraElementsRef.current.set(idx, el);
+                  else paraElementsRef.current.delete(idx);
+                }}
+                className={`p-4 sm:p-5 transition-colors duration-200 ${
+                  isPlaying ? "bg-[var(--tb-accent-soft)]/30" : ""
                 }`}
               >
                 <div className="flex gap-3">
@@ -463,6 +491,7 @@ export function ReadingFormatSheet({
                           text={para.ja}
                           mode="sentence"
                           size="sm"
+                          onPlay={para.audioSrc && onPlayParagraph ? () => onPlayParagraph(idx) : undefined}
                           label={`Listen to paragraph ${idx + 1}`}
                         />
                       </div>
@@ -476,7 +505,11 @@ export function ReadingFormatSheet({
 
                     <p
                       lang="ja"
-                      className={`font-japanese ${fontScaleClass} text-[var(--tb-text-primary)]`}
+                      className={`font-japanese ${fontScaleClass} text-[var(--tb-text-primary)] transition-all duration-200 ${
+                        isPlaying
+                          ? "rounded-lg bg-[var(--tb-accent-soft)] px-2.5 py-1.5 -mx-2.5 ring-2 ring-[var(--tb-primary)]/35"
+                          : ""
+                      }`}
                     >
                       {renderJapaneseText(parsed.body)}
                     </p>
@@ -594,7 +627,11 @@ export function ReadingFormatSheet({
           return (
             <div
               key={idx}
-              className={`group py-4 first:pt-0 last:pb-0 break-inside-avoid transition-colors ${
+              ref={(el) => {
+                if (el) paraElementsRef.current.set(idx, el);
+                else paraElementsRef.current.delete(idx);
+              }}
+              className={`group py-4 first:pt-0 last:pb-0 break-inside-avoid transition-colors duration-200 ${
                 isPlaying ? "bg-[var(--tb-accent-soft)]/25 -mx-3 px-3 rounded-xl" : ""
               }`}
             >
@@ -662,7 +699,7 @@ export function ReadingFormatSheet({
                   >
                     <p
                       lang="ja"
-                      className={`font-japanese ${fontScaleClass} text-[var(--tb-text-primary)] ${
+                      className={`font-japanese ${fontScaleClass} text-[var(--tb-text-primary)] transition-all duration-200 ${
                         format === "story" ? "indent-[1em]" : ""
                       } ${
                         format === "newspaper" && localPos === 0
@@ -671,6 +708,10 @@ export function ReadingFormatSheet({
                       } ${
                         format === "roundtable" && parsed.speaker
                           ? "border-l-2 border-violet-500/35 pl-3"
+                          : ""
+                      } ${
+                        isPlaying
+                          ? "rounded-lg bg-[var(--tb-accent-soft)] px-2.5 py-1.5 -mx-2.5 ring-2 ring-[var(--tb-primary)]/35"
                           : ""
                       }`}
                     >
@@ -696,6 +737,7 @@ export function ReadingFormatSheet({
                       text={para.ja}
                       mode="sentence"
                       size="sm"
+                      onPlay={onPlayParagraph ? () => onPlayParagraph(idx) : undefined}
                       label={`Listen to paragraph ${idx + 1}`}
                     />
                     <button

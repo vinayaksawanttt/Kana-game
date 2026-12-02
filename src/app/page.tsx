@@ -255,7 +255,7 @@ export default function GamesHub() {
           <div className="relative z-10 grid gap-8 lg:grid-cols-[1.35fr_1fr] lg:items-center">
             <div>
               <div className="mb-3 flex flex-wrap items-center gap-2.5">
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-[var(--primary)]/30 bg-[var(--sakura-light)] px-3 py-1 text-[11px] font-extrabold uppercase tracking-[0.16em] text-[var(--primary-fg)]">
+                <span className="manga-badge inline-flex items-center gap-1.5 rounded-full border border-[var(--primary)]/30 bg-[var(--sakura-light)] px-3 py-1 text-[11px] font-extrabold uppercase tracking-[0.16em] text-[var(--primary-fg)]">
                   <Sparkles className="size-3.5" />
                   Japanese, one small step at a time
                 </span>
@@ -287,7 +287,7 @@ export default function GamesHub() {
                         <span className="text-[11px] font-extrabold uppercase tracking-[0.14em] text-[var(--primary-fg)]">
                           FSRS Review Hub
                         </span>
-                        <span className="rounded-full bg-[var(--sakura-light)] px-2 py-0.5 text-[10px] font-bold text-[var(--primary-fg)]">
+                        <span className="manga-badge rounded-full bg-[var(--sakura-light)] px-2 py-0.5 text-[10px] font-bold text-[var(--primary-fg)]">
                           Adaptive Spaced Repetition
                         </span>
                       </div>
@@ -421,7 +421,7 @@ export default function GamesHub() {
                   {[`${dialogueEpisodeCount} Episodes`, "N5–N1", "Voiced VN"].map((chip) => (
                     <span
                       key={chip}
-                      className="rounded-full border border-[var(--sakura)]/70 bg-[var(--sakura-light)] px-2.5 py-0.5 text-[11px] font-bold text-[var(--primary-fg)]"
+                      className="manga-badge rounded-full border border-[var(--sakura)]/70 bg-[var(--sakura-light)] px-2.5 py-0.5 text-[11px] font-bold text-[var(--primary-fg)]"
                     >
                       {chip}
                     </span>
@@ -471,7 +471,7 @@ export default function GamesHub() {
                   {["8 Exam Modes", "N5–N1", "Mondai Drills"].map((chip) => (
                     <span
                       key={chip}
-                      className="rounded-full border border-[var(--sakura)]/70 bg-[var(--sakura-light)] px-2.5 py-0.5 text-[11px] font-bold text-[var(--primary-fg)]"
+                      className="manga-badge rounded-full border border-[var(--sakura)]/70 bg-[var(--sakura-light)] px-2.5 py-0.5 text-[11px] font-bold text-[var(--primary-fg)]"
                     >
                       {chip}
                     </span>
@@ -521,7 +521,7 @@ export default function GamesHub() {
                   {["62 Stories", "N5–N3", "Voiced Audio"].map((chip) => (
                     <span
                       key={chip}
-                      className="rounded-full border border-[var(--sakura)]/70 bg-[var(--sakura-light)] px-2.5 py-0.5 text-[11px] font-bold text-[var(--primary-fg)]"
+                      className="manga-badge rounded-full border border-[var(--sakura)]/70 bg-[var(--sakura-light)] px-2.5 py-0.5 text-[11px] font-bold text-[var(--primary-fg)]"
                     >
                       {chip}
                     </span>

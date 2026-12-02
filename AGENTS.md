@@ -19,4 +19,12 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
   - `docs/`: Architecture, deployment, asset licenses, and refactor tracking.
 - **Layering Rules**: `data -> engine (pure TS) -> hooks -> components -> app`. Modules under `src/**/engine/**`, `src/lib/game-core/**`, and `src/data/**` must never import `react`, `next/*`, `@/components/*`, or `@/hooks/*` (enforced by ESLint).
 - **Refactor Rule**: Behavior must not change during refactors — never rename/remove URL routes, localStorage/sessionStorage/IndexedDB keys, saved data shapes, or game logic.
-- **Verification Before Finishing**: Run `npm run typecheck`, `npm run lint`, `npm test`, and `npm run build`.
+- **Verification Before Finishing (By Change Category)**: Run only the checks proportional to what changed:
+  1. **CSS-only & Static Assets** (`src/app/globals.css`, `public/images/**`, `public/audio/**`, `src/app/icon.svg`):
+     - Skip `typecheck` and `vitest`. Verify visually; run `npm run build` only if manifest/metadata/route bundling is affected.
+  2. **Content / JSON / MDX Data** (`public/data/**`, `src/data/*.mdx`, `docs/**`):
+     - For `docs/**`, no checks needed. For dataset edits, run only the relevant test file(s) (e.g., `npx vitest run src/app/books/books.test.tsx`).
+  3. **Single Component / Page / New Route** (`src/features/<domain>/components/**`, `src/app/<route>/**`):
+     - Run `npm run typecheck`, `npx eslint <modified-files>`, and targeted `npx vitest run <relevant-test-files>`. Run `npm run build` only when adding/modifying App Router routes or `layout.tsx`.
+  4. **Core Engine, Shared Types/Hooks, Refactors, or Pre-Push** (`src/**/engine/**`, `src/lib/**`, `src/data/*.ts`, cross-cutting changes, or before `git push`):
+     - Run full suite: `npm run typecheck`, `npx eslint <modified-files>`, `npx vitest run --maxWorkers=2 --testTimeout=30000`, and `npm run build`.

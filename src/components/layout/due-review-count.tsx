@@ -24,7 +24,7 @@ export function DueReviewCount() {
 
   return (
     <span
-      className="min-w-28 rounded-xl bg-[var(--sakura-light)] px-4 py-3 text-center"
+      className="manga-badge min-w-28 rounded-xl bg-[var(--sakura-light)] px-4 py-3 text-center"
       aria-live="polite"
       aria-label={
         loadError

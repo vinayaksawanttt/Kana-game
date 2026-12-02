@@ -1,15 +1,15 @@
 {
   "schemaVersion": "1.2.0",
-  "generatedAt": "2026-12-01T19:28:53.413Z",
-  "bundleHash": "40b40c106145",
+  "generatedAt": "2026-12-02T06:50:37.126Z",
+  "bundleHash": "5f4b5733d46a",
   "assets": {
     "books/genki-1.json": {
-      "hash": "26f746f165d8",
-      "bytes": 830994
+      "hash": "84e9e78bb8fc",
+      "bytes": 834426
     },
     "books/genki-2.json": {
-      "hash": "06f4b2127fed",
-      "bytes": 849013
+      "hash": "02f0440acc4c",
+      "bytes": 852821
     },
     "books/index.json": {
       "hash": "de5438330a19",

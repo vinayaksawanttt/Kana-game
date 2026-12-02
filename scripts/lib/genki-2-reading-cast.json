@@ -1,0 +1,102 @@
+{
+  "genki-2:l13": {
+    "bookId": "genki-2",
+    "lessonNumber": 13,
+    "title": "日本のおもしろい経験 & 留学生座談会",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": ["voicevox"],
+    "selectedVoices": { "voicevox": "21: 剣崎雌雄" }
+  },
+  "genki-2:l14": {
+    "bookId": "genki-2",
+    "lessonNumber": 14,
+    "title": "悩みの相談",
+    "format": "letter",
+    "persona": "letter_personal",
+    "allowedEngines": ["voicevox"],
+    "selectedVoices": { "voicevox": "2: 四国めたん" }
+  },
+  "genki-2:l15": {
+    "bookId": "genki-2",
+    "lessonNumber": 15,
+    "title": "私が好きな所",
+    "format": "guide",
+    "persona": "guide_ad",
+    "allowedEngines": ["aivis"],
+    "selectedVoices": { "aivis": "もち子(cv 明日葉よもぎ) (888753763)" }
+  },
+  "genki-2:l16": {
+    "bookId": "genki-2",
+    "lessonNumber": 16,
+    "title": "まんが「ドラえもん」",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": ["edge"],
+    "selectedVoices": { "edge": "ja-JP-KeitaNeural" }
+  },
+  "genki-2:l17": {
+    "bookId": "genki-2",
+    "lessonNumber": 17,
+    "title": "オノ・ヨーコ",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": ["aivis"],
+    "selectedVoices": { "aivis": "M2 (1368642336)" }
+  },
+  "genki-2:l18": {
+    "bookId": "genki-2",
+    "lessonNumber": 18,
+    "title": "大学生のアルバイト & 橋本くんの大学生活",
+    "format": "survey",
+    "persona": "newspaper_survey",
+    "allowedEngines": ["gemini"],
+    "selectedVoices": { "gemini": "Charon" }
+  },
+  "genki-2:l19": {
+    "bookId": "genki-2",
+    "lessonNumber": 19,
+    "title": "お礼の手紙 & マリアさんのメール",
+    "format": "letter",
+    "persona": "letter_female",
+    "allowedEngines": ["aivis"],
+    "selectedVoices": { "aivis": "ほのか (808373280)" }
+  },
+  "genki-2:l20": {
+    "bookId": "genki-2",
+    "lessonNumber": 20,
+    "title": "猫の皿",
+    "format": "story",
+    "persona": "folktale",
+    "allowedEngines": ["aivis"],
+    "selectedVoices": { "aivis": "ろてじん（長老ボイス） (391794336)" }
+  },
+  "genki-2:l21": {
+    "bookId": "genki-2",
+    "lessonNumber": 21,
+    "title": "厄年",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": ["voicevox"],
+    "selectedVoices": { "voicevox": "21: 剣崎雌雄" }
+  },
+  "genki-2:l22": {
+    "bookId": "genki-2",
+    "lessonNumber": 22,
+    "title": "桜さんの日記 & 涼からの手紙",
+    "format": "story",
+    "persona": "letter_female",
+    "allowedEngines": ["voicevox"],
+    "selectedVoices": { "voicevox": "16: 九州そら" },
+    "note": "speed up the pitch of this voice by little as the speaker base speech speed is slow"
+  },
+  "genki-2:l23": {
+    "bookId": "genki-2",
+    "lessonNumber": 23,
+    "title": "顔文字と絵文字",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": ["aivis"],
+    "selectedVoices": { "aivis": "澤原 玄二郎 (2029042368)" }
+  }
+}

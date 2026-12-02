@@ -53,9 +53,9 @@ export const BUTTON_VARIANTS: Record<ButtonVariant, string> = {
 };
 
 export const BUTTON_SIZES: Record<ButtonSize, string> = {
-  sm: "h-8 px-3 text-xs gap-1.5 rounded-xl",
-  md: "h-9 px-4 text-xs sm:text-sm gap-2 rounded-xl",
-  lg: "h-11 px-5 text-sm gap-2 rounded-2xl",
+  sm: "min-h-8 px-3 py-1.5 text-xs gap-1.5 rounded-xl",
+  md: "min-h-9 px-4 py-2 text-xs sm:text-sm gap-2 rounded-xl",
+  lg: "min-h-11 px-5 py-2.5 text-sm gap-2 rounded-2xl",
 };
 
 export type StatusVariant =

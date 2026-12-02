@@ -247,45 +247,50 @@
 }
 
 :root[data-theme="dark"][data-palette="manga"] {
-  --bg: #000000;
-  --surface: #0a0a0a;
-  --ink: #ffffff;
-  --muted: #a3a3a3;
-  --primary: #ffffff;
-  --primary-hover: #e5e5e5;
-  --primary-fg: #ffffff;
-  --sakura: #ffffff;
-  --sakura-light: #1a1a1a;
-  --line: #ffffff;
+  --bg: #171619;
+  --surface: #222024;
+  --ink: #f3ece5;
+  --muted: #b9afb1;
+  --primary: #ff4568;
+  --primary-hover: #f52e59;
+  --primary-fg: #ff4568;
+  --sakura: #82777d;
+  --sakura-light: #38212b;
+  --line: #554b50;
   --correct: #4ade80;
   --correct-soft: rgba(74, 222, 128, 0.16);
   --success: #4ade80;
   --success-soft: rgba(74, 222, 128, 0.16);
   --wrong: #fb923c;
   --wrong-soft: rgba(251, 146, 60, 0.18);
-  --paper: #0a0a0a;
-  --paper-tint: #141414;
-  --card-shadow: 4px 4px 0px #ffffff;
-  --card-border: #ffffff;
+  --paper: #222024;
+  --paper-tint: #2d292d;
+  --surface-hover: #373036;
+  --manga-highlight: #f2d76b;
+  --manga-highlight-text: #29251b;
+  --manga-shadow: #080708;
+  --manga-muted-text: #82777d;
+  --card-shadow: 4px 4px 0px #080708;
+  --card-border: #554b50;
 
-  /* Textbook Companion Design Tokens (Manga Dark — AMOLED Black & White) */
-  --tb-bg: #000000;
-  --tb-surface: #0A0A0A;
-  --tb-surface-elevated: #141414;
-  --tb-surface-subtle: #050505;
-  --surface-overlay: rgba(255, 255, 255, 0.06);
-  --tb-primary: #FFFFFF;
-  --tb-primary-hover: #E5E5E5;
-  --tb-accent: #FFFFFF;
-  --tb-accent-soft: #1A1A1A;
-  --tb-text-primary: #FFFFFF;
-  --tb-text-secondary: #A3A3A3;
-  --tb-border: #FFFFFF;
-  --tb-border-strong: #FFFFFF;
-  --tb-shadow-xs: 2px 2px 0px #FFFFFF;
-  --tb-shadow-sm: 4px 4px 0px #FFFFFF;
-  --tb-shadow-md: 6px 6px 0px #FFFFFF;
-  --tb-focus-ring: 0 0 0 3px rgba(255, 255, 255, 0.35);
+  /* Textbook Companion Design Tokens (Midnight Manga) */
+  --tb-bg: #171619;
+  --tb-surface: #222024;
+  --tb-surface-elevated: #2D292D;
+  --tb-surface-subtle: #1D1B1F;
+  --surface-overlay: rgba(243, 236, 229, 0.06);
+  --tb-primary: #FF4568;
+  --tb-primary-hover: #F52E59;
+  --tb-accent: #82777D;
+  --tb-accent-soft: #38212B;
+  --tb-text-primary: #F3ECE5;
+  --tb-text-secondary: #B9AFB1;
+  --tb-border: #554B50;
+  --tb-border-strong: #82777D;
+  --tb-shadow-xs: 2px 2px 0px #080708;
+  --tb-shadow-sm: 4px 4px 0px #080708;
+  --tb-shadow-md: 6px 6px 0px #080708;
+  --tb-focus-ring: 0 0 0 3px rgba(255, 69, 104, 0.35);
 }
 
 * { box-sizing: border-box; }
@@ -637,18 +642,23 @@ html[data-theme="dark"] .kana-card {
   animation: tb-avatar-talk 0.9s ease-in-out infinite;
 }
 
-/* Manga Theme: Halftone Screentones, Comic Panels (Koma), and Hard Ink Shadows */
+/* Manga Theme: Washi Paper Grain, Halftone Screentones, Comic Panels (Koma), and Hard Ink Shadows */
 html[data-palette="manga"] body::before {
-  background-color: #f4f1ea;
+  background-color: #f3efe4;
   background-image:
-    radial-gradient(rgba(17, 17, 17, 0.085) 1px, transparent 1px),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.35), rgba(234, 229, 217, 0.45));
-  background-size: 8px 8px, 100% 100%;
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='washi'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='4' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0.35 0 0 0 0.42  0 0.30 0 0 0.36  0 0 0.22 0 0.26  0 0 0 0.09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23washi)'/%3E%3C/svg%3E"),
+    radial-gradient(rgba(17, 17, 17, 0.055) 1px, transparent 1px),
+    radial-gradient(ellipse at 50% 25%, rgba(255, 251, 242, 0.42), rgba(224, 214, 195, 0.58));
+  background-size: 220px 220px, 8px 8px, 100% 100%;
+}
+
+html[data-palette="manga"]:not([data-theme="dark"]) :is(.rounded-2xl, .rounded-3xl, .rounded-xl).border:not([class*="bg-gradient"]) {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.78' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0.3 0 0 0 0.45  0 0.26 0 0 0.38  0 0 0.2 0 0.28  0 0 0 0.045 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
 html[data-theme="dark"][data-palette="manga"] body::before {
-  background-color: #000000;
-  background-image: radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-color: #171619;
+  background-image: radial-gradient(rgba(243, 236, 229, 0.035) 1px, transparent 1px);
   background-size: 8px 8px;
 }
 
@@ -659,6 +669,11 @@ html[data-palette="manga"] :is(.rounded-2xl, .rounded-3xl, .rounded-xl).border {
 }
 
 html[data-palette="manga"] :is(a, button):is(.rounded-2xl, .rounded-3xl, .rounded-xl).border:hover {
+  box-shadow: var(--tb-shadow-md);
+}
+
+html[data-theme="dark"][data-palette="manga"] :is(a, button):is(.rounded-2xl, .rounded-3xl, .rounded-xl).border:hover {
+  border-color: var(--tb-border-strong);
   box-shadow: var(--tb-shadow-md);
 }
 
@@ -673,10 +688,10 @@ html[data-palette="manga"] .kana-card {
 }
 
 html[data-theme="dark"][data-palette="manga"] .kana-card {
-  border-color: #ffffff;
-  background-image: radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  border-color: var(--line);
+  background-image: radial-gradient(rgba(243, 236, 229, 0.035) 1px, transparent 1px);
   background-size: 7px 7px;
-  box-shadow: 6px 6px 0px #ffffff;
+  box-shadow: 6px 6px 0px var(--manga-shadow);
 }
 
 html[data-palette="manga"] .kana-card-stack .paper-layer {
@@ -686,8 +701,8 @@ html[data-palette="manga"] .kana-card-stack .paper-layer {
 }
 
 html[data-theme="dark"][data-palette="manga"] .kana-card-stack .paper-layer {
-  border-color: #ffffff;
-  box-shadow: 3px 3px 0px #ffffff;
+  border-color: var(--line);
+  box-shadow: 3px 3px 0px var(--manga-shadow);
 }
 
 html[data-palette="manga"] .answer-field {
@@ -697,8 +712,12 @@ html[data-palette="manga"] .answer-field {
 }
 
 html[data-theme="dark"][data-palette="manga"] .answer-field {
-  border-color: #ffffff;
-  box-shadow: 4px 4px 0px #ffffff;
+  border-color: var(--line);
+  box-shadow: 4px 4px 0px var(--manga-shadow);
+}
+
+html[data-theme="dark"][data-palette="manga"] .answer-field:focus-within {
+  border-color: var(--primary);
 }
 
 html[data-palette="manga"] .answer-submit {
@@ -707,7 +726,7 @@ html[data-palette="manga"] .answer-submit {
 }
 
 html[data-theme="dark"][data-palette="manga"] .answer-submit {
-  border-color: var(--line);
+  border-color: var(--manga-shadow);
 }
 
 /* Manga big function / CTA buttons -> sharp comic box (keep filter pills & header controls curved) */
@@ -750,10 +769,32 @@ html[data-palette="manga"] :is(button, a):is(
   transform: translate(-1px, -1px);
 }
 
-/* Manga Dark AMOLED: ensure primary white buttons/pills render crisp black text */
+/* Midnight Manga Dark: vermilion primary buttons, warm-charcoal secondary buttons, yellow highlight badges, deep #080708 shadows */
+html[data-theme="dark"][data-palette="manga"] .manga-badge,
+html[data-theme="dark"][data-palette="manga"] .manga-badge * {
+  background-color: var(--manga-highlight);
+  color: var(--manga-highlight-text);
+  border-color: transparent;
+}
+
+html[data-theme="dark"][data-palette="manga"] .secondary-button {
+  background-color: var(--paper-tint);
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+html[data-theme="dark"][data-palette="manga"] .secondary-button:hover:not(:disabled) {
+  background-color: var(--surface-hover);
+  border-color: var(--tb-border-strong);
+}
+
 html[data-theme="dark"][data-palette="manga"] :is(.primary-button, [class*="bg-[var(--primary)]"], [class*="bg-[var(--tb-primary)]"]),
 html[data-theme="dark"][data-palette="manga"] :is(.primary-button, [class*="bg-[var(--primary)]"], [class*="bg-[var(--tb-primary)]"]) * {
-  color: #000000 !important;
+  color: #ffffff;
+}
+
+html[data-theme="dark"][data-palette="manga"] :is(.primary-button, [class*="bg-[var(--primary)]"], [class*="bg-[var(--tb-primary)]"]):hover:not(:disabled) {
+  background-color: var(--primary-hover);
 }
 
 html[data-theme="dark"][data-palette="manga"] :is(button, a):is(
@@ -771,8 +812,16 @@ html[data-theme="dark"][data-palette="manga"] :is(button, a):is(
   [class*="py-3.5"],
   [class*="py-4"]
 ):not(nav *):not(.theme-icon-button):not([role="tab"]):not([role="tablist"] *):not([class*="size-9"]):not([class*="size-10"]):not([class*="size-11"]) {
-  border-color: #ffffff !important;
-  box-shadow: 3px 3px 0px #ffffff !important;
+  border-color: var(--line) !important;
+  box-shadow: 3px 3px 0px var(--manga-shadow) !important;
+}
+
+html[data-theme="dark"][data-palette="manga"] :is(button, a):is(
+  .primary-button,
+  [class*="bg-[var(--primary)]"]:not(.rounded-full),
+  [class*="bg-[var(--tb-primary)]"]:not(.rounded-full)
+):not(nav *):not(.theme-icon-button):not([role="tab"]):not([role="tablist"] *):not([class*="size-9"]):not([class*="size-10"]):not([class*="size-11"]) {
+  border-color: var(--manga-shadow) !important;
 }
 
 html[data-theme="dark"][data-palette="manga"] :is(button, a):is(
@@ -790,6 +839,15 @@ html[data-theme="dark"][data-palette="manga"] :is(button, a):is(
   [class*="py-3.5"],
   [class*="py-4"]
 ):not(nav *):not(.theme-icon-button):not([role="tab"]):not([role="tablist"] *):not([class*="size-9"]):not([class*="size-10"]):not([class*="size-11"]):hover:not(:disabled) {
-  border-color: #ffffff !important;
-  box-shadow: 5px 5px 0px #ffffff !important;
+  border-color: var(--tb-border-strong) !important;
+  box-shadow: 5px 5px 0px var(--manga-shadow) !important;
+}
+
+html[data-theme="dark"][data-palette="manga"] :is(button, a, input, select, textarea):focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+html[data-theme="dark"][data-palette="manga"] :is([aria-selected="true"], [aria-pressed="true"]):not([class*="bg-[var(--primary)]"]):not([class*="bg-[var(--tb-primary)]"]) {
+  border-color: var(--primary);
 }

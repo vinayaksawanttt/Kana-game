@@ -1,0 +1,232 @@
+{
+  "genki-1:l1": {
+    "bookId": "genki-1",
+    "lessonNumber": 1,
+    "title": "Reading Practice: Self-Introductions",
+    "contentType": "self_introduction",
+    "mood": "clear, polite, straightforward",
+    "speakingDirection": "Read clearly and distinctly like a student introducing themselves in a classroom setting at a steady, moderate pace.",
+    "speedScale": 0.96,
+    "pitchScale": 0
+  },
+  "genki-1:l2": {
+    "bookId": "genki-1",
+    "lessonNumber": 2,
+    "title": "Reading Practice: Mary's Belongings",
+    "contentType": "article",
+    "mood": "clear, descriptive, straightforward",
+    "speakingDirection": "Read clearly and steadily like a student introducing personal belongings in a textbook, keeping a natural, educational pace.",
+    "speedScale": 0.96,
+    "pitchScale": 0
+  },
+  "genki-1:l3": {
+    "bookId": "genki-1",
+    "lessonNumber": 3,
+    "title": "まいにちのせいかつ",
+    "contentType": "cultural_essay",
+    "mood": "calm, informative, steady",
+    "speakingDirection": "Read clearly and steadily at a moderate pace, like a student describing a typical daily routine in a Japanese textbook.",
+    "speedScale": 0.98,
+    "pitchScale": 0
+  },
+  "genki-1:l4": {
+    "bookId": "genki-1",
+    "lessonNumber": 4,
+    "title": "メアリーさんのしゅうまつ",
+    "contentType": "diary_and_email",
+    "mood": "friendly, nostalgic, casual",
+    "speakingDirection": "Read in a natural, cheerful diary-like tone as if a student is sharing her weekend activities with a friend.",
+    "speedScale": 0.96,
+    "pitchScale": 0.01
+  },
+  "genki-1:l5": {
+    "bookId": "genki-1",
+    "lessonNumber": 5,
+    "title": "たのしいりょこう",
+    "contentType": "social_post",
+    "mood": "friendly, upbeat, casual",
+    "speakingDirection": "Read in a cheerful and casual tone like a young traveler sharing fun updates with friends.",
+    "speedScale": 1.02,
+    "pitchScale": 0.01
+  },
+  "genki-1:l6": {
+    "bookId": "genki-1",
+    "lessonNumber": 6,
+    "title": "でんごんばん & 私のすきなレストラン",
+    "contentType": "community_notice",
+    "mood": "informative, friendly, clear",
+    "speakingDirection": "Read clearly and naturally like a bulletin board announcements and a personal recommendation, maintaining an engaging and accessible pace.",
+    "speedScale": 0.98,
+    "pitchScale": 0
+  },
+  "genki-1:l7": {
+    "bookId": "genki-1",
+    "lessonNumber": 7,
+    "title": "メアリーさんのてがみ",
+    "contentType": "personal_letter",
+    "mood": "warm, affectionate, polite",
+    "speakingDirection": "Read in a warm, friendly, and polite tone, like a college student writing a thoughtful letter to a former teacher.",
+    "speedScale": 0.94,
+    "pitchScale": 0.01
+  },
+  "genki-1:l8": {
+    "bookId": "genki-1",
+    "lessonNumber": 8,
+    "title": "日本の会社員",
+    "contentType": "survey_report",
+    "mood": "curious, informative, steady",
+    "speakingDirection": "Read clearly and objectively, like a student presenting survey findings in a textbook.",
+    "speedScale": 0.96,
+    "pitchScale": 0
+  },
+  "genki-1:l9": {
+    "bookId": "genki-1",
+    "lessonNumber": 9,
+    "title": "ソラさんの日記 & お礼のメール",
+    "contentType": "diary_and_email",
+    "mood": "warm, reflective, appreciative",
+    "speakingDirection": "Read with a warm, sincere tone like a friendly student reflecting on a pleasant weekend experience.",
+    "speedScale": 0.96,
+    "pitchScale": 0
+  },
+  "genki-1:l10": {
+    "bookId": "genki-1",
+    "lessonNumber": 10,
+    "title": "かさじぞう",
+    "contentType": "folktale",
+    "mood": "warm, nostalgic, gentle",
+    "speakingDirection": "Read like a warm traditional storyteller telling a classic folktale at a gentle, expressive pace.",
+    "speedScale": 0.92,
+    "pitchScale": 0
+  },
+  "genki-1:l11": {
+    "bookId": "genki-1",
+    "lessonNumber": 11,
+    "title": "友だち・メンバー募集",
+    "contentType": "ad",
+    "mood": "friendly, upbeat, casual",
+    "speakingDirection": "Read with an enthusiastic, approachable tone like a community bulletin board advertisement, keeping the pacing lively and engaging.",
+    "speedScale": 1,
+    "pitchScale": 0.01
+  },
+  "genki-1:l12": {
+    "bookId": "genki-1",
+    "lessonNumber": 12,
+    "title": "七夕",
+    "contentType": "folktale",
+    "mood": "warm, nostalgic, gentle",
+    "speakingDirection": "Read like a warm traditional storyteller telling a classic folktale at a gentle, expressive pace.",
+    "speedScale": 0.92,
+    "pitchScale": 0
+  },
+  "genki-2:l13": {
+    "bookId": "genki-2",
+    "lessonNumber": 13,
+    "title": "日本のおもしろい経験 & 留学生座談会",
+    "contentType": "cultural_essay",
+    "mood": "lively, curious, humorous, engaging",
+    "speakingDirection": "Read with a lively, expressive tone, capturing the humor and surprise of Amy's cultural experience with natural narrative pacing.",
+    "speedScale": 0.96,
+    "pitchScale": 0.01
+  },
+  "genki-2:l14": {
+    "bookId": "genki-2",
+    "lessonNumber": 14,
+    "title": "悩みの相談",
+    "contentType": "advice_column",
+    "mood": "earnest, troubled, seeking guidance",
+    "speakingDirection": "Read with an earnest and sincere tone, conveying genuine personal worries and dilemmas as if pouring one's heart out to an advisor.",
+    "speedScale": 0.94,
+    "pitchScale": 0.01
+  },
+  "genki-2:l15": {
+    "bookId": "genki-2",
+    "lessonNumber": 15,
+    "title": "私が好きな所",
+    "contentType": "travel_guide",
+    "mood": "informative, engaging, steady, appreciative",
+    "speakingDirection": "Read clearly and informatively like a travel guide introducing famous Japanese locations at a steady, engaging pace.",
+    "speedScale": 0.98,
+    "pitchScale": 0
+  },
+  "genki-2:l16": {
+    "bookId": "genki-2",
+    "lessonNumber": 16,
+    "title": "まんが「ドラえもん」",
+    "contentType": "cultural_essay",
+    "mood": "friendly, engaging, informative, nostalgic",
+    "speakingDirection": "Read with an engaging, enthusiastic tone like a narrator introducing a beloved pop culture classic to students.",
+    "speedScale": 0.96,
+    "pitchScale": 0.01
+  },
+  "genki-2:l17": {
+    "bookId": "genki-2",
+    "lessonNumber": 17,
+    "title": "オノ・ヨーコ",
+    "contentType": "biography",
+    "mood": "curious, informative, steady",
+    "speakingDirection": "Read with a clear, engaging, and steady narrative pace suitable for a biographical text, maintaining an informative yet warm tone.",
+    "speedScale": 0.96,
+    "pitchScale": 0
+  },
+  "genki-2:l18": {
+    "bookId": "genki-2",
+    "lessonNumber": 18,
+    "title": "大学生のアルバイト & 橋本くんの大学生活",
+    "contentType": "survey_report",
+    "mood": "curious, informative, steady",
+    "speakingDirection": "Read with the clear, objective tone of a news or survey report, maintaining an even and steady pace throughout the data and narrative.",
+    "speedScale": 0.98,
+    "pitchScale": 0
+  },
+  "genki-2:l19": {
+    "bookId": "genki-2",
+    "lessonNumber": 19,
+    "title": "お礼の手紙 & マリアさんのメール",
+    "contentType": "personal_letter",
+    "mood": "warm, grateful, polite",
+    "speakingDirection": "Read with a warm, appreciative tone, expressing sincere gratitude and friendly nostalgia.",
+    "speedScale": 0.93,
+    "pitchScale": 0.01
+  },
+  "genki-2:l20": {
+    "bookId": "genki-2",
+    "lessonNumber": 20,
+    "title": "猫の皿",
+    "contentType": "folktale",
+    "mood": "engaging, theatrical, narrative",
+    "speakingDirection": "Read like a traditional Rakugo storyteller, using clear, expressive voice modulation and a steady, engaging pace to bring the characters to life.",
+    "speedScale": 0.92,
+    "pitchScale": 0.01
+  },
+  "genki-2:l21": {
+    "bookId": "genki-2",
+    "lessonNumber": 21,
+    "title": "厄年",
+    "contentType": "cultural_essay",
+    "mood": "concerned, reflective, narrative",
+    "speakingDirection": "Read in a natural, engaging storytelling style, balancing the thoughtful reflection of cultural beliefs with the sudden shock and anxiety of the unfolding personal misfortune.",
+    "speedScale": 0.95,
+    "pitchScale": 0
+  },
+  "genki-2:l22": {
+    "bookId": "genki-2",
+    "lessonNumber": 22,
+    "title": "桜さんの日記 & 涼からの手紙",
+    "contentType": "diary_and_email",
+    "mood": "thoughtful, slightly concerned, personal",
+    "speakingDirection": "Read with the intimate, slightly concerned tone of a young woman reading her personal diary entry, maintaining a natural and empathetic narrative flow.",
+    "speedScale": 0.94,
+    "pitchScale": 0.01
+  },
+  "genki-2:l23": {
+    "bookId": "genki-2",
+    "lessonNumber": 23,
+    "title": "顔文字と絵文字",
+    "contentType": "cultural_essay",
+    "mood": "curious, informative, steady",
+    "speakingDirection": "Read clearly and engagingly like an educational article narrator explaining the differences between kaomoji and emoji.",
+    "speedScale": 0.98,
+    "pitchScale": 0
+  }
+}

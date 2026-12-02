@@ -1,0 +1,110 @@
+{
+  "genki-1:l1": {
+    "bookId": "genki-1",
+    "lessonNumber": 1,
+    "title": "Reading Practice: Self-Introductions",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": ["gemini"],
+    "selectedVoices": { "gemini": "Rasalgethi" }
+  },
+  "genki-1:l2": {
+    "bookId": "genki-1",
+    "lessonNumber": 2,
+    "title": "Reading Practice: Mary's Belongings",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": ["voicevox"],
+    "selectedVoices": { "voicevox": "109: 東北イタコ" }
+  },
+  "genki-1:l3": {
+    "bookId": "genki-1",
+    "lessonNumber": 3,
+    "title": "まいにちのせいかつ",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": ["aivis"],
+    "selectedVoices": { "aivis": "M2 (1368642336)" }
+  },
+  "genki-1:l4": {
+    "bookId": "genki-1",
+    "lessonNumber": 4,
+    "title": "メアリーさんのしゅうまつ",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": ["voicevox"],
+    "selectedVoices": { "voicevox": "94: 中部つるぎ" }
+  },
+  "genki-1:l5": {
+    "bookId": "genki-1",
+    "lessonNumber": 5,
+    "title": "たのしいりょこう",
+    "format": "tweet",
+    "persona": "letter_personal",
+    "allowedEngines": ["voicevox"],
+    "selectedVoices": { "voicevox": "2: 四国めたん" }
+  },
+  "genki-1:l6": {
+    "bookId": "genki-1",
+    "lessonNumber": 6,
+    "title": "でんごんばん & 私のすきなレストラン",
+    "format": "notice",
+    "persona": "guide_ad",
+    "allowedEngines": ["gemini"],
+    "selectedVoices": { "gemini": "Sadachbia" }
+  },
+  "genki-1:l7": {
+    "bookId": "genki-1",
+    "lessonNumber": 7,
+    "title": "メアリーさんのてがみ",
+    "format": "letter",
+    "persona": "letter_female",
+    "allowedEngines": ["aivis"],
+    "selectedVoices": { "aivis": "ほのか (808373280)" }
+  },
+  "genki-1:l8": {
+    "bookId": "genki-1",
+    "lessonNumber": 8,
+    "title": "日本の会社員",
+    "format": "survey",
+    "persona": "newspaper_survey",
+    "allowedEngines": ["voicevox"],
+    "selectedVoices": { "voicevox": "13: 青山龍星" }
+  },
+  "genki-1:l9": {
+    "bookId": "genki-1",
+    "lessonNumber": 9,
+    "title": "ソラさんの日記 & お礼のメール",
+    "format": "story",
+    "persona": "letter_female",
+    "allowedEngines": ["gemini"],
+    "selectedVoices": { "gemini": "Leda" }
+  },
+  "genki-1:l10": {
+    "bookId": "genki-1",
+    "lessonNumber": 10,
+    "title": "かさじぞう",
+    "format": "story",
+    "persona": "folktale",
+    "allowedEngines": ["aivis"],
+    "selectedVoices": { "aivis": "銀芽(ぎんが) (38453057)" }
+  },
+  "genki-1:l11": {
+    "bookId": "genki-1",
+    "lessonNumber": 11,
+    "title": "友だち・メンバー募集",
+    "format": "ad",
+    "persona": "guide_ad",
+    "allowedEngines": ["voicevox"],
+    "selectedVoices": { "voicevox": "29: No.7" }
+  },
+  "genki-1:l12": {
+    "bookId": "genki-1",
+    "lessonNumber": 12,
+    "title": "七夕",
+    "format": "story",
+    "persona": "folktale",
+    "allowedEngines": ["gemini"],
+    "selectedVoices": { "gemini": "Algenib" }
+  }
+}

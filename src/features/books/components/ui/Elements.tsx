@@ -47,7 +47,7 @@ export function TextbookButton({
       disabled={isDisabled}
       aria-busy={loading || undefined}
       className={cn(
-        "tb-focus-ring inline-flex items-center justify-center font-bold transition-all cursor-pointer select-none disabled:opacity-50 disabled:cursor-not-allowed",
+        "tb-focus-ring inline-flex items-center justify-center font-bold transition-all cursor-pointer select-none disabled:opacity-50 disabled:cursor-not-allowed [&>svg]:shrink-0",
         BUTTON_VARIANTS[variant],
         BUTTON_SIZES[size],
         className
@@ -59,7 +59,7 @@ export function TextbookButton({
       ) : (
         leftIcon && <span className="shrink-0 inline-flex">{leftIcon}</span>
       )}
-      {children && <span>{children}</span>}
+      {children}
       {!loading && rightIcon && (
         <span className="shrink-0 inline-flex">{rightIcon}</span>
       )}
