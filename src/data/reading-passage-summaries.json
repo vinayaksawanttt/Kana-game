@@ -1,0 +1,346 @@
+{
+  "mnn-3:l1": {
+    "summary": "Explaining the cultural significance and history of tatami mats in Japanese homes.",
+    "idealVoice": "Calm, warm, middle-aged male narrator with a steady, polite pacing."
+  },
+  "mnn-3:l2": {
+    "summary": "An American resident in Japan shares ongoing frustrations with confusing katakana loanwords.",
+    "idealVoice": "Friendly, expressive young adult male narrator with a conversational pacing."
+  },
+  "mnn-3:l3": {
+    "summary": "A survey exploring moments when people wish they could stop time entirely.",
+    "idealVoice": "Engaging, professional female narrator with an inquiring and gentle tone."
+  },
+  "mnn-3:l4": {
+    "summary": "Historical anecdotes about famous authors and inventors who intensely disliked telephones.",
+    "idealVoice": "Narrative, slightly witty older male voice with a measured pacing."
+  },
+  "mnn-3:l5": {
+    "summary": "The fascinating history and psychological reasons behind an upside-down world map.",
+    "idealVoice": "Inquisitive, clear, middle-aged female narrator with an educational and steady tone."
+  },
+  "mnn-3:l6": {
+    "summary": "A famous writer shares a mental training technique involving imaginary press conferences.",
+    "idealVoice": "Reflective, intimate, mature male voice with a thoughtful and calm pacing."
+  },
+  "mnn-3:l7": {
+    "summary": "Traditional Japanese story about men boasting about their fears before a confession.",
+    "idealVoice": "Playful, theatrical older male narrator with varied tones and lively pacing."
+  },
+  "mnn-3:l8": {
+    "summary": "An international survey analyzing children's varied drawings and perceptions of scientists.",
+    "idealVoice": "Bright, informative female narrator with an encouraging and clear tone."
+  },
+  "mnn-3:l9": {
+    "summary": "The surprising origin story of Daisuke Inoue, the Japanese inventor of karaoke.",
+    "idealVoice": "Enthusiastic, engaging male narrator with a smooth and appealing storytelling pace."
+  },
+  "mnn-3:l10": {
+    "summary": "Analyzing human errors and classifying them into memory-based and attention-based mistakes.",
+    "idealVoice": "Serious, analytical, mature male voice with a precise and steady pacing."
+  },
+  "mnn-3:l11": {
+    "summary": "The architecture of Shirakawa-go and local legends surrounding hidden gold treasures.",
+    "idealVoice": "Evocative, storytelling female narrator with a warm, mysterious, and gentle tone."
+  },
+  "mnn-3:l12": {
+    "summary": "A roundtable discussion featuring foreign wives sharing their long-term experiences living in Japan.",
+    "idealVoice": "Dynamic multi-speaker setup or a conversational host with bright, welcoming tones."
+  },
+  "mnn-4:l13": {
+    "summary": "An author humorously reflects on the struggles of mastering complex Japanese expressions and idioms.",
+    "idealVoice": "Friendly male adult, conversational, warm, and engaging tone."
+  },
+  "mnn-4:l14": {
+    "summary": "An analysis of the historical growth and global popularity of Japanese anime.",
+    "idealVoice": "Professional male or female narrator, clear, informative, and engaging."
+  },
+  "mnn-4:l15": {
+    "summary": "A scientific study revealing that a significant portion of worker ants pretend to work.",
+    "idealVoice": "Calm female adult, educational, curious, and clear pacing."
+  },
+  "mnn-4:l16": {
+    "summary": "A news report regarding a massive personal information leak at mail-order company MNK.",
+    "idealVoice": "Serious male newscaster, formal, crisp, and objective tone."
+  },
+  "mnn-4:l17": {
+    "summary": "An exploration of the fascinating history and linguistic origins of modern calendar months.",
+    "idealVoice": "Warm female narrator, polite, storytelling, and moderate pacing."
+  },
+  "mnn-4:l18": {
+    "summary": "A narrative reflection on a serendipitous encounter involving a brand-new pencil sharpener.",
+    "idealVoice": "Reflective male narrator, storytelling, personal, and relaxed tone."
+  },
+  "mnn-4:l19": {
+    "summary": "The history and educational philosophy behind the nationwide student Robot Contest.",
+    "idealVoice": "Enthusiastic male adult, inspiring, clear, and professional pacing."
+  },
+  "mnn-4:l20": {
+    "summary": "A profile of American shakuhachi master Christopher Haruaki Blazdel and his award-winning book.",
+    "idealVoice": "Calm and cultured male narrator, respectful, and articulate."
+  },
+  "mnn-4:l21": {
+    "summary": "An Edo period tale illustrating Japan's deep cultural dedication to pristine water quality.",
+    "idealVoice": "Traditional storyteller tone, engaging, expressive, and moderate pacing."
+  },
+  "mnn-4:l22": {
+    "summary": "A formal business letter requesting participants to write their own pre-mortem obituaries.",
+    "idealVoice": "Polite business professional, formal, polite, and measured pacing."
+  },
+  "mnn-4:l23": {
+    "summary": "An explanation of the Tragedy of the Commons and its lessons for environmental issues.",
+    "idealVoice": "Academic male or female speaker, serious, clear, and informative."
+  },
+  "mnn-4:l24": {
+    "summary": "A philosophical essay examining the value and necessity of traditional forms and structures.",
+    "idealVoice": "Thoughtful mature narrator, philosophical, steady, and reflective tone."
+  },
+  "quartet-1:l1": {
+    "summary": "Introduction to anime director Hayao Miyazaki and his influential films.",
+    "idealVoice": "Warm, engaging adult narrator with a friendly and clear pacing."
+  },
+  "quartet-1:l2": {
+    "summary": "An email requesting a recommendation letter and describing life in Japan.",
+    "idealVoice": "Polite young adult female voice, sincere, warm, and natural pacing."
+  },
+  "quartet-1:l3": {
+    "summary": "A travel guide introducing Mount Fuji as Japan's symbol and heritage site.",
+    "idealVoice": "Enthusiastic and informative tour guide tone, clear and moderate pacing."
+  },
+  "quartet-1:l4": {
+    "summary": "Roundtable discussion with international and Japanese students on studying abroad.",
+    "idealVoice": "Dynamic multi-speaker roundtable style, conversational, engaging, and moderately paced."
+  },
+  "quartet-1:l5": {
+    "summary": "An exploration of affordable conveyor-belt sushi and its popularity in Japan.",
+    "idealVoice": "Upbeat and inviting food journalist tone, bright and energetic pacing."
+  },
+  "quartet-1:l6": {
+    "summary": "Newspaper commentary discussing Japanese environmental consciousness and excessive packaging.",
+    "idealVoice": "Thoughtful, articulate adult commentator voice, objective and steady pacing."
+  },
+  "quartet-2:l7": {
+    "summary": "A student's reflection on the cultural barriers and growth during study abroad.",
+    "idealVoice": "Expressive young adult male voice, reflective, emotional, and measured pacing."
+  },
+  "quartet-2:l8": {
+    "summary": "Interview with the manager of Kagaya ryokan discussing traditional Japanese hospitality.",
+    "idealVoice": "Professional, polite, and refined female manager voice with calm pacing."
+  },
+  "quartet-2:l9": {
+    "summary": "Literary excerpt by Haruki Murakami about a romantic conversation and stories.",
+    "idealVoice": "Subtle, evocative, and narrative voice, gentle and slow deliberate pacing."
+  },
+  "quartet-2:l10": {
+    "summary": "Survey data and public opinion on the difficulties of marriage and child-rearing.",
+    "idealVoice": "Serious and objective news anchor voice, professional and clear pacing."
+  },
+  "quartet-2:l11": {
+    "summary": "An essay analyzing the cultural subtext and usage of the Japanese phrase yoroshiku.",
+    "idealVoice": "Intellectual and analytical adult voice, articulate and thoughtful pacing."
+  },
+  "quartet-2:l12": {
+    "summary": "An article detailing the incredible seven-minute cleaning routine of the Shinkansen.",
+    "idealVoice": "Admiring and energetic documentary narrator voice, crisp and focused pacing."
+  },
+  "mnn-1:l1": {
+    "summary": "Introduction of various international people sharing names and home countries.",
+    "idealVoice": "Friendly, clear, natural adult voice with moderate pacing."
+  },
+  "mnn-1:l2": {
+    "summary": "Customers ordering food and drinks from a restaurant menu.",
+    "idealVoice": "Upbeat, casual, conversational adult voice with lively pacing."
+  },
+  "mnn-1:l5": {
+    "summary": "Mr. Tanaka outlines his busy Monday business travel schedule to Tokyo.",
+    "idealVoice": "Professional, calm, clear male voice with steady pacing."
+  },
+  "mnn-1:l6": {
+    "summary": "Notice advertising a group cherry blossom viewing trip to Mount Yoshino.",
+    "idealVoice": "Enthusiastic, clear, welcoming voice with energetic and engaging pacing."
+  },
+  "mnn-1:l7": {
+    "summary": "Jorge's experiences receiving gifts and parting with belongings before leaving Japan.",
+    "idealVoice": "Warm, narrative, smooth storytelling voice with moderate pacing."
+  },
+  "mnn-1:l8": {
+    "summary": "Correspondence contrasting the busy, expensive city life with mountain life.",
+    "idealVoice": "Reflective, friendly, conversational voice with gentle and steady pacing."
+  },
+  "mnn-1:l9": {
+    "summary": "Interview with a photographer from Tanzania living in a Nagano old house.",
+    "idealVoice": "Curious and engaging interview style, clear tone, natural pacing."
+  },
+  "mnn-1:l10": {
+    "summary": "Detailed description of paintings and layouts visited at an art museum.",
+    "idealVoice": "Descriptive, calm, measured tone with clear and articulate pacing."
+  },
+  "mnn-1:l11": {
+    "summary": "Statistical survey results on high school students' media and reading habits.",
+    "idealVoice": "Informative, objective, clear reading voice with steady, structured pacing."
+  },
+  "mnn-1:l12": {
+    "summary": "Personal travel narrative of a first-time sunny trip to Okinawa.",
+    "idealVoice": "Cheerful, nostalgic, engaging storytelling voice with warm, relaxed pacing."
+  },
+  "mnn-1:l13": {
+    "summary": "Humorous fantasy story about winning the lottery and handling massive cash.",
+    "idealVoice": "Excited, playful, narrative voice with dynamic and humorous pacing."
+  },
+  "mnn-1:l14": {
+    "summary": "A video letter message describing vibrant street life and food in Osaka.",
+    "idealVoice": "Friendly, vibrant, enthusiastic female voice with lively conversational pacing."
+  },
+  "mnn-1:l15": {
+    "summary": "An underwear company in Japan introduces a strict focus time with no talking.",
+    "idealVoice": "Neutral adult narrator, clear pacing, professional and informative tone."
+  },
+  "mnn-1:l16": {
+    "summary": "Descriptions of three distinct imaginary or mythological animals from Japanese and world lore.",
+    "idealVoice": "Engaging, slightly playful tone, medium pace, suitable for general audience."
+  },
+  "mnn-1:l17": {
+    "summary": "Historical overview of strict social rules and travel restrictions during the Edo period.",
+    "idealVoice": "Calm, steady adult voice, formal and educational pacing."
+  },
+  "mnn-1:l18": {
+    "summary": "Two friends discuss their contrasting preferences for group tours versus independent travel.",
+    "idealVoice": "Conversational female voice, friendly and upbeat tone, moderate pacing."
+  },
+  "mnn-1:l19": {
+    "summary": "The history and origins of sumo wrestling as an ancient Japanese sport.",
+    "idealVoice": "Authoritative yet accessible adult narrator, steady and clear delivery."
+  },
+  "mnn-1:l20": {
+    "summary": "Chronological biography of famous Japanese novelist Natsume Soseki and his career.",
+    "idealVoice": "Biographical style, warm adult voice, deliberate and smooth pacing."
+  },
+  "mnn-1:l21": {
+    "summary": "A husband seeks advice after a petty argument about chores leads to the silent treatment.",
+    "idealVoice": "Relatable male voice, slightly exasperated yet humorous tone, natural pacing."
+  },
+  "mnn-1:l22": {
+    "summary": "The history of television broadcasts in Japan when televisions were extremely rare and expensive.",
+    "idealVoice": "Nostalgic and informative narrator, warm tone, moderate pacing."
+  },
+  "mnn-1:l23": {
+    "summary": "The history of coffee in Japan and its various surprising health benefits.",
+    "idealVoice": "Enthusiastic and engaging adult voice, lively tone, clear pacing."
+  },
+  "mnn-1:l24": {
+    "summary": "A French resident in Osaka shares his experiences when Japanese locals insist on speaking English.",
+    "idealVoice": "Friendly male voice, empathetic and lighthearted tone, natural pacing."
+  },
+  "mnn-1:l25": {
+    "summary": "Three high school graduates share their different career paths and personal life goals.",
+    "idealVoice": "Youthful, energetic voices, casual and reflective tone, varied pacing."
+  },
+  "mnn-2:l26": {
+    "summary": "An informative Q and A about daily life, gravity, and schedules on a space shuttle.",
+    "idealVoice": "Curious and engaging conversational tone, clear and steady pacing."
+  },
+  "mnn-2:l27": {
+    "summary": "Historical facts, physical abilities, and common pop culture myths about Japanese ninjas.",
+    "idealVoice": "Middle-aged male, engaging and adventurous, clear, moderate pacing."
+  },
+  "mnn-2:l28": {
+    "summary": "Interviews with different individuals discussing their daily lunch habits and preferences.",
+    "idealVoice": "Friendly female narrator, warm and conversational, steady pacing."
+  },
+  "mnn-2:l29": {
+    "summary": "Personal accounts of travel mistakes and awkward social blunders shared by individuals.",
+    "idealVoice": "Young male, expressive and humorous, casual tone, slightly upbeat."
+  },
+  "mnn-2:l30": {
+    "summary": "A profile of a man in Hiroshima who maintains hundreds of chiming clocks.",
+    "idealVoice": "Calm older male, documentary style, informative and steady pacing."
+  },
+  "mnn-2:l31": {
+    "summary": "Family members announcing their personal New Year resolutions for the upcoming year.",
+    "idealVoice": "Enthusiastic family voices, bright tone, warm and encouraging pacing."
+  },
+  "mnn-2:l32": {
+    "summary": "Historical newspaper predictions made a century ago regarding the future 20th century.",
+    "idealVoice": "Professional male narrator, historical documentary tone, measured and clear."
+  },
+  "mnn-2:l33": {
+    "summary": "Public shouting contests where people vent their frustrations and complaints into loudspeakers.",
+    "idealVoice": "Lively female host, energetic and dramatic, engaging moderate-fast pacing."
+  },
+  "mnn-2:l34": {
+    "summary": "Cultural overview of common Japanese body language, gestures, and greeting customs.",
+    "idealVoice": "Clear female educator, polite, informative tone, slow and steady pacing."
+  },
+  "mnn-2:l35": {
+    "summary": "The variety, widespread use, and features of different vending machines in Japan.",
+    "idealVoice": "Friendly male guide, informative and bright, clear and professional tone."
+  },
+  "mnn-2:l36": {
+    "summary": "Exploration of how the physical placement of animal eyes relates to their survival needs.",
+    "idealVoice": "Curious science narrator, calm, engaging, and educational pacing."
+  },
+  "mnn-2:l37": {
+    "summary": "The remarkable true story of a Japanese marathon runner who finished a race decades later.",
+    "idealVoice": "Warm storyteller, reflective tone, gentle and engaging pacing."
+  },
+  "mnn-2:l38": {
+    "summary": "Survey results revealing the embarrassing past moments people wish they could erase.",
+    "idealVoice": "Relatable young adult, empathetic, slightly humorous and conversational tone."
+  },
+  "mnn-2:l39": {
+    "summary": "Historical account of the tragic maiden voyage of the Titanic.",
+    "idealVoice": "Neutral, mature male narrator with a dramatic and engaging tone."
+  },
+  "mnn-2:l40": {
+    "summary": "Cultural differences regarding cold remedies and bathing habits in Japan.",
+    "idealVoice": "Friendly, clear female voice with a conversational and informative pacing."
+  },
+  "mnn-2:l41": {
+    "summary": "Development of companion and chore robots for elderly people living alone.",
+    "idealVoice": "Calm, professional voice with an even pacing and reassuring tone."
+  },
+  "mnn-2:l42": {
+    "summary": "Environmental impact of rising global meat consumption and deforestation.",
+    "idealVoice": "Serious, steady male narrator with an informative and measured tone."
+  },
+  "mnn-2:l43": {
+    "summary": "Personal letter discussing travel adventures and a neighbor's pet orangutan.",
+    "idealVoice": "Warm, cheerful female voice with a casual and lively pacing."
+  },
+  "mnn-2:l44": {
+    "summary": "The history of how curry traveled from India to Britain and Japan.",
+    "idealVoice": "Enthusiastic, clear narrator with an engaging and educational tone."
+  },
+  "mnn-2:l45": {
+    "summary": "Emergency response tips and a real story about calling 119.",
+    "idealVoice": "Clear, urgent yet calm voice with a deliberate and cautious pacing."
+  },
+  "mnn-2:l46": {
+    "summary": "A nostalgic childhood memory of getting lost while wearing rain boots.",
+    "idealVoice": "Soft, reflective adult narrator with a warm and gentle storytelling tone."
+  },
+  "mnn-2:l47": {
+    "summary": "Current technological developments and existence of flying cars in the US.",
+    "idealVoice": "Curious, upbeat tech-savvy narrator with a clear and engaging pace."
+  },
+  "mnn-2:l48": {
+    "summary": "Classic Japanese folklore about a magical girl found inside bamboo.",
+    "idealVoice": "Traditional storytelling voice, warm and expressive with a moderate pace."
+  },
+  "mnn-2:l49": {
+    "summary": "Wedding reception speech introducing the backgrounds of the bride and groom.",
+    "idealVoice": "Polite, celebratory speaker with a smooth, formal, and warm tone."
+  },
+  "mnn-2:l50": {
+    "summary": "Fictional radio interview with historical author Murasaki Shikibu.",
+    "idealVoice": "Dynamic interview style with contrasting polite and articulate speaker voices."
+  },
+  "mnn-1:l3": {
+    "summary": "List of JR train fares from Osaka station to various destinations with examples.",
+    "idealVoice": "Neutral, clear middle-aged male or female narrator, steady and informative pace."
+  },
+  "mnn-1:l4": {
+    "summary": "Dental clinic office hours schedule and Ken's weekly college and activity routine.",
+    "idealVoice": "Warm, clear young adult narrator, friendly tone with moderate pacing."
+  }
+}

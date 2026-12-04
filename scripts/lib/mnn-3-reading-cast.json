@@ -1,0 +1,120 @@
+{
+  "mnn-3:l1": {
+    "bookId": "mnn-3",
+    "lessonNumber": 1,
+    "title": "畳",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": ["voicevox"],
+    "selectedVoices": { "voicevox": "21: 剣崎雌雄" }
+  },
+  "mnn-3:l2": {
+    "bookId": "mnn-3",
+    "lessonNumber": 2,
+    "title": "外来語",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": ["aivis"],
+    "selectedVoices": { "aivis": "猩々博士 (5306848)" }
+  },
+  "mnn-3:l3": {
+    "bookId": "mnn-3",
+    "lessonNumber": 3,
+    "title": "時間よ、止まれ！",
+    "format": "survey",
+    "persona": "newspaper_survey",
+    "allowedEngines": ["voicevox"],
+    "selectedVoices": { "voicevox": "2: 四国めたん" }
+  },
+  "mnn-3:l4": {
+    "bookId": "mnn-3",
+    "lessonNumber": 4,
+    "title": "電話嫌い",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": ["voicevox"],
+    "selectedVoices": { "voicevox": "53: 麒ヶ島宗麟" }
+  },
+  "mnn-3:l5": {
+    "bookId": "mnn-3",
+    "lessonNumber": 5,
+    "title": "地図",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": ["voicevox"],
+    "selectedVoices": { "voicevox": "20: もち子さん" }
+  },
+  "mnn-3:l6": {
+    "bookId": "mnn-3",
+    "lessonNumber": 6,
+    "title": "メンタルトレーニング",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": ["aivis"],
+    "selectedVoices": { "aivis": "阿井田 茂 (1310138976)" }
+  },
+  "mnn-3:l7": {
+    "bookId": "mnn-3",
+    "lessonNumber": 7,
+    "title": "まんじゅう、怖い",
+    "format": "story",
+    "persona": "folktale",
+    "allowedEngines": ["gemini"],
+    "selectedVoices": { "gemini": "Algenib" }
+  },
+  "mnn-3:l8": {
+    "bookId": "mnn-3",
+    "lessonNumber": 8,
+    "title": "科学者ってどう見える？",
+    "format": "newspaper",
+    "persona": "newspaper_survey",
+    "allowedEngines": ["voicevox"],
+    "selectedVoices": { "voicevox": "108: 東北きりたん" }
+  },
+  "mnn-3:l9": {
+    "bookId": "mnn-3",
+    "lessonNumber": 9,
+    "title": "カラオケ",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": ["aivis"],
+    "selectedVoices": { "aivis": "M2 (1368642336)" }
+  },
+  "mnn-3:l10": {
+    "bookId": "mnn-3",
+    "lessonNumber": 10,
+    "title": "記憶型と注意型",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": ["voicevox"],
+    "selectedVoices": { "voicevox": "55: 猫使アル" }
+  },
+  "mnn-3:l11": {
+    "bookId": "mnn-3",
+    "lessonNumber": 11,
+    "title": "白川郷の黄金伝説",
+    "format": "story",
+    "persona": "folktale",
+    "allowedEngines": ["gemini"],
+    "selectedVoices": { "gemini": "Algenib" }
+  },
+  "mnn-3:l12": {
+    "bookId": "mnn-3",
+    "lessonNumber": 12,
+    "title": "［座談会］日本で暮らす",
+    "format": "roundtable",
+    "persona": "roundtable",
+    "allowedEngines": ["gemini"],
+    "selectedVoices": { "gemini": "Kore" },
+    "multiSpeaker": true,
+    "speakerVoices": {
+      "湯沢": "Kore",
+      "司会": "Kore",
+      "ベルタ": "Aoede",
+      "スジンダ": "Leda",
+      "シェラ": "Zephyr",
+      "苑": "Sulafat"
+    },
+    "note": "All-female Gemini cast: Host 湯沢/司会 (Kore), ベルタ (Aoede), スジンダ (Leda), シェラ (Zephyr), 苑 (Sulafat)."
+  }
+}

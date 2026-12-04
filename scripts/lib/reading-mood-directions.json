@@ -228,5 +228,139 @@
     "speakingDirection": "Read clearly and engagingly like an educational article narrator explaining the differences between kaomoji and emoji.",
     "speedScale": 0.98,
     "pitchScale": 0
+  },
+  "mnn-3:l1": {
+    "bookId": "mnn-3",
+    "lessonNumber": 1,
+    "title": "畳",
+    "contentType": "cultural_essay",
+    "mood": "curious, informative, steady",
+    "speakingDirection": "Read in a calm, informative, and engaging tone like a narrator presenting cultural insights for learners.",
+    "speedScale": 0.96,
+    "pitchScale": 0
+  },
+  "mnn-3:l2": {
+    "bookId": "mnn-3",
+    "lessonNumber": 2,
+    "title": "外来語",
+    "contentType": "cultural_essay",
+    "mood": "thoughtful, slightly frustrated, analytical",
+    "speakingDirection": "Read with a slightly amused yet sincere tone as a foreign resident reflecting on the complexities of Japanese loanwords.",
+    "speedScale": 0.96,
+    "pitchScale": 0
+  },
+  "mnn-3:l3": {
+    "bookId": "mnn-3",
+    "lessonNumber": 3,
+    "title": "時間よ、止まれ！",
+    "contentType": "survey_report",
+    "mood": "curious, informative, steady",
+    "speakingDirection": "Read clearly and objectively like a radio announcer presenting interesting survey results to listeners.",
+    "speedScale": 0.98,
+    "pitchScale": 0
+  },
+  "mnn-3:l4": {
+    "bookId": "mnn-3",
+    "lessonNumber": 4,
+    "title": "電話嫌い",
+    "contentType": "cultural_essay",
+    "mood": "curious, engaging, narrative",
+    "speakingDirection": "Read like an engaging cultural essay narrator telling an interesting historical anecdote at a steady, expressive pace.",
+    "speedScale": 0.96,
+    "pitchScale": 0
+  },
+  "mnn-3:l5": {
+    "bookId": "mnn-3",
+    "lessonNumber": 5,
+    "title": "地図",
+    "contentType": "cultural_essay",
+    "mood": "curious, informative, steady",
+    "speakingDirection": "Read in an objective, engaging, and intellectual tone, like a documentary narrator explaining a thought-provoking concept clearly.",
+    "speedScale": 0.96,
+    "pitchScale": 0
+  },
+  "mnn-3:l6": {
+    "bookId": "mnn-3",
+    "lessonNumber": 6,
+    "title": "メンタルトレーニング",
+    "contentType": "cultural_essay",
+    "mood": "reflective, inspiring, analytical",
+    "speakingDirection": "Read in a thoughtful and engaging tone, as if explaining an insightful mental training technique with steady pacing.",
+    "speedScale": 0.96,
+    "pitchScale": 0
+  },
+  "mnn-3:l7": {
+    "bookId": "mnn-3",
+    "lessonNumber": 7,
+    "title": "まんじゅう、怖い",
+    "contentType": "folktale",
+    "mood": "playful, humorous, engaging",
+    "speakingDirection": "Read like a traditional storyteller narrating a humorous Japanese rakugo folktale with expressive character voices and a lively pace.",
+    "speedScale": 0.94,
+    "pitchScale": 0.01
+  },
+  "mnn-3:l8": {
+    "bookId": "mnn-3",
+    "lessonNumber": 8,
+    "title": "科学者ってどう見える？",
+    "contentType": "survey_report",
+    "mood": "curious, informative, objective",
+    "speakingDirection": "Read with a clear, journalistic tone, maintaining an engaging and analytical pace suited for an educational newspaper article.",
+    "speedScale": 0.98,
+    "pitchScale": 0
+  },
+  "mnn-3:l9": {
+    "bookId": "mnn-3",
+    "lessonNumber": 9,
+    "title": "カラオケ",
+    "contentType": "cultural_essay",
+    "mood": "curious, informative, steady",
+    "speakingDirection": "Read with a steady, informative tone like a textbook narrator explaining cultural history clearly.",
+    "speedScale": 0.96,
+    "pitchScale": 0
+  },
+  "mnn-3:l10": {
+    "bookId": "mnn-3",
+    "lessonNumber": 10,
+    "title": "記憶型と注意型",
+    "contentType": "cultural_essay",
+    "mood": "curious, informative, analytical",
+    "speakingDirection": "Read in an objective, engaging, and didactic tone, like a lecturer explaining psychological concepts clearly to students.",
+    "speedScale": 0.98,
+    "pitchScale": 0
+  },
+  "mnn-3:l11": {
+    "bookId": "mnn-3",
+    "lessonNumber": 11,
+    "title": "白川郷の黄金伝説",
+    "contentType": "cultural_essay",
+    "mood": "curious, informative, steady",
+    "speakingDirection": "Read like an educational narrator explaining historical facts and legends with a clear, steady, and engaging tone.",
+    "speedScale": 0.96,
+    "pitchScale": 0
+  },
+  "mnn-3:l12": {
+    "bookId": "mnn-3",
+    "lessonNumber": 12,
+    "title": "［座談会］日本で暮らす",
+    "contentType": "roundtable",
+    "mood": "engaged, conversational, inquisitive",
+    "speakingDirection": "Read with a natural, engaging discussion tone, ensuring distinct conversational pacing between the moderator and participants.",
+    "speedScale": 0.96,
+    "pitchScale": 0
+  },
+  "mnn-1:l24": {
+    "contentType": "cultural_essay",
+    "mood": "curious, informative, steady",
+    "speakingDirection": "Read clearly and engagingly like a textbook narrator explaining everyday Japanese expressions and borrowed words.",
+    "speedScale": 0.96,
+    "pitchScale": 0
+  },
+  "mnn-1:l25": {
+    "contentType": "survey_report",
+    "mood": "reflective, earnest, informative",
+    "speakingDirection": "Read with a sincere, expressive tone for the three young graduates sharing their dreams, and a clear neutral tone for the survey report.",
+    "speedScale": 0.96,
+    "pitchScale": 0
   }
 }

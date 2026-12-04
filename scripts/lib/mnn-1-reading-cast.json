@@ -1,0 +1,439 @@
+{
+  "mnn-1:l1": {
+    "bookId": "mnn-1",
+    "lessonNumber": 1,
+    "title": "お国は どちらですか",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "voicevox": "11: 玄野武宏"
+    }
+  },
+  "mnn-1:l2": {
+    "bookId": "mnn-1",
+    "lessonNumber": 2,
+    "title": "ジュースを お願いします",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "edge"
+    ],
+    "selectedVoices": {
+      "edge": "ja-JP-KeitaNeural"
+    },
+    "multiSpeaker": true,
+    "detectedSpeakers": [
+      "ホン",
+      "ジル",
+      "マーク"
+    ],
+    "paragraphOverrides": {
+      "1": {
+        "engine": "gemini",
+        "voice": "Puck"
+      },
+      "2": {
+        "engine": "gemini",
+        "voice": "Leda"
+      },
+      "3": {
+        "engine": "gemini",
+        "voice": "Fenrir"
+      }
+    },
+    "note": "there are 3 speakers not two. Hon jill and mark. use keitanural for menu narration. for 3 speakers use gender wise speakers from gemini tts"
+  },
+  "mnn-1:l3": {
+    "bookId": "mnn-1",
+    "lessonNumber": 3,
+    "title": "こうべまで いくらですか",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "voicevox": "107: 東北ずん子"
+    }
+  },
+  "mnn-1:l4": {
+    "bookId": "mnn-1",
+    "lessonNumber": 4,
+    "title": "いつ 行きますか",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "aivis"
+    ],
+    "selectedVoices": {
+      "aivis": "阿井田 茂 (1310138976)"
+    }
+  },
+  "mnn-1:l5": {
+    "bookId": "mnn-1",
+    "lessonNumber": 5,
+    "title": "何時の 飛行機で？",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "aivis"
+    ],
+    "selectedVoices": {
+      "aivis": "MarkN (258599616)"
+    }
+  },
+  "mnn-1:l6": {
+    "bookId": "mnn-1",
+    "lessonNumber": 6,
+    "title": "お花見 (Cherry Blossom Viewing)",
+    "format": "notice",
+    "persona": "guide_ad",
+    "allowedEngines": [
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "voicevox": "29: No.7"
+    }
+  },
+  "mnn-1:l7": {
+    "bookId": "mnn-1",
+    "lessonNumber": 7,
+    "title": "もらいました・あげました (Received and Gave)",
+    "format": "story",
+    "persona": "story_fiction",
+    "allowedEngines": [
+      "aivis"
+    ],
+    "selectedVoices": {
+      "aivis": "yukyu (1099751712)"
+    },
+    "note": "there is background noise in speakers (yukyu) voice fix that"
+  },
+  "mnn-1:l8": {
+    "bookId": "mnn-1",
+    "lessonNumber": 8,
+    "title": "町の 生活・山の 生活 (City Life, Mountain Life)",
+    "format": "letter",
+    "persona": "letter_personal",
+    "allowedEngines": [
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "voicevox": "2: 四国めたん"
+    }
+  },
+  "mnn-1:l9": {
+    "bookId": "mnn-1",
+    "lessonNumber": 9,
+    "title": "日本が 好きです (I Like Japan)",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "gemini",
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "gemini": "Charon",
+      "voicevox": "67: 栗田まろん"
+    },
+    "multiSpeaker": true,
+    "detectedSpeakers": [
+      "インタビュアー",
+      "ムスヤ"
+    ],
+    "paragraphOverrides": {
+      "1": {
+        "engine": "gemini",
+        "voice": "Charon"
+      },
+      "2": {
+        "engine": "voicevox",
+        "voice": "67: 栗田まろん"
+      },
+      "3": {
+        "engine": "gemini",
+        "voice": "Charon"
+      },
+      "4": {
+        "engine": "voicevox",
+        "voice": "67: 栗田まろん"
+      },
+      "5": {
+        "engine": "gemini",
+        "voice": "Charon"
+      },
+      "6": {
+        "engine": "voicevox",
+        "voice": "67: 栗田まろん"
+      },
+      "7": {
+        "engine": "gemini",
+        "voice": "Charon"
+      },
+      "8": {
+        "engine": "voicevox",
+        "voice": "67: 栗田まろん"
+      },
+      "9": {
+        "engine": "gemini",
+        "voice": "Charon"
+      }
+    },
+    "note": "Interviwer question and answer of the photographer is in same paragrph fix that. the selected gemini tts voice is for interviwer and the voice vox is for photographer"
+  },
+  "mnn-1:l10": {
+    "bookId": "mnn-1",
+    "lessonNumber": 10,
+    "title": "美術館 (Art Museum)",
+    "format": "guide",
+    "persona": "guide_ad",
+    "allowedEngines": [
+      "aivis"
+    ],
+    "selectedVoices": {
+      "aivis": "Shinjou Tomoharu (562825248)"
+    }
+  },
+  "mnn-1:l11": {
+    "bookId": "mnn-1",
+    "lessonNumber": 11,
+    "title": "高校生 3,958人に 聞きました (We Asked 3,958 High School Students)",
+    "format": "survey",
+    "persona": "newspaper_survey",
+    "allowedEngines": [
+      "aivis"
+    ],
+    "selectedVoices": {
+      "aivis": "金苗(かなえ) (1238228481)"
+    },
+    "note": "This is not multispeaker passage, there is a narrator who is reporting the survey report of what student has said."
+  },
+  "mnn-1:l12": {
+    "bookId": "mnn-1",
+    "lessonNumber": 12,
+    "title": "沖縄旅行 (Trip to Okinawa)",
+    "format": "story",
+    "persona": "story_fiction",
+    "allowedEngines": [
+      "aivis"
+    ],
+    "selectedVoices": {
+      "aivis": "わかな (1138003200)"
+    }
+  },
+  "mnn-1:l13": {
+    "bookId": "mnn-1",
+    "lessonNumber": 13,
+    "title": "宝くじ (The Lottery)",
+    "format": "story",
+    "persona": "story_fiction",
+    "allowedEngines": [
+      "gemini"
+    ],
+    "selectedVoices": {
+      "gemini": "Alnilam"
+    },
+    "note": "Not a multipart scene. a person is humorously discribing its dream. use one speaker"
+  },
+  "mnn-1:l14": {
+    "bookId": "mnn-1",
+    "lessonNumber": 14,
+    "title": "ビデオレター (Video Letter)",
+    "format": "letter",
+    "persona": "letter_personal",
+    "allowedEngines": [
+      "aivis"
+    ],
+    "selectedVoices": {
+      "aivis": "れな (1929056672)"
+    }
+  },
+  "mnn-1:l15": {
+    "bookId": "mnn-1",
+    "lessonNumber": 15,
+    "title": "「頑張るタイム」 (\"Ganbaru Time\" / Focus Time)",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "aivis"
+    ],
+    "selectedVoices": {
+      "aivis": "猩々博士 (5306848)"
+    }
+  },
+  "mnn-1:l16": {
+    "bookId": "mnn-1",
+    "lessonNumber": 16,
+    "title": "Imaginary Animals",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "voicevox": "108: 東北きりたん"
+    }
+  },
+  "mnn-1:l17": {
+    "bookId": "mnn-1",
+    "lessonNumber": 17,
+    "title": "The Edo Period",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "gemini"
+    ],
+    "selectedVoices": {
+      "gemini": "Algenib"
+    }
+  },
+  "mnn-1:l18": {
+    "bookId": "mnn-1",
+    "lessonNumber": 18,
+    "title": "Group Tour or Individual Travel? & Where Is This?",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "voicevox": "11: 玄野武宏"
+    }
+  },
+  "mnn-1:l19": {
+    "bookId": "mnn-1",
+    "lessonNumber": 19,
+    "title": "Sumo",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "voicevox": "100: 黒沢冴白"
+    }
+  },
+  "mnn-1:l20": {
+    "bookId": "mnn-1",
+    "lessonNumber": 20,
+    "title": "The Life of a Novelist & Japanese Literary Figures",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "aivis"
+    ],
+    "selectedVoices": {
+      "aivis": "銀芽(ぎんが) (38453057)"
+    }
+  },
+  "mnn-1:l21": {
+    "bookId": "mnn-1",
+    "lessonNumber": 21,
+    "title": "雨 降って、地 固まる／結婚!!??",
+    "format": "letter",
+    "persona": "letter_personal",
+    "allowedEngines": [
+      "aivis"
+    ],
+    "selectedVoices": {
+      "aivis": "にせ (1937616896)"
+    }
+  },
+  "mnn-1:l22": {
+    "bookId": "mnn-1",
+    "lessonNumber": 22,
+    "title": "TV Broadcasting / TV Program Guide",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "voicevox": "52: 雀松朱司"
+    },
+    "multiSpeaker": true,
+    "detectedSpeakers": [
+      "アンさん",
+      "メルさん",
+      "リーさん"
+    ],
+    "paragraphOverrides": {
+      "6": {
+        "engine": "gemini",
+        "voice": "Aoede"
+      },
+      "7": {
+        "engine": "gemini",
+        "voice": "Sulafat"
+      },
+      "8": {
+        "engine": "gemini",
+        "voice": "Algieba"
+      }
+    },
+    "note": "3 speakers instead of one. Anne Meru and lee. use Gemini tts voices for them according to gender. for the passage above it use the speaker slected"
+  },
+  "mnn-1:l23": {
+    "bookId": "mnn-1",
+    "lessonNumber": 23,
+    "title": "When You Drink Coffee",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "voicevox": "90: ぞん子"
+    }
+  },
+  "mnn-1:l24": {
+    "bookId": "mnn-1",
+    "lessonNumber": 24,
+    "title": "In Japanese, Please / Is That English?",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "voicevox": "55: 猫使アル"
+    }
+  },
+  "mnn-1:l25": {
+    "bookId": "mnn-1",
+    "lessonNumber": 25,
+    "title": "In the Future... / How Young People Think",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "edge"
+    ],
+    "selectedVoices": {
+      "edge": "ja-JP-NanamiNeural"
+    },
+    "multiSpeaker": true,
+    "detectedSpeakers": [
+      "山本 一郎",
+      "川田 悟",
+      "佐藤 健"
+    ],
+    "paragraphOverrides": {
+      "1": {
+        "engine": "voicevox",
+        "voice": "11: 玄野武宏"
+      },
+      "2": {
+        "engine": "voicevox",
+        "voice": "12: 白上虎太郎"
+      },
+      "3": {
+        "engine": "voicevox",
+        "voice": "13: 青山龍星"
+      }
+    },
+    "note": "A multipart passage conssit of three characters, and bonus passages too. for 3 characters use random 3 male voices from voicevox or aivisspeech. use the selected edge tts voice for the other passages in lesson"
+  }
+}

@@ -440,3 +440,59 @@ export function getReadingVoiceRecommendation(
 
   return PERSONA_PROFILES.article_narrator;
 }
+
+export interface ReadingSpeakerInfo {
+  isMultiSpeaker: boolean;
+  speakers: string[];
+  kind: "roundtable" | "interview" | "dialogue" | null;
+}
+
+const NON_SPEAKER_LABEL_RE =
+  /^(?:読み物\d*|プラスアルファ|例|http|https|Tel|From|宛先|件名|相談|回答|JR.*|あさ|ひる|よる|いつ|どこで|いくら|持ち物|申し込み|プログラム|じかん|予想\d*|人口|Prospects|長さ|幅|高さ|重さ|最高速度|乗っていた人|助けられた.*|すいた|えびえ|あしや|さかいし|こうべ|おおとり|きょうと|なら|まいこ|ももやま|あかし|いしやま|うじ|てんり|くさつ|しが|わかやま|はしもと|[ABCD]|・.*|\d+時間.*|\d+冊.*|\d+点|\d+年)$/i;
+
+/**
+ * Detects whether a reading passage contains multiple speakers (roundtable,
+ * interview, or multi-character mini-dialogues) so it can be flagged in `/reading-voices`.
+ */
+export function detectReadingSpeakers(
+  reading: Pick<BookReadingSection, "title" | "format" | "paragraphs">
+): ReadingSpeakerInfo {
+  const paragraphs = reading.paragraphs ?? [];
+  const allJa = paragraphs.map((p) => p.ja ?? "").join("\n");
+
+  const speakerSet = new Set<string>();
+  const labelRe = /(?:^|[\n\s])([一-龯ぁ-んァ-ヶA-Za-z・]{1,12})[：:]/g;
+  let m: RegExpExecArray | null;
+  while ((m = labelRe.exec(allJa)) !== null) {
+    const candidate = m[1].trim();
+    if (!candidate || NON_SPEAKER_LABEL_RE.test(candidate)) continue;
+    speakerSet.add(candidate);
+  }
+
+  const hasInterviewDash = /(?:^|\n)\s*――/.test(allJa);
+  if (hasInterviewDash && !speakerSet.has("インタビュアー")) {
+    speakerSet.add("インタビュアー");
+  }
+
+  const isRoundtable =
+    reading.format === "roundtable" ||
+    paragraphs.some((p) => p.format === "roundtable") ||
+    /座談会/.test(reading.title) ||
+    /座談会/.test(allJa);
+  const isInterview =
+    /インタビュー|に聞く/.test(reading.title) ||
+    /に聞く/.test(allJa) ||
+    hasInterviewDash;
+
+  const speakers = Array.from(speakerSet);
+  const isMultiSpeaker = speakers.length >= 2 || isRoundtable || isInterview;
+  const kind: ReadingSpeakerInfo["kind"] = !isMultiSpeaker
+    ? null
+    : isRoundtable
+    ? "roundtable"
+    : isInterview
+    ? "interview"
+    : "dialogue";
+
+  return { isMultiSpeaker, speakers, kind };
+}

@@ -91,6 +91,7 @@ export interface BookPracticeItem {
   hint?: string;
   audioTrack?: string;
   audioSrc?: string;
+  promptAudioSrc?: string;
   /** Ordered chunk labels or choices for JLPT Star-Scramble (問題2 ★) */
   segments?: string[];
   /** 0-based slot index of ★ among the 4 scramble slots */

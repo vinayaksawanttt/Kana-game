@@ -1,0 +1,786 @@
+{
+  "mnn-2:l26": {
+    "bookId": "mnn-2",
+    "lessonNumber": 26,
+    "title": "スペースシャトルの生活はどうですか",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "aivis",
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "aivis": "猩々博士 (5306848)",
+      "voicevox": "74: 琴詠ニア"
+    },
+    "note": "Its a multipart passage between two speakers. both question and dialogue are in same passage..use a female voice and a male voice selected.",
+    "paragraphOverrides": {
+      "0": {
+        "engine": "voicevox",
+        "voice": "74: 琴詠ニア"
+      },
+      "1": {
+        "engine": "aivis",
+        "voice": "猩々博士 (5306848)"
+      },
+      "2": {
+        "engine": "voicevox",
+        "voice": "74: 琴詠ニア"
+      },
+      "3": {
+        "engine": "aivis",
+        "voice": "猩々博士 (5306848)"
+      },
+      "4": {
+        "engine": "voicevox",
+        "voice": "74: 琴詠ニア"
+      },
+      "5": {
+        "engine": "aivis",
+        "voice": "猩々博士 (5306848)"
+      },
+      "6": {
+        "engine": "voicevox",
+        "voice": "74: 琴詠ニア"
+      },
+      "7": {
+        "engine": "aivis",
+        "voice": "猩々博士 (5306848)"
+      },
+      "8": {
+        "engine": "voicevox",
+        "voice": "74: 琴詠ニア"
+      },
+      "9": {
+        "engine": "aivis",
+        "voice": "猩々博士 (5306848)"
+      },
+      "10": {
+        "engine": "voicevox",
+        "voice": "74: 琴詠ニア"
+      },
+      "11": {
+        "engine": "aivis",
+        "voice": "猩々博士 (5306848)"
+      },
+      "12": {
+        "engine": "voicevox",
+        "voice": "74: 琴詠ニア"
+      },
+      "13": {
+        "engine": "aivis",
+        "voice": "猩々博士 (5306848)"
+      },
+      "14": {
+        "engine": "voicevox",
+        "voice": "74: 琴詠ニア"
+      },
+      "15": {
+        "engine": "aivis",
+        "voice": "猩々博士 (5306848)"
+      }
+    }
+  },
+  "mnn-2:l27": {
+    "bookId": "mnn-2",
+    "lessonNumber": 27,
+    "title": "忍者／忍者教室",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "aivis"
+    ],
+    "selectedVoices": {
+      "aivis": "銀芽(ぎんが) (38453057)"
+    },
+    "paragraphOverrides": {
+      "3": {
+        "engine": "aivis",
+        "voice": "猩々博士 (5306848)"
+      }
+    }
+  },
+  "mnn-2:l28": {
+    "bookId": "mnn-2",
+    "lessonNumber": 28,
+    "title": "昼ごはんはどこで？ 何を？",
+    "format": "survey",
+    "persona": "newspaper_survey",
+    "allowedEngines": [
+      "edge"
+    ],
+    "selectedVoices": {
+      "edge": "ja-JP-KeitaNeural"
+    },
+    "note": "This is a multipart between 5 speakers. use gemini flash model to understand the passage and anlyze gender and age to determine which sound will be better on which character. for first passge starter use edege tts. hence you are now left to decide voice for 4 charcters.",
+    "paragraphOverrides": {
+      "1": {
+        "engine": "voicevox",
+        "voice": "11: 玄野武宏"
+      },
+      "2": {
+        "engine": "voicevox",
+        "voice": "20: もち子さん"
+      },
+      "3": {
+        "engine": "aivis",
+        "voice": "コハク (1878365376)"
+      },
+      "4": {
+        "engine": "voicevox",
+        "voice": "3: ずんだもん"
+      }
+    }
+  },
+  "mnn-2:l29": {
+    "bookId": "mnn-2",
+    "lessonNumber": 29,
+    "title": "わたしの失敗",
+    "format": "story",
+    "persona": "story_fiction",
+    "allowedEngines": [
+      "aivis",
+      "voicevox",
+      "edge"
+    ],
+    "selectedVoices": {
+      "aivis": "M2 (1368642336)",
+      "voicevox": "21: 剣崎雌雄",
+      "edge": "ja-JP-KeitaNeural"
+    },
+    "note": "This is a multipart story of 3 characters. i selected voice for all three characters resepectively.",
+    "paragraphOverrides": {
+      "0": {
+        "engine": "aivis",
+        "voice": "M2 (1368642336)"
+      },
+      "1": {
+        "engine": "voicevox",
+        "voice": "21: 剣崎雌雄"
+      },
+      "2": {
+        "engine": "edge",
+        "voice": "ja-JP-KeitaNeural"
+      }
+    }
+  },
+  "mnn-2:l30": {
+    "bookId": "mnn-2",
+    "lessonNumber": 30,
+    "title": "日本でいちばん／書き置き",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "voicevox": "67: 栗田まろん"
+    },
+    "paragraphOverrides": {
+      "4": {
+        "engine": "voicevox",
+        "voice": "21: 剣崎雌雄"
+      }
+    }
+  },
+  "mnn-2:l31": {
+    "bookId": "mnn-2",
+    "lessonNumber": 31,
+    "title": "January 1st / What Zodiac Sign Were You Born Under?",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "gemini",
+      "aivis",
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "gemini": "Algenib",
+      "aivis": "金苗(かなえ) (1238228481)",
+      "voicevox": "52: 雀松朱司"
+    },
+    "note": "Multipart passage: Father = Gemini tts, Mother = Aivisspeech, Megumi = voicevox (Akashi), Tatsuo= voicevox (Aru nekotsukai)",
+    "paragraphOverrides": {
+      "0": {
+        "engine": "aivis",
+        "voice": "金苗(かなえ) (1238228481)"
+      },
+      "1": {
+        "engine": "gemini",
+        "voice": "Algenib"
+      },
+      "2": {
+        "engine": "aivis",
+        "voice": "金苗(かなえ) (1238228481)"
+      },
+      "3": {
+        "engine": "voicevox",
+        "voice": "52: 雀松朱司"
+      },
+      "4": {
+        "engine": "voicevox",
+        "voice": "55: 猫使アル"
+      },
+      "5": {
+        "engine": "aivis",
+        "voice": "猩々博士 (5306848)"
+      },
+      "6": {
+        "engine": "aivis",
+        "voice": "猩々博士 (5306848)"
+      },
+      "7": {
+        "engine": "aivis",
+        "voice": "猩々博士 (5306848)"
+      },
+      "8": {
+        "engine": "aivis",
+        "voice": "猩々博士 (5306848)"
+      }
+    }
+  },
+  "mnn-2:l32": {
+    "bookId": "mnn-2",
+    "lessonNumber": 32,
+    "title": "Predictions for the 20th Century / The 20th Century Was Like This",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "aivis"
+    ],
+    "selectedVoices": {
+      "aivis": "MarkN (258599616)"
+    },
+    "paragraphOverrides": {
+      "3": {
+        "engine": "aivis",
+        "voice": "M2 (1368642336)"
+      },
+      "4": {
+        "engine": "aivis",
+        "voice": "M2 (1368642336)"
+      }
+    }
+  },
+  "mnn-2:l33": {
+    "bookId": "mnn-2",
+    "lessonNumber": 33,
+    "title": "Shouting Contest / Words for People Like These",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "aivis"
+    ],
+    "selectedVoices": {
+      "aivis": "F2 (1670137088)"
+    },
+    "paragraphOverrides": {
+      "5": {
+        "engine": "voicevox",
+        "voice": "52: 雀松朱司"
+      },
+      "6": {
+        "engine": "voicevox",
+        "voice": "52: 雀松朱司"
+      }
+    }
+  },
+  "mnn-2:l34": {
+    "bookId": "mnn-2",
+    "lessonNumber": 34,
+    "title": "How Is It in Your Country?",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "voicevox": "109: 東北イタコ"
+    }
+  },
+  "mnn-2:l35": {
+    "bookId": "mnn-2",
+    "lessonNumber": 35,
+    "title": "Vending Machines / Idea Vending Machines",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "aivis"
+    ],
+    "selectedVoices": {
+      "aivis": "阿井田 茂 (1310138976)"
+    },
+    "paragraphOverrides": {
+      "4": {
+        "engine": "voicevox",
+        "voice": "53: 麒ヶ島宗麟"
+      },
+      "5": {
+        "engine": "voicevox",
+        "voice": "53: 麒ヶ島宗麟"
+      },
+      "6": {
+        "engine": "voicevox",
+        "voice": "53: 麒ヶ島宗麟"
+      },
+      "7": {
+        "engine": "voicevox",
+        "voice": "53: 麒ヶ島宗麟"
+      },
+      "8": {
+        "engine": "voicevox",
+        "voice": "53: 麒ヶ島宗麟"
+      }
+    }
+  },
+  "mnn-2:l36": {
+    "bookId": "mnn-2",
+    "lessonNumber": 36,
+    "title": "Animal Eyes",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "aivis"
+    ],
+    "selectedVoices": {
+      "aivis": "猩々博士 (5306848)"
+    }
+  },
+  "mnn-2:l37": {
+    "bookId": "mnn-2",
+    "lessonNumber": 37,
+    "title": "The Japanese Runner Who Finished 55 Years Later / History of the Olympics",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "voicevox": "21: 剣崎雌雄"
+    },
+    "paragraphOverrides": {
+      "5": {
+        "engine": "edge",
+        "voice": "ja-JP-KeitaNeural"
+      }
+    }
+  },
+  "mnn-2:l38": {
+    "bookId": "mnn-2",
+    "lessonNumber": 38,
+    "title": "Things People Want to Erase / Annoying Things on Trains / Riddles",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "aivis"
+    ],
+    "selectedVoices": {
+      "aivis": "M1 (2051283136)"
+    },
+    "paragraphOverrides": {
+      "5": {
+        "engine": "voicevox",
+        "voice": "11: 玄野武宏"
+      },
+      "6": {
+        "engine": "edge",
+        "voice": "ja-JP-NanamiNeural"
+      }
+    }
+  },
+  "mnn-2:l39": {
+    "bookId": "mnn-2",
+    "lessonNumber": 39,
+    "title": "Titanic / Did You See That Movie?",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "aivis",
+      "edge"
+    ],
+    "selectedVoices": {
+      "aivis": "ほのか (808373280)",
+      "edge": "ja-JP-NanamiNeural"
+    },
+    "note": "because there are 2 pasages i used two voices",
+    "paragraphOverrides": {
+      "7": {
+        "engine": "edge",
+        "voice": "ja-JP-NanamiNeural"
+      }
+    }
+  },
+  "mnn-2:l40": {
+    "bookId": "mnn-2",
+    "lessonNumber": 40,
+    "title": "Common Sense / Healthy Habits Anyone Can Do",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "voicevox": "20: もち子さん"
+    },
+    "paragraphOverrides": {
+      "4": {
+        "engine": "aivis",
+        "voice": "猩々博士 (5306848)"
+      },
+      "5": {
+        "engine": "voicevox",
+        "voice": "21: 剣崎雌雄"
+      }
+    }
+  },
+  "mnn-2:l41": {
+    "bookId": "mnn-2",
+    "lessonNumber": 41,
+    "title": "Life with Robots",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "aivis"
+    ],
+    "selectedVoices": {
+      "aivis": "TANAKA (1628969216)"
+    }
+  },
+  "mnn-2:l42": {
+    "bookId": "mnn-2",
+    "lessonNumber": 42,
+    "title": "Eating Meat & Our Planet",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "voicevox": "52: 雀松朱司"
+    },
+    "paragraphOverrides": {
+      "7": {
+        "engine": "aivis",
+        "voice": "M2 (1368642336)"
+      },
+      "8": {
+        "engine": "aivis",
+        "voice": "M2 (1368642336)"
+      }
+    }
+  },
+  "mnn-2:l43": {
+    "bookId": "mnn-2",
+    "lessonNumber": 43,
+    "title": "How Are You? / Orangutans Returning Home",
+    "format": "email",
+    "persona": "letter_personal",
+    "allowedEngines": [
+      "aivis"
+    ],
+    "selectedVoices": {
+      "aivis": "kokuren_3rd (1069147200)"
+    },
+    "paragraphOverrides": {
+      "6": {
+        "engine": "voicevox",
+        "voice": "52: 雀松朱司"
+      }
+    }
+  },
+  "mnn-2:l44": {
+    "bookId": "mnn-2",
+    "lessonNumber": 44,
+    "title": "Curry & Cooking Class",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "voicevox": "21: 剣崎雌雄"
+    },
+    "paragraphOverrides": {
+      "7": {
+        "engine": "voicevox",
+        "voice": "53: 麒ヶ島宗麟"
+      },
+      "8": {
+        "engine": "voicevox",
+        "voice": "53: 麒ヶ島宗麟"
+      }
+    }
+  },
+  "mnn-2:l45": {
+    "bookId": "mnn-2",
+    "lessonNumber": 45,
+    "title": "Calling 119 / Watch Out!",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "voicevox": "53: 麒ヶ島宗麟"
+    },
+    "paragraphOverrides": {
+      "4": {
+        "engine": "edge",
+        "voice": "ja-JP-KeitaNeural"
+      },
+      "5": {
+        "engine": "edge",
+        "voice": "ja-JP-KeitaNeural"
+      },
+      "6": {
+        "engine": "edge",
+        "voice": "ja-JP-KeitaNeural"
+      }
+    }
+  },
+  "mnn-2:l46": {
+    "bookId": "mnn-2",
+    "lessonNumber": 46,
+    "title": "My Cousin's Rubber Boots / Haiku",
+    "format": "story",
+    "persona": "story_fiction",
+    "allowedEngines": [
+      "aivis"
+    ],
+    "selectedVoices": {
+      "aivis": "にせ (1937616896)"
+    },
+    "paragraphOverrides": {
+      "6": {
+        "engine": "voicevox",
+        "voice": "11: 玄野武宏"
+      },
+      "7": {
+        "engine": "voicevox",
+        "voice": "11: 玄野武宏"
+      },
+      "8": {
+        "engine": "voicevox",
+        "voice": "11: 玄野武宏"
+      },
+      "9": {
+        "engine": "voicevox",
+        "voice": "11: 玄野武宏"
+      },
+      "10": {
+        "engine": "voicevox",
+        "voice": "11: 玄野武宏"
+      }
+    }
+  },
+  "mnn-2:l47": {
+    "bookId": "mnn-2",
+    "lessonNumber": 47,
+    "title": "A Flying Car / Which Ones Really Exist?",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "aivis"
+    ],
+    "selectedVoices": {
+      "aivis": "猩々博士 (5306848)"
+    },
+    "paragraphOverrides": {
+      "5": {
+        "engine": "edge",
+        "voice": "ja-JP-NanamiNeural"
+      },
+      "6": {
+        "engine": "edge",
+        "voice": "ja-JP-NanamiNeural"
+      },
+      "7": {
+        "engine": "edge",
+        "voice": "ja-JP-NanamiNeural"
+      },
+      "8": {
+        "engine": "edge",
+        "voice": "ja-JP-NanamiNeural"
+      },
+      "9": {
+        "engine": "edge",
+        "voice": "ja-JP-NanamiNeural"
+      },
+      "10": {
+        "engine": "edge",
+        "voice": "ja-JP-NanamiNeural"
+      }
+    }
+  },
+  "mnn-2:l48": {
+    "bookId": "mnn-2",
+    "lessonNumber": 48,
+    "title": "The Tale of the Bamboo Cutter",
+    "format": "story",
+    "persona": "folktale",
+    "allowedEngines": [
+      "aivis"
+    ],
+    "selectedVoices": {
+      "aivis": "ろてじん（長老ボイス） (391794336)"
+    }
+  },
+  "mnn-2:l49": {
+    "bookId": "mnn-2",
+    "lessonNumber": 49,
+    "title": "Life / Greeting Cards",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "voicevox": "8: 春日部つむぎ"
+    },
+    "paragraphOverrides": {
+      "5": {
+        "engine": "aivis",
+        "voice": "猩々博士 (5306848)"
+      },
+      "6": {
+        "engine": "aivis",
+        "voice": "猩々博士 (5306848)"
+      },
+      "7": {
+        "engine": "aivis",
+        "voice": "猩々博士 (5306848)"
+      },
+      "8": {
+        "engine": "aivis",
+        "voice": "猩々博士 (5306848)"
+      },
+      "9": {
+        "engine": "aivis",
+        "voice": "猩々博士 (5306848)"
+      }
+    }
+  },
+  "mnn-2:l50": {
+    "bookId": "mnn-2",
+    "lessonNumber": 50,
+    "title": "Interviewing Murasaki Shikibu / Nice to Meet You",
+    "format": "article",
+    "persona": "article_narrator",
+    "allowedEngines": [
+      "aivis",
+      "voicevox"
+    ],
+    "selectedVoices": {
+      "aivis": "M2 (1368642336)",
+      "voicevox": "53: 麒ヶ島宗麟"
+    },
+    "multiSpeaker": true,
+    "detectedSpeakers": [
+      "インタビュアー",
+      "紫式部"
+    ],
+    "note": "Interviwer = M2, Murasaki Shikibu + Sorin",
+    "paragraphOverrides": {
+      "0": {
+        "engine": "aivis",
+        "voice": "M2 (1368642336)"
+      },
+      "1": {
+        "engine": "aivis",
+        "voice": "M2 (1368642336)"
+      },
+      "2": {
+        "engine": "voicevox",
+        "voice": "53: 麒ヶ島宗麟"
+      },
+      "3": {
+        "engine": "aivis",
+        "voice": "M2 (1368642336)"
+      },
+      "4": {
+        "engine": "voicevox",
+        "voice": "53: 麒ヶ島宗麟"
+      },
+      "5": {
+        "engine": "aivis",
+        "voice": "M2 (1368642336)"
+      },
+      "6": {
+        "engine": "voicevox",
+        "voice": "53: 麒ヶ島宗麟"
+      },
+      "7": {
+        "engine": "aivis",
+        "voice": "M2 (1368642336)"
+      },
+      "8": {
+        "engine": "voicevox",
+        "voice": "53: 麒ヶ島宗麟"
+      },
+      "9": {
+        "engine": "aivis",
+        "voice": "M2 (1368642336)"
+      },
+      "10": {
+        "engine": "voicevox",
+        "voice": "53: 麒ヶ島宗麟"
+      },
+      "11": {
+        "engine": "aivis",
+        "voice": "M2 (1368642336)"
+      },
+      "12": {
+        "engine": "voicevox",
+        "voice": "53: 麒ヶ島宗麟"
+      },
+      "13": {
+        "engine": "aivis",
+        "voice": "M2 (1368642336)"
+      },
+      "14": {
+        "engine": "voicevox",
+        "voice": "53: 麒ヶ島宗麟"
+      },
+      "15": {
+        "engine": "aivis",
+        "voice": "M2 (1368642336)"
+      },
+      "16": {
+        "engine": "voicevox",
+        "voice": "53: 麒ヶ島宗麟"
+      },
+      "17": {
+        "engine": "aivis",
+        "voice": "M2 (1368642336)"
+      },
+      "18": {
+        "engine": "voicevox",
+        "voice": "53: 麒ヶ島宗麟"
+      },
+      "19": {
+        "engine": "aivis",
+        "voice": "M2 (1368642336)"
+      },
+      "20": {
+        "engine": "edge",
+        "voice": "ja-JP-KeitaNeural"
+      },
+      "21": {
+        "engine": "voicevox",
+        "voice": "21: 剣崎雌雄"
+      },
+      "22": {
+        "engine": "aivis",
+        "voice": "猩々博士 (5306848)"
+      },
+      "23": {
+        "engine": "voicevox",
+        "voice": "11: 玄野武宏"
+      },
+      "24": {
+        "engine": "aivis",
+        "voice": "M1 (2051283136)"
+      }
+    }
+  }
+}

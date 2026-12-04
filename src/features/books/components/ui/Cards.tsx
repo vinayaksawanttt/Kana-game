@@ -2491,6 +2491,15 @@ export function ExerciseCard({
                     <span className="font-japanese text-sm font-bold text-[var(--tb-text-primary)] sm:text-base">
                       {item.prompt}
                     </span>
+                    {/[\u3040-\u30ff\u4e00-\u9faf]/.test(item.prompt) && (
+                      <AudioButton
+                        text={item.prompt}
+                        id={item.promptAudioSrc}
+                        mode="sentence"
+                        size="sm"
+                        label="Listen to question prompt"
+                      />
+                    )}
                     {item.cue && (
                       <span className="rounded-md bg-[var(--surface-overlay)] px-2 py-0.5 text-xs text-[var(--tb-text-secondary)] font-medium">
                         {item.cue}

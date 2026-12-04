@@ -486,6 +486,15 @@ export function WorkbookDrillMode({
                   <span className="font-japanese text-lg font-black text-[var(--ink)]">
                     {current.item.prompt}
                   </span>
+                  {/[\u3040-\u30ff\u4e00-\u9faf]/.test(current.item.prompt) && (
+                    <AudioButton
+                      text={current.item.prompt}
+                      id={current.item.promptAudioSrc}
+                      mode="sentence"
+                      size="sm"
+                      label="Listen to question prompt"
+                    />
+                  )}
                   {current.item.cue && (
                     <span className="rounded-lg bg-[var(--surface)] border border-[var(--line)] px-2.5 py-0.5 text-xs font-semibold text-[var(--muted)]">
                       {current.item.cue}

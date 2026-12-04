@@ -3,13 +3,16 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { getBookById, getBooksCatalog, type BookReadingFormat } from "@/data/books";
+import passageSummariesJson from "@/data/reading-passage-summaries.json";
 import {
+  detectReadingSpeakers,
   ENGINE_META,
   getReadingVoiceRecommendation,
   READING_VOICE_CATALOG,
   VOICE_ENGINES,
   VOICEVOX_ENGLISH_INFO,
   type AuditionVoiceOption,
+  type ReadingSpeakerInfo,
   type ReadingVoicePersona,
   type ReadingVoiceRecommendation,
   type VoiceEngineSource,
@@ -26,10 +29,27 @@ interface ReadingAuditionRow {
   paragraphCount: number;
   sampleExcerpt: string;
   recommendation: ReadingVoiceRecommendation;
+  speakerInfo: ReadingSpeakerInfo;
 }
 
 type SelectionMap = Record<string, Record<VoiceEngineSource, boolean>>;
 type ChosenVoiceMap = Record<string, Record<VoiceEngineSource, string>>;
+
+const PASSAGE_SUMMARIES = passageSummariesJson as Record<
+  string,
+  { summary: string; idealVoice: string }
+>;
+
+const DRAFT_STORAGE_KEY = "reading-voices-audition-draft-v1";
+
+interface ReadingVoicesDraft {
+  selections?: SelectionMap;
+  chosenVoices?: ChosenVoiceMap;
+  notes?: Record<string, string>;
+  bookFilter?: string;
+  personaFilter?: ReadingVoicePersona | "all";
+  multiSpeakerOnly?: boolean;
+}
 
 function shortenBookTitle(title: string): string {
   return title.split(":")[0].trim();
@@ -47,10 +67,12 @@ export default function ReadingVoicesAuditionPage() {
 
   const [bookFilter, setBookFilter] = useState<string>("all");
   const [personaFilter, setPersonaFilter] = useState<ReadingVoicePersona | "all">("all");
+  const [multiSpeakerOnly, setMultiSpeakerOnly] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
   const [playingKey, setPlayingKey] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const hasHydratedDraftRef = useRef(false);
 
   useEffect(() => {
     let active = true;
@@ -73,6 +95,7 @@ export default function ReadingVoicesAuditionPage() {
             const reading = lesson.reading;
             const rowKey = `${book.id}:l${lesson.lessonNumber}`;
             const recommendation = getReadingVoiceRecommendation(reading);
+            const speakerInfo = detectReadingSpeakers(reading);
             const firstText = reading.paragraphs[0]?.ja ?? "";
 
             loadedRows.push({
@@ -86,6 +109,7 @@ export default function ReadingVoicesAuditionPage() {
               paragraphCount: reading.paragraphs.length,
               sampleExcerpt: firstText.slice(0, 110) + (firstText.length > 110 ? "…" : ""),
               recommendation,
+              speakerInfo,
             });
 
             initSelections[rowKey] = {
@@ -98,9 +122,40 @@ export default function ReadingVoicesAuditionPage() {
           }
         }
 
+        // Restore saved localStorage draft if present
+        let restoredNotes: Record<string, string> = {};
+        if (typeof window !== "undefined") {
+          try {
+            const rawDraft = window.localStorage.getItem(DRAFT_STORAGE_KEY);
+            if (rawDraft) {
+              const draft = JSON.parse(rawDraft) as ReadingVoicesDraft;
+              if (draft.selections) {
+                for (const [k, v] of Object.entries(draft.selections)) {
+                  if (initSelections[k]) initSelections[k] = { ...initSelections[k], ...v };
+                }
+              }
+              if (draft.chosenVoices) {
+                for (const [k, v] of Object.entries(draft.chosenVoices)) {
+                  if (initChosen[k]) initChosen[k] = { ...initChosen[k], ...v };
+                }
+              }
+              if (draft.notes) restoredNotes = draft.notes;
+              if (typeof draft.bookFilter === "string") setBookFilter(draft.bookFilter);
+              if (draft.personaFilter) setPersonaFilter(draft.personaFilter);
+              if (typeof draft.multiSpeakerOnly === "boolean") {
+                setMultiSpeakerOnly(draft.multiSpeakerOnly);
+              }
+            }
+          } catch {
+            // Ignore malformed draft
+          }
+        }
+
         setRows(loadedRows);
         setSelections(initSelections);
         setChosenVoices(initChosen);
+        setNotes(restoredNotes);
+        hasHydratedDraftRef.current = true;
       } finally {
         if (active) setLoading(false);
       }
@@ -112,6 +167,43 @@ export default function ReadingVoicesAuditionPage() {
       active = false;
     };
   }, []);
+
+  // Automatically save progress to localStorage whenever selections, voices, notes, or filters change
+  useEffect(() => {
+    if (loading || !hasHydratedDraftRef.current || typeof window === "undefined") return;
+    try {
+      const payload: ReadingVoicesDraft = {
+        selections,
+        chosenVoices,
+        notes,
+        bookFilter,
+        personaFilter,
+        multiSpeakerOnly,
+      };
+      window.localStorage.setItem(DRAFT_STORAGE_KEY, JSON.stringify(payload));
+    } catch {
+      // Ignore quota errors
+    }
+  }, [loading, selections, chosenVoices, notes, bookFilter, personaFilter, multiSpeakerOnly]);
+
+  const clearSavedDraft = () => {
+    if (typeof window !== "undefined") {
+      try {
+        window.localStorage.removeItem(DRAFT_STORAGE_KEY);
+      } catch {
+        // Ignore
+      }
+    }
+    const initSel: SelectionMap = {};
+    const initCh: ChosenVoiceMap = {};
+    for (const r of rows) {
+      initSel[r.rowKey] = { gemini: true, aivis: false, voicevox: false, edge: false };
+      initCh[r.rowKey] = { ...r.recommendation.defaults };
+    }
+    setSelections(initSel);
+    setChosenVoices(initCh);
+    setNotes({});
+  };
 
   useEffect(() => {
     let active = true;
@@ -170,6 +262,7 @@ export default function ReadingVoicesAuditionPage() {
     return rows.filter((row) => {
       if (bookFilter !== "all" && row.bookId !== bookFilter) return false;
       if (personaFilter !== "all" && row.recommendation.persona !== personaFilter) return false;
+      if (multiSpeakerOnly && !row.speakerInfo.isMultiSpeaker) return false;
       if (!q) return true;
       return (
         row.title.toLowerCase().includes(q) ||
@@ -180,7 +273,12 @@ export default function ReadingVoicesAuditionPage() {
         `l${row.lessonNumber}`.includes(q)
       );
     });
-  }, [rows, bookFilter, personaFilter, searchQuery]);
+  }, [rows, bookFilter, personaFilter, multiSpeakerOnly, searchQuery]);
+
+  const multiSpeakerCount = useMemo(
+    () => rows.filter((r) => r.speakerInfo.isMultiSpeaker).length,
+    [rows]
+  );
 
   const playSpeakerClip = (playKey: string, url: string) => {
     if (audioRef.current) {
@@ -257,11 +355,14 @@ export default function ReadingVoicesAuditionPage() {
         persona: ReadingVoicePersona;
         allowedEngines: VoiceEngineSource[];
         selectedVoices: Partial<Record<VoiceEngineSource, string>>;
+        multiSpeaker?: boolean;
+        detectedSpeakers?: string[];
         note?: string;
       }
     > = {};
 
-    for (const row of rows) {
+    const exportRows = bookFilter === "all" ? rows : rows.filter((r) => r.bookId === bookFilter);
+    for (const row of exportRows) {
       const sel = selections[row.rowKey];
       const allowed = VOICE_ENGINES.filter((e) => sel?.[e]);
       const finalEngines = allowed.length > 0 ? allowed : (["gemini"] as VoiceEngineSource[]);
@@ -278,6 +379,14 @@ export default function ReadingVoicesAuditionPage() {
         persona: row.recommendation.persona,
         allowedEngines: finalEngines,
         selectedVoices,
+        ...(row.speakerInfo.isMultiSpeaker
+          ? {
+              multiSpeaker: true,
+              ...(row.speakerInfo.speakers.length > 0
+                ? { detectedSpeakers: row.speakerInfo.speakers }
+                : {}),
+            }
+          : {}),
         ...(notes[row.rowKey]?.trim() ? { note: notes[row.rowKey].trim() } : {}),
       };
     }
@@ -315,7 +424,38 @@ export default function ReadingVoicesAuditionPage() {
           </p>
         </div>
 
-        <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+        <div style={{ display: "flex", gap: 10, flexWrap: "wrap", alignItems: "center" }}>
+          {!loading && (
+            <span
+              style={{
+                padding: "6px 10px",
+                borderRadius: 8,
+                background: "#ecfdf5",
+                border: "1px solid #a7f3d0",
+                color: "#065f46",
+                fontSize: 12,
+                fontWeight: 700,
+              }}
+            >
+              ✓ Progress auto-saved
+            </span>
+          )}
+          <button
+            type="button"
+            onClick={clearSavedDraft}
+            style={{
+              padding: "10px 14px",
+              borderRadius: 10,
+              border: "1px solid #fecaca",
+              background: "#fff5f5",
+              color: "#991b1b",
+              fontWeight: 700,
+              fontSize: 13,
+              cursor: "pointer",
+            }}
+          >
+            Clear Saved Draft
+          </button>
           <button
             type="button"
             onClick={resetToRecommended}
@@ -346,7 +486,11 @@ export default function ReadingVoicesAuditionPage() {
               cursor: "pointer",
             }}
           >
-            {copied ? "Copied Reading Cast JSON!" : "Copy Reading Cast JSON"}
+            {copied
+              ? "Copied Reading Cast JSON!"
+              : bookFilter === "all"
+              ? "Copy Reading Cast JSON"
+              : `Copy Cast JSON (${bookOptions.find((b) => b.id === bookFilter)?.label ?? bookFilter})`}
           </button>
         </div>
       </div>
@@ -400,6 +544,21 @@ export default function ReadingVoicesAuditionPage() {
               {b.label} ({b.count})
             </button>
           ))}
+          <button
+            type="button"
+            onClick={() => setMultiSpeakerOnly((prev) => !prev)}
+            style={{
+              padding: "5px 11px",
+              borderRadius: 8,
+              border: `1px solid ${multiSpeakerOnly ? "#7c3aed" : "#ddd6fe"}`,
+              background: multiSpeakerOnly ? "#7c3aed" : "#f5f3ff",
+              color: multiSpeakerOnly ? "#fff" : "#5b21b6",
+              fontWeight: 700,
+              cursor: "pointer",
+            }}
+          >
+            🎭 Multi-Speaker Only ({multiSpeakerCount})
+          </button>
         </div>
 
         <div style={{ display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center" }}>
@@ -561,7 +720,27 @@ export default function ReadingVoicesAuditionPage() {
                       >
                         ★ {row.recommendation.personaLabel}
                       </span>
+                      {row.speakerInfo.isMultiSpeaker && (
+                        <span
+                          style={{
+                            padding: "2px 8px",
+                            borderRadius: 6,
+                            background: "#f3e8ff",
+                            color: "#6b21a8",
+                            border: "1px solid #d8b4fe",
+                            fontSize: 11,
+                            fontWeight: 800,
+                          }}
+                        >
+                          🎭 MULTI-SPEAKER ({row.speakerInfo.speakers.length || "2+"} voices)
+                        </span>
+                      )}
                     </div>
+                    {row.speakerInfo.isMultiSpeaker && row.speakerInfo.speakers.length > 0 && (
+                      <div style={{ fontSize: 11, color: "#6b21a8", fontWeight: 600, marginBottom: 4 }}>
+                        Speakers: {row.speakerInfo.speakers.join(" · ")}
+                      </div>
+                    )}
 
                     <div style={{ fontWeight: 700, fontSize: 14, color: "#0f172a" }}>
                       <Link
@@ -574,6 +753,27 @@ export default function ReadingVoicesAuditionPage() {
                     <div style={{ fontSize: 11, color: "#64748b", marginTop: 2 }}>
                       {row.recommendation.recommendationReason} · {row.paragraphCount} paragraphs
                     </div>
+                    {PASSAGE_SUMMARIES[row.rowKey] && (
+                      <div
+                        style={{
+                          marginTop: 6,
+                          padding: "6px 8px",
+                          borderRadius: 8,
+                          background: "#f8fafc",
+                          border: "1px solid #e2e8f0",
+                          fontSize: 11.5,
+                          lineHeight: 1.45,
+                          color: "#1e293b",
+                        }}
+                      >
+                        <div>
+                          <strong>About:</strong> {PASSAGE_SUMMARIES[row.rowKey].summary}
+                        </div>
+                        <div style={{ color: "#475569", marginTop: 2 }}>
+                          <strong>Ideal voice:</strong> {PASSAGE_SUMMARIES[row.rowKey].idealVoice}
+                        </div>
+                      </div>
+                    )}
                     {row.sampleExcerpt && (
                       <div style={{ fontSize: 12, color: "#334155", marginTop: 6, lineHeight: 1.45 }}>
                         「{row.sampleExcerpt}」

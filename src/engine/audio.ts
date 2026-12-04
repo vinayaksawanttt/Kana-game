@@ -406,10 +406,18 @@ export function resolveVocabAudio(item: {
   }
 
   // 3. Textbook companion vocabulary static clip
+  const cleanedWord = item.word
+    ? item.word
+        .replace(/（[^）]*）/g, "")
+        .replace(/\([^)]*\)/g, "")
+        .replace(/[~〜]/g, "")
+        .trim()
+    : "";
   const bookVocabSrc =
     STATIC_BOOK_VOCAB_AUDIO_MAP[normalizedKana] ||
     STATIC_BOOK_VOCAB_AUDIO_MAP[stripped] ||
-    (item.word && STATIC_BOOK_VOCAB_AUDIO_MAP[item.word]);
+    (item.word && STATIC_BOOK_VOCAB_AUDIO_MAP[item.word]) ||
+    (cleanedWord && STATIC_BOOK_VOCAB_AUDIO_MAP[cleanedWord]);
 
   if (bookVocabSrc) {
     return {
@@ -615,6 +623,12 @@ export function resolveSentenceAudio(
   id?: string
 ): SentenceAudioPayload {
   const cleaned = cleanSentenceForAudio(sentenceJa);
+  const compact = cleaned
+    .replace(/[「」『』]/g, "")
+    .replace(/（[^）]*）/g, "")
+    .replace(/\([^)]*\)/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
   const staticSrc =
     (id?.startsWith("/") ? id : undefined) ||
     (id && STATIC_BOOK_DIALOGUE_AUDIO_MAP[id]) ||
@@ -622,6 +636,7 @@ export function resolveSentenceAudio(
     (id && STATIC_LISTENING_SENTENCE_AUDIO_MAP[id]) ||
     STATIC_BOOK_DIALOGUE_AUDIO_MAP[cleaned] ||
     STATIC_BOOK_GRAMMAR_PRACTICE_AUDIO_MAP[cleaned] ||
+    STATIC_BOOK_GRAMMAR_PRACTICE_AUDIO_MAP[compact] ||
     STATIC_LISTENING_SENTENCE_AUDIO_MAP[cleaned] ||
     "";
 

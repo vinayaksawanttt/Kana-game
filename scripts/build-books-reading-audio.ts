@@ -9,12 +9,19 @@ dotenv.config({ path: ".env.local" });
 
 type VoiceEngine = "gemini" | "voicevox" | "aivis" | "edge";
 
+interface ParagraphOverride {
+  engine: VoiceEngine;
+  voice: string;
+}
+
 interface CastEntry {
   bookId: string;
   lessonNumber: number;
   title: string;
   allowedEngines: VoiceEngine[];
   selectedVoices: Partial<Record<VoiceEngine, string>>;
+  speakerVoices?: Record<string, string>;
+  paragraphOverrides?: Record<string, ParagraphOverride>;
   note?: string;
 }
 
@@ -70,11 +77,19 @@ function extractNumericSpeakerId(voiceLabel: string): number {
   throw new Error(`Could not extract numeric speaker ID from "${voiceLabel}"`);
 }
 
-function cleanTtsText(raw: string): string {
-  return raw
+function cleanTtsText(raw: string, stripSpeakerPrefix = false): string {
+  let out = raw
     .replace(/^\[[^\]]+\]\s*/g, "")
     .replace(/\s+/g, " ")
     .trim();
+  if (stripSpeakerPrefix) {
+    out = out
+      .replace(/^〈[^〉]+〉\s*/, "")
+      .replace(/^《[^》]+》\s*/, "")
+      .replace(/^[^：:\s「『（(]{1,20}[：:]\s*/, "")
+      .trim();
+  }
+  return out;
 }
 
 function splitIntoSentences(text: string): string[] {
@@ -85,13 +100,27 @@ function splitIntoSentences(text: string): string[] {
   return parts.length > 0 ? parts : [text];
 }
 
+function buildAudioPostFilter(opts: { bassBoost?: boolean; denoise?: boolean }): string {
+  const filters: string[] = [];
+  if (opts.denoise) {
+    filters.push("highpass=f=85", "lowpass=f=9500", "afftdn=nf=-25");
+  }
+  if (opts.bassBoost) {
+    filters.push("bass=g=5:f=110:w=0.6");
+  }
+  return filters.join(",");
+}
+
 function stitchAudioPartsWithSilence(
   partPaths: string[],
   outOpusPath: string,
-  opts: { bassBoost?: boolean; silenceSec?: number } = {}
+  opts: { bassBoost?: boolean; denoise?: boolean; silenceSec?: number } = {}
 ) {
   if (partPaths.length === 1) {
-    encodeAudioToOpus(partPaths[0], outOpusPath, { bassBoost: opts.bassBoost });
+    encodeAudioToOpus(partPaths[0], outOpusPath, {
+      bassBoost: opts.bassBoost,
+      denoise: opts.denoise,
+    });
     return;
   }
 
@@ -111,8 +140,9 @@ function stitchAudioPartsWithSilence(
     }
   }
   const totalSegments = partPaths.length * 2 - 1;
+  const postFilter = buildAudioPostFilter(opts);
   const filterGraph = `${concatInputs.join("")}concat=n=${totalSegments}:v=0:a=1${
-    opts.bassBoost ? ",bass=g=5:f=110:w=0.6" : ""
+    postFilter ? `,${postFilter}` : ""
   }[out]`;
 
   execFileSync(
@@ -145,13 +175,14 @@ function stitchAudioPartsWithSilence(
 function encodeAudioToOpus(
   inputPath: string,
   outOpusPath: string,
-  opts: { isRawPcm?: boolean; bassBoost?: boolean } = {}
+  opts: { isRawPcm?: boolean; bassBoost?: boolean; denoise?: boolean } = {}
 ) {
   const inputArgs = opts.isRawPcm
     ? ["-f", "s16le", "-ar", "24000", "-ac", "1", "-i", inputPath]
     : ["-i", inputPath];
 
-  const filterArgs = opts.bassBoost ? ["-af", "bass=g=5:f=110:w=0.6"] : [];
+  const postFilter = buildAudioPostFilter(opts);
+  const filterArgs = postFilter ? ["-af", postFilter] : [];
 
   execFileSync(
     "ffmpeg",
@@ -223,7 +254,8 @@ async function synthEdge(
   voiceName: string,
   outOpusPath: string,
   speedScale: number,
-  bassBoost: boolean
+  bassBoost: boolean,
+  denoise = false
 ): Promise<number> {
   const ratePct = Math.round((speedScale - 1) * 100);
   const rateStr = `${ratePct >= 0 ? "+" : ""}${ratePct}%`;
@@ -239,13 +271,61 @@ async function synthEdge(
         await new Promise((r) => setTimeout(r, 250));
       }
     }
-    stitchAudioPartsWithSilence(tmpParts, outOpusPath, { bassBoost, silenceSec: 0.5 });
+    stitchAudioPartsWithSilence(tmpParts, outOpusPath, { bassBoost, denoise, silenceSec: 0.5 });
     return fs.statSync(outOpusPath).size;
   } finally {
     for (const p of tmpParts) {
       if (fs.existsSync(p)) fs.unlinkSync(p);
     }
   }
+}
+
+function splitSpeakerTurns(
+  text: string,
+  defaultSpeakerId: number,
+  speakerVoices?: Record<string, string>
+): Array<{ speakerId: number; text: string }> {
+  if (!speakerVoices || Object.keys(speakerVoices).length === 0) {
+    return [{ speakerId: defaultSpeakerId, text }];
+  }
+
+  const names = Object.keys(speakerVoices).sort((a, b) => b.length - a.length);
+  const escaped = names.map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  const re = new RegExp(`(?:^|\\s)(${escaped.join("|")})[：:]\\s*`, "g");
+
+  const matches: Array<{ name: string; labelStart: number; bodyStart: number }> = [];
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(text)) !== null) {
+    matches.push({
+      name: m[1],
+      labelStart: m.index,
+      bodyStart: m.index + m[0].length,
+    });
+  }
+
+  if (matches.length === 0) {
+    return [{ speakerId: defaultSpeakerId, text }];
+  }
+
+  const turns: Array<{ speakerId: number; text: string }> = [];
+  if (matches[0].labelStart > 0) {
+    const prefix = text.slice(0, matches[0].labelStart).trim();
+    if (prefix) turns.push({ speakerId: defaultSpeakerId, text: prefix });
+  }
+
+  for (let i = 0; i < matches.length; i++) {
+    const cur = matches[i];
+    const nextStart = i + 1 < matches.length ? matches[i + 1].labelStart : text.length;
+    const rawBody = text.slice(cur.bodyStart, nextStart).trim();
+    if (!rawBody) continue;
+    const voiceLabel = speakerVoices[cur.name];
+    const spkId = voiceLabel ? extractNumericSpeakerId(voiceLabel) : defaultSpeakerId;
+    // Keep intro credits ("司会：湯沢雅彦／...") intact, strip speaker prefix on dialogue turns
+    const cleanBody = cur.name === "司会" ? `${cur.name}：${rawBody}` : rawBody;
+    turns.push({ speakerId: spkId, text: cleanBody });
+  }
+
+  return turns.length > 0 ? turns : [{ speakerId: defaultSpeakerId, text }];
 }
 
 async function synthVoicevoxOrAivis(
@@ -255,40 +335,50 @@ async function synthVoicevoxOrAivis(
   outOpusPath: string,
   speedScale: number,
   pitchScale: number,
-  bassBoost: boolean
+  bassBoost: boolean,
+  speakerVoices?: Record<string, string>,
+  denoise = false
 ): Promise<number> {
-  const sentences = splitIntoSentences(text);
+  const turns = splitSpeakerTurns(text, speakerId, speakerVoices);
   const tmpWavs: string[] = [];
 
   try {
-    for (let i = 0; i < sentences.length; i++) {
-      const queryUrl = `${baseUrl}/audio_query?text=${encodeURIComponent(sentences[i])}&speaker=${speakerId}`;
-      const queryRes = await fetch(queryUrl, { method: "POST" });
-      if (!queryRes.ok) {
-        throw new Error(`audio_query failed (${queryRes.status}) at ${baseUrl} for speaker ${speakerId}`);
-      }
-      const queryJson = (await queryRes.json()) as Record<string, unknown>;
-      queryJson.speedScale = speedScale;
-      if (pitchScale !== 0) {
-        queryJson.pitchScale = pitchScale;
-      }
+    let segIdx = 0;
+    for (const turn of turns) {
+      const sentences = splitIntoSentences(turn.text);
+      for (const sentence of sentences) {
+        const queryUrl = `${baseUrl}/audio_query?text=${encodeURIComponent(sentence)}&speaker=${turn.speakerId}`;
+        const queryRes = await fetch(queryUrl, { method: "POST" });
+        if (!queryRes.ok) {
+          throw new Error(
+            `audio_query failed (${queryRes.status}) at ${baseUrl} for speaker ${turn.speakerId}`
+          );
+        }
+        const queryJson = (await queryRes.json()) as Record<string, unknown>;
+        queryJson.speedScale = speedScale;
+        if (pitchScale !== 0) {
+          queryJson.pitchScale = pitchScale;
+        }
 
-      const synthRes = await fetch(`${baseUrl}/synthesis?speaker=${speakerId}`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(queryJson),
-      });
-      if (!synthRes.ok) {
-        throw new Error(`synthesis failed (${synthRes.status}) at ${baseUrl} for speaker ${speakerId}`);
-      }
+        const synthRes = await fetch(`${baseUrl}/synthesis?speaker=${turn.speakerId}`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(queryJson),
+        });
+        if (!synthRes.ok) {
+          throw new Error(
+            `synthesis failed (${synthRes.status}) at ${baseUrl} for speaker ${turn.speakerId}`
+          );
+        }
 
-      const wavBuf = Buffer.from(await synthRes.arrayBuffer());
-      const tmpWav = `${outOpusPath}.part${i}.wav`;
-      fs.writeFileSync(tmpWav, wavBuf);
-      tmpWavs.push(tmpWav);
+        const wavBuf = Buffer.from(await synthRes.arrayBuffer());
+        const tmpWav = `${outOpusPath}.part${segIdx++}.wav`;
+        fs.writeFileSync(tmpWav, wavBuf);
+        tmpWavs.push(tmpWav);
+      }
     }
 
-    stitchAudioPartsWithSilence(tmpWavs, outOpusPath, { bassBoost, silenceSec: 0.5 });
+    stitchAudioPartsWithSilence(tmpWavs, outOpusPath, { bassBoost, denoise, silenceSec: 0.5 });
     return fs.statSync(outOpusPath).size;
   } finally {
     for (const w of tmpWavs) {
@@ -297,13 +387,37 @@ async function synthVoicevoxOrAivis(
   }
 }
 
-async function synthGemini(
+function resolveGeminiSpeakerTurn(
   text: string,
-  voiceName: string,
+  defaultVoice: string,
+  speakerVoices?: Record<string, string>
+): { voiceName: string; text: string } {
+  if (!speakerVoices || Object.keys(speakerVoices).length === 0) {
+    return { voiceName: defaultVoice, text };
+  }
+  const names = Object.keys(speakerVoices).sort((a, b) => b.length - a.length);
+  const escaped = names.map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  const m = text.match(new RegExp(`^(${escaped.join("|")})[：:]\\s*([\\s\\S]+)$`));
+  if (!m) {
+    return { voiceName: defaultVoice, text };
+  }
+  const speakerName = m[1];
+  const body = m[2].trim();
+  const voiceName = speakerVoices[speakerName] || defaultVoice;
+  const cleanText = speakerName === "司会" ? text : body;
+  return { voiceName, text: cleanText };
+}
+
+async function synthGemini(
+  rawText: string,
+  defaultVoiceName: string,
   outOpusPath: string,
   direction?: MoodDirection,
-  bassBoost = false
+  bassBoost = false,
+  speakerVoices?: Record<string, string>,
+  denoise = false
 ): Promise<number> {
+  const { voiceName, text } = resolveGeminiSpeakerTurn(rawText, defaultVoiceName, speakerVoices);
   if (geminiApiKeys.length === 0) {
     throw new Error("No GEMINI_API_KEY* found in .env / .env.local");
   }
@@ -386,7 +500,7 @@ async function synthGemini(
           const tmpFile = `${outOpusPath}.tmp.${isWav ? "wav" : "pcm"}`;
           fs.writeFileSync(tmpFile, audioBuf);
           try {
-            encodeAudioToOpus(tmpFile, outOpusPath, { isRawPcm: !isWav, bassBoost });
+            encodeAudioToOpus(tmpFile, outOpusPath, { isRawPcm: !isWav, bassBoost, denoise });
           } finally {
             if (fs.existsSync(tmpFile)) fs.unlinkSync(tmpFile);
           }
@@ -434,7 +548,11 @@ async function main() {
 
   const byBook = new Map<string, CastEntry[]>();
   for (const entry of Object.values(cast)) {
-    if (engineFilter && !engineFilter.includes(entry.allowedEngines[0])) continue;
+    const entryEngines = new Set<VoiceEngine>([
+      entry.allowedEngines[0],
+      ...Object.values(entry.paragraphOverrides ?? {}).map((o) => o.engine),
+    ]);
+    if (engineFilter && !engineFilter.some((ef) => entryEngines.has(ef))) continue;
     if (lessonFilter?.length && !lessonFilter.includes(entry.lessonNumber)) continue;
     const list = byBook.get(entry.bookId) ?? [];
     list.push(entry);
@@ -457,15 +575,16 @@ async function main() {
         continue;
       }
 
-      const engine = entry.allowedEngines[0];
-      const voice = entry.selectedVoices[engine];
-      if (!engine || !voice) {
+      const defaultEngine = entry.allowedEngines[0];
+      const defaultVoice = entry.selectedVoices[defaultEngine];
+      if (!defaultEngine || !defaultVoice) {
         throw new Error(`Missing engine/voice for ${bookId}:l${entry.lessonNumber}`);
       }
 
       const moodDir = moods[`${bookId}:l${entry.lessonNumber}`];
       const noteLower = (entry.note || "").toLowerCase();
       const bassBoost = noteLower.includes("bass");
+      const denoise = noteLower.includes("background noise") || noteLower.includes("denoise");
       const speedBoost = noteLower.includes("speed up") || noteLower.includes("slow");
       const speedScale = speedBoost
         ? Math.max(1.08, moodDir?.speedScale ?? 1.08)
@@ -473,7 +592,7 @@ async function main() {
       const pitchScale = speedBoost ? 0.03 : (moodDir?.pitchScale ?? 0);
 
       console.log(
-        `\n=== ${bookId} L${entry.lessonNumber}: ${entry.title} [${engine}: ${voice}] (speed=${speedScale}, pitch=${pitchScale}${bassBoost ? ", +bass" : ""}) ===`
+        `\n=== ${bookId} L${entry.lessonNumber}: ${entry.title} [${defaultEngine}: ${defaultVoice}] (speed=${speedScale}, pitch=${pitchScale}${bassBoost ? ", +bass" : ""}${denoise ? ", +denoise" : ""}) ===`
       );
       if (moodDir) {
         console.log(`  Direction (${moodDir.contentType}): ${moodDir.mood} — ${moodDir.speakingDirection}`);
@@ -481,23 +600,39 @@ async function main() {
 
       for (let i = 0; i < lesson.reading.paragraphs.length; i++) {
         const para = lesson.reading.paragraphs[i];
+        const override = entry.paragraphOverrides?.[String(i)];
+        const engine = override?.engine ?? defaultEngine;
+        const voice = override?.voice ?? defaultVoice;
+
+        if (engineFilter && !engineFilter.includes(engine)) {
+          continue;
+        }
+
         const fileName = `l${entry.lessonNumber}-p${i}.opus`;
         const outOpusPath = path.join(outDir, fileName);
         const publicSrc = `/audio/books/reading/${bookId}/${fileName}`;
-        const text = cleanTtsText(para.ja);
+        const text = cleanTtsText(para.ja, Boolean(override));
 
         if (!force && fs.existsSync(outOpusPath) && fs.statSync(outOpusPath).size > 300) {
           para.audioSrc = publicSrc;
           skipped++;
-          console.log(`  [SKIP] ${fileName} (exists)`);
+          console.log(`  [SKIP] ${fileName} (${engine}: ${voice}) (exists)`);
           continue;
         }
 
         let size = 0;
         if (engine === "gemini") {
-          size = await synthGemini(text, voice, outOpusPath, moodDir, bassBoost);
+          size = await synthGemini(
+            text,
+            voice,
+            outOpusPath,
+            moodDir,
+            bassBoost,
+            override ? undefined : entry.speakerVoices,
+            denoise
+          );
         } else if (engine === "edge") {
-          size = await synthEdge(text, voice, outOpusPath, speedScale, bassBoost);
+          size = await synthEdge(text, voice, outOpusPath, speedScale, bassBoost, denoise);
         } else if (engine === "voicevox") {
           const spkId = extractNumericSpeakerId(voice);
           size = await synthVoicevoxOrAivis(
@@ -507,7 +642,9 @@ async function main() {
             outOpusPath,
             speedScale,
             pitchScale,
-            bassBoost
+            bassBoost,
+            override ? undefined : entry.speakerVoices,
+            denoise
           );
         } else if (engine === "aivis") {
           const spkId = extractNumericSpeakerId(voice);
@@ -518,13 +655,15 @@ async function main() {
             outOpusPath,
             speedScale,
             pitchScale,
-            bassBoost
+            bassBoost,
+            override ? undefined : entry.speakerVoices,
+            denoise
           );
         }
 
         para.audioSrc = publicSrc;
         generated++;
-        console.log(`  [OK] ${fileName} (${(size / 1024).toFixed(1)} KB)`);
+        console.log(`  [OK] ${fileName} [${engine}: ${voice}] (${(size / 1024).toFixed(1)} KB)`);
       }
     }
 

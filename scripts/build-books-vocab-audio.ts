@@ -134,6 +134,8 @@ async function main() {
     { file: "mnn-2.json", id: "mnn-2" },
     { file: "mnn-3.json", id: "mnn-3" },
     { file: "mnn-4.json", id: "mnn-4" },
+    { file: "quartet-1.json", id: "quartet-1" },
+    { file: "quartet-2.json", id: "quartet-2" },
   ];
 
   const globalVocabDir = path.join(process.cwd(), "public/audio/vocab");

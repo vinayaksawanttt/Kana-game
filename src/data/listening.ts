@@ -1,5 +1,6 @@
 import { kanaCharacters } from "@/data/kana";
 import { loadVocabularyData, type VocabularyLevel } from "@/data/vocabulary";
+import { STATIC_BOOK_DIALOGUE_AUDIO_MAP } from "@/data/book-dialogues-audio.generated";
 import {
   extractListeningSentences,
   levelNumberToString,
@@ -33,16 +34,35 @@ export async function loadListeningPool(
   const { getAllStories } = await import("@/data/stories");
   const stories = getAllStories();
 
-  // Load authentic textbook dialogue lines for requested levels
+  // Load authentic textbook dialogue, reading, and grammar sentences for requested levels
   const textbookLines: ListeningSentenceItem[] = [];
   try {
     const { getBookById } = await import("@/data/books");
-    const bookTargets: Array<{ id: "genki-1" | "genki-2" | "mnn-1" | "mnn-2"; jlpt: JlptLevel }> = [];
+    type BookTargetId =
+      | "genki-1"
+      | "genki-2"
+      | "mnn-1"
+      | "mnn-2"
+      | "mnn-3"
+      | "mnn-4"
+      | "quartet-1"
+      | "quartet-2";
+    const bookTargets: Array<{ id: BookTargetId; jlpt: JlptLevel }> = [];
     if (fetchLevels.includes("N5")) {
       bookTargets.push({ id: "genki-1", jlpt: 5 }, { id: "mnn-1", jlpt: 5 });
     }
     if (fetchLevels.includes("N4")) {
       bookTargets.push({ id: "genki-2", jlpt: 4 }, { id: "mnn-2", jlpt: 4 });
+    }
+    if (fetchLevels.includes("N3")) {
+      bookTargets.push(
+        { id: "mnn-3", jlpt: 3 },
+        { id: "mnn-4", jlpt: 3 },
+        { id: "quartet-1", jlpt: 3 }
+      );
+    }
+    if (fetchLevels.includes("N2")) {
+      bookTargets.push({ id: "quartet-2", jlpt: 2 });
     }
 
     const books = await Promise.all(bookTargets.map((b) => getBookById(b.id)));
@@ -54,14 +74,45 @@ export async function loadListeningPool(
         for (const scene of lesson.dialogues || []) {
           for (let lIdx = 0; lIdx < scene.lines.length; lIdx++) {
             const line = scene.lines[lIdx];
-            if (line.ja && line.en && line.audioSrc) {
+            const audioSrc = line.audioSrc || STATIC_BOOK_DIALOGUE_AUDIO_MAP[line.ja];
+            if (line.ja && line.en && audioSrc) {
               textbookLines.push({
                 id: `tb:${book.id}:L${lesson.lessonNumber}:${scene.id || scene.sceneNumber || "0"}:${lIdx}`,
                 ja: line.ja,
                 reading: line.ja,
                 en: line.en,
                 jlpt,
-                audioSrc: line.audioSrc,
+                audioSrc,
+              });
+            }
+          }
+        }
+        for (const g of lesson.grammar || []) {
+          for (let gIdx = 0; gIdx < (g.examples || []).length; gIdx++) {
+            const ex = g.examples![gIdx];
+            if (ex.ja && ex.en && ex.audioSrc) {
+              textbookLines.push({
+                id: `tb:${book.id}:L${lesson.lessonNumber}:g:${g.id}:${gIdx}`,
+                ja: ex.ja,
+                reading: ex.ja,
+                en: ex.en,
+                jlpt,
+                audioSrc: ex.audioSrc,
+              });
+            }
+          }
+        }
+        if (lesson.reading?.paragraphs) {
+          for (let pIdx = 0; pIdx < lesson.reading.paragraphs.length; pIdx++) {
+            const para = lesson.reading.paragraphs[pIdx];
+            if (para.ja && para.en && para.audioSrc && para.ja.length <= 120) {
+              textbookLines.push({
+                id: `tb:${book.id}:L${lesson.lessonNumber}:r:${pIdx}`,
+                ja: para.ja,
+                reading: para.ja,
+                en: para.en,
+                jlpt,
+                audioSrc: para.audioSrc,
               });
             }
           }
